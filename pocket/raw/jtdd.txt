@@ -8,6 +8,7 @@ Place the *.rom files in Assets/jtdd/common
 Double Dragon (World set 1) --> ddragon.rom
 Double Dragon (World set 2) --> ddragona.rom
 Double Dragon (bootleg) --> ddragonbl2.rom
+Double Dragon (Japan set 1) (Fast) --> ddragonj-fast.rom
 Double Dragon (Japan set 1) --> ddragonj.rom
 Double Dragon (US set 1) --> ddragonu.rom
 Double Dragon (US set 2) --> ddragonua.rom

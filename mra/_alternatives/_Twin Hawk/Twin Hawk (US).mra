@@ -71,10 +71,9 @@
     <rom index="17" zip="jtbeta.zip" md5="None" asm_md5="7ecc1117032b37ba8a571c5a05db418c">
         <part name="beta.bin" crc="3df60dfd"/>
     </rom>
-    <nvram index="2" size="21504"/>
     <!-- Vertical screen. Orientation reversed. 8-line black frame on top/bottom. -->
     <rom index="1">
-        <part>0D 80</part>
+        <part>0D 27</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,7f">
         <DSWA/>

@@ -1,0 +1,239 @@
+{
+	"interact":{
+		"magic": "APF_VER_1",
+		"variables": [
+			{
+				"name": "Rotate screen",
+				"id": 0,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfb000000",
+				"defaultval": 4,
+				"value": 4,
+				"mask": "0xFFFFFFFB"
+			},
+			{
+				"name": "Coin A",
+				"id": 1,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFFFFFC",
+				"options": [
+					{
+						"name": "1 Coin/1 Credit",
+						"value": "0x0"
+					},
+					{
+						"name": "1 Coin/2 Credits",
+						"value": "0x1"
+					},
+					{
+						"name": "1 Coin/3 Credits",
+						"value": "0x2"
+					},
+					{
+						"name": "1 Coin/6 Credits",
+						"value": "0x3"
+					}
+				]
+			},
+			{
+				"name": "Coin B",
+				"id": 2,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFFFFF3",
+				"options": [
+					{
+						"name": "1 Coin/1 Credit",
+						"value": "0x0"
+					},
+					{
+						"name": "2 Coins/1 Credit",
+						"value": "0x4"
+					},
+					{
+						"name": "1 Coin/2 Credits",
+						"value": "0x8"
+					},
+					{
+						"name": "1 Coin/3 Credits",
+						"value": "0xC"
+					}
+				]
+			},
+			{
+				"name": "Lives",
+				"id": 3,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFFFFCF",
+				"options": [
+					{
+						"name": "3",
+						"value": "0x0"
+					},
+					{
+						"name": "4",
+						"value": "0x10"
+					},
+					{
+						"name": "5",
+						"value": "0x20"
+					},
+					{
+						"name": "2",
+						"value": "0x30"
+					}
+				]
+			},
+			{
+				"name": "Cabinet",
+				"id": 4,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"mask": "0xFFFFFFBF",
+				"options": [
+					{
+						"name": "Cocktail",
+						"value": "0x0"
+					},
+					{
+						"name": "Upright",
+						"value": "0x40"
+					}
+				]
+			},
+			{
+				"name": "Demo Sounds",
+				"id": 5,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 128,
+				"mask": "0xFFFFFF7F"
+			},
+			{
+				"name": "Bird Speed",
+				"id": 6,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 2,
+				"value": 0,
+				"mask": "0xFFFFE7FF",
+				"options": [
+					{
+						"name": "Easy",
+						"value": "0x0"
+					},
+					{
+						"name": "Medium",
+						"value": "0x800"
+					},
+					{
+						"name": "Hard",
+						"value": "0x1000"
+					},
+					{
+						"name": "Hardest",
+						"value": "0x1800"
+					}
+				]
+			},
+			{
+				"name": "Enemies Number \u0026 Speed",
+				"id": 7,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 2,
+				"value": 0,
+				"mask": "0xFFFF9FFF",
+				"options": [
+					{
+						"name": "Medium",
+						"value": "0x0"
+					},
+					{
+						"name": "Easy",
+						"value": "0x2000"
+					},
+					{
+						"name": "Hard",
+						"value": "0x4000"
+					},
+					{
+						"name": "Hardest",
+						"value": "0x6000"
+					}
+				]
+			},
+			{
+				"name": "Special Coin",
+				"id": 8,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFF7FFF",
+				"options": [
+					{
+						"name": "Easy",
+						"value": "0x0"
+					},
+					{
+						"name": "Hard",
+						"value": "0x8000"
+					}
+				]
+			},
+			{
+				"name": "*Flip fix",
+				"id": 9,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 65536,
+				"mask": "0xFFFEFFFF"
+			},
+			{
+				"name": "Default",
+				"id": 1015,
+				"type": "number_u32",
+				"enabled": false,
+				"persist": false,
+				"writeonly": true,
+				"address": "0xfa000000",
+				"defaultval": 20672,
+				"value": 0
+			}
+		],
+		"messages": []
+	}
+}

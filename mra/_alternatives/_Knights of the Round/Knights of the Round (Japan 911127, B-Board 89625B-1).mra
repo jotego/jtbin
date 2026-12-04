@@ -32,7 +32,9 @@
     <joystick>8</joystick>
     <region>World</region>
     <rom index="0" zip="knightsja.zip|knights.zip" md5="None" address="0x30000000" asm_md5="7fb330ad2b2cd8359fe5bddb40728960">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 04 40 04 40 05 FF FF
             FF FF FF FF FF FF FF FF
@@ -109,7 +111,7 @@
         <!-- Total 0x550000 bytes - 5440 kBytes -->
     </rom>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 FF</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,fc,bf">
         <DSWA/>

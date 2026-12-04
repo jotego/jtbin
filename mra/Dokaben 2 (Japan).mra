@@ -66,9 +66,21 @@
         <!-- eeprom - starts at 0x340000 -->
         <!-- Total 0x340000 bytes - 3328 kBytes -->
     </rom>
+    <rom index="2">
+        <part>
+01 01 01 00 00 00 03 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 65 65
+00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+20 28 6F 44 61 6B 65 62 20 6E 6F 44 61 6B 29 20
+20 28 65 62 20 6E 6F 44 61 6B 65 62 20 6E 29 20
+</part>
+    </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 48</part>
     </rom>
     <buttons names="button 1,button 2,-,-,Start,Coin,Core credits,Test,Service" default="A,B,Start,Select,L2,R2,L3" count="2"/>
 </misterromdescription>

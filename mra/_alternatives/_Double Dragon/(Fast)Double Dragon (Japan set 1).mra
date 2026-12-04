@@ -1,0 +1,146 @@
+<!--          FPGA arcade hardware by Jotego
+
+              This core is available for hardware compatible with MiST and MiSTer
+              Other FPGA systems may be supported by the time you read this.
+              This work is not mantained by the MiSTer project. Please contact the
+              core author for issues and updates.
+
+              (c) Jose Tejada, 2026. Please support this research
+              Patreon: https://patreon.com/jotego
+
+              The author does not endorse or participate in illegal distribution
+              of copyrighted material. This work can be used with compatible
+              software. This software can be homebrew projects or legally
+              obtained memory dumps of compatible games.
+
+              This file license is GNU GPLv2.
+              You can read the whole license file in
+              https://opensource.org/licenses/gpl-2.0.php
+
+-->
+
+<misterromdescription>
+    <about author="jotego" webpage="https://patreon.com/jotego" twitter="@topapate" source="https://jotego/jtcores"/>
+    <rotation>horizontal</rotation>
+    <name>Double Dragon (Japan set 1) (Fast)</name>
+    <setname>ddragonj-fast</setname>
+    <mameversion>0282</mameversion>
+    <year>1987</year>
+    <manufacturer>Technos Japan</manufacturer>
+    <players>2</players>
+    <rbf>jtdd</rbf>
+    <joystick>8</joystick>
+    <region>World</region>
+    <rom index="0" zip="ddragonj.zip|ddragon.zip" md5="None" asm_md5="20fd26784491a8d35a4799cc4227b68a">
+        <!-- maincpu - starts at 0x0 - length 0x28000 (18 bits) -->
+        <part name="21j-2-3.25" crc="5779705e"/>
+        <part name="21j-3.24" crc="3bdea613"/>
+        <part name="21j-4-1.23" crc="728f87b9"/>
+        <part name="21j-4-1.23" crc="728f87b9"/>
+        <part name="21j-1-5.26" crc="42045dfd"/>
+        <!-- JTFRAME_BA1_START -->
+        <!-- soundcpu - starts at 0x28000 - length 0x8000 (15 bits) -->
+        <part name="21j-0-1" crc="9efa95bb"/>
+        <!-- ADPCM0_START -->
+        <!-- adpcm1 - starts at 0x30000 - length 0x10000 (16 bits) -->
+        <part name="21j-6" crc="34755de3"/>
+        <!-- ADPCM1_START -->
+        <!-- adpcm2 - starts at 0x40000 - length 0x10000 (16 bits) -->
+        <part name="21j-7" crc="904de6f8"/>
+        <!-- CHAR_START -->
+        <!-- JTFRAME_BA2_START -->
+        <!-- chars - starts at 0x50000 - length 0x8000 (15 bits) -->
+        <part name="21j-5" crc="7a8b8db4"/>
+        <!-- SCR_START -->
+        <!-- tiles - starts at 0x58000 - length 0x40000 (18 bits) -->
+        <interleave output="16">
+            <part name="21j-8" crc="7c435887" map="01"/>
+            <part name="21j-i" crc="5effb0a0" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="21j-9" crc="c6640aed" map="01"/>
+            <part name="21j-j" crc="5fb42e7c" map="10"/>
+        </interleave>
+        <!-- JTFRAME_BA3_START -->
+        <!-- OBJ_START -->
+        <!-- sprites - starts at 0x98000 - length 0x80000 (19 bits) -->
+        <interleave output="16">
+            <part name="21j-a" crc="574face3" map="01"/>
+            <part name="21j-e" crc="a0a0c261" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="21j-b" crc="40507a76" map="01"/>
+            <part name="21j-f" crc="6ba152f6" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="21j-c" crc="bb0bc76f" map="01"/>
+            <part name="21j-g" crc="3220a0b6" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="21j-d" crc="cb4f231b" map="01"/>
+            <part name="21j-h" crc="65c7517d" map="10"/>
+        </interleave>
+        <!-- MCU_START -->
+        <!-- sub - starts at 0x118000 - length 0x4000 (14 bits) -->
+        <part name="21jm-0.ic55" crc="f5232d03"/>
+        <!-- JTFRAME_PROM_START -->
+        <!-- proms - starts at 0x11C000 - length 0x100 (8 bits) -->
+        <part name="21j-k-0" crc="fdb130a9"/>
+        <!-- Total 0x11C100 bytes - 1136 kBytes -->
+        <patch offset="0x238">10 86 01 7C 11 38 12 39 53 00</patch>
+        <patch offset="0x5D8">26</patch>
+        <patch offset="0x609">A6</patch>
+        <patch offset="0x10009">4F 5F DD 4A DD 4C DD 6E DD 70 20 04 00 00 00 00</patch>
+        <patch offset="0x10057">7F DC</patch>
+        <patch offset="0x100E8">3B D6 58 3A 3A 3A A6 84 AA 01 AA 02 27 35 E6 84 1D D3 4E DD 5A E6 01 1D D3 50 DD 5E E6 02 1D D3</patch>
+        <patch offset="0x10108">52 93 5E 83 00 01 DD 60 8E 41 30 D6 59 58 58 3A DC 5A E3 84 2A 03 CC 00 00 DD 5A DC 5E E3 02 DD</patch>
+        <patch offset="0x10129">86 FF 39 00 00 00 00</patch>
+        <patch offset="0x10251">A6 2A 8E 0B 68 C6 FF 44 25 02 E7 84 30 01 8C 0B 6E</patch>
+        <patch offset="0x10329">A6 29 84 0F 5F 81 04 25 05 81 07 22 01 53 39</patch>
+        <patch offset="0x1050A">C6 10 6D 84 2B 09 30 88 21 5A 26 F6 9F 56 39 9F 56 34 04 A6 88 17 81 01 26 09 10 8E 45 B9 BD 45</patch>
+        <patch offset="0x1052A">46 20 0B 81 04 26 07 10 8E 45 C4 BD 45 AC 9E 56 35 04 20 D2 FF FF FF FF CA 00 00 00</patch>
+        <patch offset="0x13FDC">B6 07 5B BA 07 7C BA 07 9D BA 07 BE BA 07 DF BA 08 00 BA 08 21 BA 08 42 BA 08 63 BA 08 84 BA 08</patch>
+        <patch offset="0x13FFC">A5 7E FE 6A</patch>
+        <patch offset="0x18009">4F 5F DD 4A DD 4C DD 6E DD 70 20 04 00 00 00 00</patch>
+        <patch offset="0x18057">7F DC</patch>
+        <patch offset="0x180E8">3B D6 58 3A 3A 3A A6 84 AA 01 AA 02 27 35 E6 84 1D D3 4E DD 5A E6 01 1D D3 50 DD 5E E6 02 1D D3</patch>
+        <patch offset="0x18108">52 93 5E 83 00 01 DD 60 8E 41 30 D6 59 58 58 3A DC 5A E3 84 2A 03 CC 00 00 DD 5A DC 5E E3 02 DD</patch>
+        <patch offset="0x18129">86 FF 39 00 00 00 00</patch>
+        <patch offset="0x18251">A6 2A 8E 0B 68 C6 FF 44 25 02 E7 84 30 01 8C 0B 6E</patch>
+        <patch offset="0x18329">A6 29 84 0F 5F 81 04 25 05 81 07 22 01 53 39</patch>
+        <patch offset="0x1850A">C6 10 6D 84 2B 09 30 88 21 5A 26 F6 9F 56 39 9F 56 34 04 A6 88 17 81 01 26 09 10 8E 45 B9 BD 45</patch>
+        <patch offset="0x1852A">46 20 0B 81 04 26 07 10 8E 45 C4 BD 45 AC 9E 56 35 04 20 D2 FF FF FF FF CA 00 00 00</patch>
+        <patch offset="0x1BFDC">B6 07 5B BA 07 7C BA 07 9D BA 07 BE BA 07 DF BA 08 00 BA 08 21 BA 08 42 BA 08 63 BA 08 84 BA 08</patch>
+        <patch offset="0x1BFFC">A5 7E FE 6A</patch>
+        <patch offset="0x20012">11 3D 01</patch>
+        <patch offset="0x200C1">39</patch>
+        <patch offset="0x21035">66</patch>
+        <patch offset="0x21045">10 86 00 0C 11 38 23 5F 12 35 E6</patch>
+        <patch offset="0x23B40">01 20 3A 11 96 3A 11 B7 38 08 39</patch>
+        <patch offset="0x27C82">01 A0 3A 11 96 3A 11 B7 38 08 39 35 82 02 1F 3A 11 96 3A 11 B7 38 08 39</patch>
+        <patch offset="0x27E02">8E 09 6B 9F 56 39</patch>
+        <patch offset="0x27E13">B7 0E 72 B7 38 0C 35 06 3B</patch>
+        <patch offset="0x27E6A">BA 08 C6 BA 08 E7 BA 09 08 BA 09 29 BA 09 4A 10 2B 46 8A 20 83</patch>
+        <patch offset="0x27F66">34 06 B6 00 22 85 20 26 75 FC 38 01 43 53 54 46 84 E0 26 6A B6 0E 71 7E FE 13 01 80 3A 11 96 3A</patch>
+        <patch offset="0x27F86">11 B7 38 08 39</patch>
+        <patch offset="0x27FE0">51 26 78 1D 35 06 10 38 BD 80 A4 10 39 3B</patch>
+        <patch offset="0x27FF6">FF 66</patch>
+    </rom>
+    <rom index="1">
+        <part>00 2B</part>
+    </rom>
+    <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
+        <DSW0/>
+        <dip name="Coin A" bits="0,2" ids="4/1,3/1,2/1,1/5,1/4,1/3,1/2,1/1"/>
+        <dip name="Coin B" bits="3,5" ids="4/1,3/1,2/1,1/5,1/4,1/3,1/2,1/1"/>
+        <dip name="Cabinet" bits="6" ids="Cocktail,Upright"/>
+        <dip name="Flip Screen" bits="7" ids="On,Off"/>
+        <DSW1/>
+        <dip name="Difficulty" bits="8,9" ids="Hardest,Easy,Hard,Medium"/>
+        <dip name="Demo Sounds" bits="10" ids="Off,On"/>
+        <dip name="Bonus" bits="12,13" ids="40k,20k,40k &amp; *80k,30k &amp; *60k"/>
+        <dip name="Lives" bits="14,15" ids="Infinite,4,3,2"/>
+        <dip name="Turbo" ids="off,on" bits="16"/>
+    </switches>
+    <buttons names="Kick,Jump,Punch,Start,Coin,Core credits,Test,Service" default="A,B,X,Start,Select,L2,R2,L3" count="3"/>
+</misterromdescription>

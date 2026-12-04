@@ -32,7 +32,9 @@
     <joystick>8</joystick>
     <region>World</region>
     <rom index="0" zip="3wondersh.zip|3wonders.zip" md5="None" address="0x30000000" asm_md5="9e78eb9c9944cc9ea26c5a83d4980c96">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 04 40 04 40 05 FF FF
             FF FF FF FF FF FF FF FF

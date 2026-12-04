@@ -5,12 +5,12 @@ The following arcade titles are compatible with this core. Generate
 the required .rom file using the mra tool (read below).
 Place the *.rom files in Assets/jtmzone/common
 
-Mega Zone (program code L) --> megazone.rom
-Mega Zone (unknown program code 1) --> megazonea.rom
-Mega Zone (unknown program code 2) --> megazoneb.rom
-Mega Zone (program code H) --> megazoneh.rom
-Mega Zone (program code I) --> megazonei.rom
-Mega Zone (program code J) --> megazonej.rom
+Mega Zone (version L) --> megazone.rom
+Mega Zone (unknown version 1) --> megazonea.rom
+Mega Zone (unknown version 2) --> megazoneb.rom
+Mega Zone (version H) --> megazoneh.rom
+Mega Zone (version I) --> megazonei.rom
+Mega Zone (version J) --> megazonej.rom
 
 
 These files are generated using the mra tool in:

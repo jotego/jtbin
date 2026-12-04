@@ -82,7 +82,7 @@
     </rom>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 32</part>
+        <part>05 17</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="df,ff">
         <DSW0/>

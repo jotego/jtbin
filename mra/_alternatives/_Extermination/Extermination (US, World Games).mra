@@ -46,7 +46,8 @@
              bit 2 = 3 MHz for FM module
              bit 3 = Kabuki Z with different memory map
              bit 4 = 13 bits tilemap code
-             bit 5 = PSG channels summed, not shorted -->
+             bit 5 = PSG channels summed, not shorted
+             Byte 2: PCB index for the audio gain (mem.yaml) -->
         <part>
             03 00 00 00 </part>
         <!-- maincpu - starts at 0x0 - length 0x20000 (17 bits) -->
@@ -82,7 +83,7 @@
     </rom>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 71</part>
+        <part>05 42</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

@@ -76,10 +76,10 @@
         <!-- proms - starts at 0x490000 -->
         <!-- Total 0x490000 bytes - 4672 kBytes -->
     </rom>
-    <nvram index="2" size="28833"/>
+    <nvram index="2" size="128"/>
     <!-- 8-pxl black frame on sides. -->
     <rom index="1">
-        <part>20 60</part>
+        <part>20 4A</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="20" default="ff,7b,ff">
         <COINS_DSW3/>

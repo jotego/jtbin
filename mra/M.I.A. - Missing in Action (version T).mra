@@ -82,9 +82,9 @@
         <part name="808a18.f16" crc="eb95aede"/>
         <!-- Total 0x490200 bytes - 4672 kBytes -->
     </rom>
-    <nvram index="2" size="28833"/>
+    <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 BC</part>
+        <part>00 6C</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="20" default="ff,2e,ff">
         <DSW1/>

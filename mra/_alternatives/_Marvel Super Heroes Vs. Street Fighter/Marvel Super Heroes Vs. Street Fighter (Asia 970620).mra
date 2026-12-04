@@ -31,18 +31,19 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="mshvsfa1.zip|mshvsf.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="9b58e2710001b4d2d30d913541f5a7c9">
-        <!--  -->
+    <rom index="0" zip="mshvsfa1.zip|mshvsf.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="c4a18d60d4edd2e666d14ae750bd606e">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 10 00 11 00 31 00 B1
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="mshvsfa.key" crc="6810a3af"/>
-        <!-- maincpu - starts at 0x14 - length 0x400000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x400000 (22 bits) -->
         <part name="mvsa.03" crc="92ef1933"/>
         <part name="mvsa.04" crc="4b24373c"/>
         <part name="mvs.05" crc="ac180c1c"/>
@@ -51,17 +52,17 @@
         <part name="mvs.08a" crc="c2813884"/>
         <part name="mvs.09b" crc="3ba08818"/>
         <part name="mvs.10b" crc="cf0dba98"/>
-        <!-- audiocpu - starts at 0x400014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x400000 - length 0x40000 (18 bits) -->
         <part name="mvs.01" crc="68252324"/>
         <part name="mvs.02" crc="b34e773d"/>
-        <!-- qsound - starts at 0x440014 - length 0x800000 (23 bits) -->
+        <!-- qsound - starts at 0x440000 - length 0x800000 (23 bits) -->
         <interleave output="16">
             <part name="mvs.11m" crc="86219770" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="mvs.12m" crc="f2fd7f68" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0xC40014 - length 0x2000000 (25 bits) -->
+        <!-- gfx - starts at 0xC40000 - length 0x2000000 (25 bits) -->
         <interleave output="64">
             <part name="mvs.13m" crc="29b05fd9" map="00000021"/>
             <part name="mvs.15m" crc="faddccf1" map="00002100"/>
@@ -74,9 +75,9 @@
             <part name="mvs.18m" crc="c1228b35" map="00210000"/>
             <part name="mvs.20m" crc="366cc6c2" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x2C40014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x2C40000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x2C42014 bytes - 45320 kBytes -->
+        <!-- Total 0x2C42000 bytes - 45320 kBytes -->
     </rom>
     <rom index="2">
         <part>

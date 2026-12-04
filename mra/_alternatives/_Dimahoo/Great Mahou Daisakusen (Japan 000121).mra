@@ -31,42 +31,43 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="gmahou.zip|dimahoo.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="fbf2c537cbdb9de26f34c884a39afc56">
-        <!--  -->
+    <rom index="0" zip="gmahou.zip|dimahoo.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="98f771fcbada91395b2042c9a7ad630f">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 08 00 09 00 29 00 69
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="gmahou.key" crc="76a5e659"/>
-        <!-- maincpu - starts at 0x14 - length 0x200000 (21 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x200000 (21 bits) -->
         <part name="gmdj.03" crc="cd6979e3"/>
         <part name="gmd.04" crc="37485567"/>
         <part name="gmd.05" crc="da269ffb"/>
         <part name="gmd.06" crc="55b483c9"/>
-        <!-- audiocpu - starts at 0x200014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x200000 - length 0x40000 (18 bits) -->
         <part name="gmd.01" crc="3f9bc985"/>
         <part name="gmd.02" crc="3fd39dde"/>
-        <!-- qsound - starts at 0x240014 - length 0x800000 (23 bits) -->
+        <!-- qsound - starts at 0x240000 - length 0x800000 (23 bits) -->
         <interleave output="16">
             <part name="gmd.11m" crc="06a65542" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="gmd.12m" crc="50bc7a31" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0xA40014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0xA40000 - length 0x1000000 (24 bits) -->
         <interleave output="64">
             <part name="gmd.13m" crc="80dd19f0" map="00000021"/>
             <part name="gmd.15m" crc="dfd93a78" map="00002100"/>
             <part name="gmd.17m" crc="16356520" map="00210000"/>
             <part name="gmd.19m" crc="dfc33031" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1A40014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1A40000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1A42014 bytes - 26888 kBytes -->
+        <!-- Total 0x1A42000 bytes - 26888 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -83,7 +84,7 @@
     <nvram index="2" size="128"/>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 80</part>
+        <part>05 5F</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

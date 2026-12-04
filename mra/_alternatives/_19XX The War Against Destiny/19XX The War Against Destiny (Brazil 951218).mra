@@ -31,33 +31,34 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="19xxb.zip|19xx.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="4394816c7af2ab78621a7f1df5599802">
-        <!--  -->
+    <rom index="0" zip="19xxb.zip|19xx.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="c8931508a195c525caf037fe4d6053ff">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 0A 80 0A 80 1A 80 5A
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="19xxb.key" crc="4200e334"/>
-        <!-- maincpu - starts at 0x14 - length 0x280000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x280000 (22 bits) -->
         <part name="19xb.03a" crc="341bdf4a"/>
         <part name="19xb.04a" crc="dff8069e"/>
         <part name="19xb.05a" crc="a47a92a8"/>
         <part name="19xb.06a" crc="c52df10d"/>
         <part name="19x.07" crc="61c0296c"/>
-        <!-- audiocpu - starts at 0x280014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x280000 - length 0x20000 (17 bits) -->
         <part name="19x.01" crc="ef55195e"/>
-        <!-- qsound - starts at 0x2A0014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x2A0000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="19x.11m" crc="d38beef3" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="19x.12m" crc="d47c96e2" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x6A0014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x6A0000 - length 0x1000000 (24 bits) -->
         <interleave output="64">
             <part name="19x.13m" crc="427aeb18" map="00000021"/>
             <part name="19x.15m" crc="63bdbf54" map="00002100"/>
@@ -71,9 +72,9 @@
             <part name="19x.18m" crc="2213e798" map="00210000"/>
             <part name="19x.20m" crc="ab9d5b96" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x16A0014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x16A0000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x16A2014 bytes - 23176 kBytes -->
+        <!-- Total 0x16A2000 bytes - 23176 kBytes -->
     </rom>
     <rom index="2">
         <part>

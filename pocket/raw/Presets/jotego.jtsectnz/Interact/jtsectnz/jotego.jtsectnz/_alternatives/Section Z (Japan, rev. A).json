@@ -231,7 +231,7 @@
 				"persist": false,
 				"writeonly": true,
 				"address": "0xfa000000",
-				"defaultval": 65343,
+				"defaultval": 16383,
 				"value": 0
 			}
 		],

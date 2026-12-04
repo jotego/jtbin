@@ -106,9 +106,8 @@
         <part name="prom10.4j" crc="261c93bc"/>
         <!-- Total 0x234200 bytes - 2256 kBytes -->
     </rom>
-    <nvram index="2" size="12288"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 31</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ef">
         <DSW/>

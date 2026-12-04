@@ -31,7 +31,7 @@
     <rbf>jtcps15</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="wofu.zip|wof.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="68f53e78ec9fd959f0357633cc80fff5">
+    <rom index="0" zip="wofu.zip|wof.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="d4552e21d1153ca3bc5ccc2329871165">
         <!--  -->
         <part>
             00 04 80 04 80 0C 80 1C
@@ -39,7 +39,7 @@
             FF FF FF FF FF FF 22 24
             26 28 2A 00 00 2C 10 08
             04 00 25 40 88 73 FF 20
-            FF FF FF FF FF FF FF FF
+            FF 00 FF FF FF FF FF FF
             01 23 45 67 54 16 30 72
             51 51 51 FF FF FF FF FF
         </part>
@@ -84,7 +84,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 C0</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff">
         <DSWC/>

@@ -31,24 +31,25 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="mmancp2u.zip|megaman.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="c4ef4e6a045b6bc8b64274573ffabb81">
-        <!--  -->
+    <rom index="0" zip="mmancp2u.zip|megaman.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="8246584583ffd543a4084a606ec22c91">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 06 80 06 80 16 80 56
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="mmancp2u.key" crc="17ca6659"/>
-        <!-- maincpu - starts at 0x14 - length 0x180000 (21 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x180000 (21 bits) -->
         <part name="rcmu.03b" crc="c39f037f"/>
         <part name="rcmu.04b" crc="cd6f5e99"/>
         <part name="rcm.05b" crc="4376ea95"/>
-        <!-- audiocpu - starts at 0x180014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x180000 - length 0x20000 (17 bits) -->
         <part name="rcm.01" crc="d60cf8a3"/>
-        <!-- qsound - starts at 0x1A0014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x1A0000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="rcm.51" crc="b6d07080" map="12"/>
         </interleave>
@@ -73,7 +74,7 @@
         <interleave output="16">
             <part name="rcm.58" crc="f6c1f87b" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x5A0014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x5A0000 - length 0x1000000 (24 bits) -->
         <part repeat="0x800000"> FF</part>
         <interleave output="64">
             <part name="rcm.73" crc="774c6e04" map="00000021"/>
@@ -99,9 +100,9 @@
             <part name="rcm.86" crc="6d974ebd" map="00210000"/>
             <part name="rcm.96" crc="7da4cd24" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x15A0014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x15A0000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x15A2014 bytes - 22152 kBytes -->
+        <!-- Total 0x15A2000 bytes - 22152 kBytes -->
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">

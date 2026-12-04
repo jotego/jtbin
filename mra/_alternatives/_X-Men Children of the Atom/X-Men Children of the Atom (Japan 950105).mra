@@ -31,18 +31,19 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="xmcotaj.zip|xmcota.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="18f3a4bc24ca5e37f987a49452c51f54">
-        <!--  -->
+    <rom index="0" zip="xmcotaj.zip|xmcota.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="3a4f87a73a6adf9042835be77f0e585b">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 10 00 11 00 21 00 A1
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="xmcotaj.key" crc="d278b4ac"/>
-        <!-- maincpu - starts at 0x14 - length 0x400000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x400000 (22 bits) -->
         <part name="xmnj.03e" crc="0df29f5f"/>
         <part name="xmnj.04e" crc="4a65833b"/>
         <part name="xmn.05a" crc="ac0d7759"/>
@@ -51,17 +52,17 @@
         <part name="xmn.08a" crc="f712d44f"/>
         <part name="xmn.09a" crc="9241cae8"/>
         <part name="xmn.10a" crc="53c0eab9"/>
-        <!-- audiocpu - starts at 0x400014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x400000 - length 0x40000 (18 bits) -->
         <part name="xmn.01a" crc="40f479ea"/>
         <part name="xmn.02a" crc="39d9b5ad"/>
-        <!-- qsound - starts at 0x440014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x440000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="xmn.11m" crc="c848a6bc" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="xmn.12m" crc="729c188f" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x840014 - length 0x2000000 (25 bits) -->
+        <!-- gfx - starts at 0x840000 - length 0x2000000 (25 bits) -->
         <interleave output="64">
             <part name="xmn.13m" crc="bf4df073" map="00000021"/>
             <part name="xmn.15m" crc="4d7e4cef" map="00002100"/>
@@ -74,9 +75,9 @@
             <part name="xmn.18m" crc="015a7c4c" map="00210000"/>
             <part name="xmn.20m" crc="9dde2758" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x2840014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x2840000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x2842014 bytes - 41224 kBytes -->
+        <!-- Total 0x2842000 bytes - 41224 kBytes -->
     </rom>
     <rom index="2">
         <part>

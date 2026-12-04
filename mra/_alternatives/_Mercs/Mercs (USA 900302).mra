@@ -32,7 +32,9 @@
     <joystick>8</joystick>
     <region>World</region>
     <rom index="0" zip="mercsur1.zip|mercs.zip" md5="None" address="0x30000000" asm_md5="04c9aebe115e425e22e73fae1c3bf9d8">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 04 40 04 40 05 FF FF
             FF FF FF FF FF FF FF FF
@@ -79,7 +81,7 @@
     </rom>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 80</part>
+        <part>05 53</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,fc,9f">
         <DSWA/>

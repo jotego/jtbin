@@ -31,31 +31,32 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="spf2td.zip|spf2t.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="ba9d514aaf3921ecf719a851df49339a">
-        <!--  -->
+    <rom index="0" zip="spf2td.zip|spf2t.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="30dab7e686bb681add1b8dc95a4ef8b8">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 04 00 05 00 15 00 45
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="phoenix.key" crc="2cf772b0"/>
-        <!-- maincpu - starts at 0x14 - length 0x100000 (20 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x100000 (20 bits) -->
         <part name="pzfu_d.03a" crc="7836b903"/>
         <part name="pzf.04" crc="b80649e2"/>
-        <!-- audiocpu - starts at 0x100014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x100000 - length 0x40000 (18 bits) -->
         <part name="pzf.01" crc="600fb2a3"/>
         <part name="pzf.02" crc="496076e0"/>
-        <!-- qsound - starts at 0x140014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x140000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="pzf.11m" crc="78442743" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="pzf.12m" crc="399d2c7b" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x540014 - length 0xC00000 (24 bits) -->
+        <!-- gfx - starts at 0x540000 - length 0xC00000 (24 bits) -->
         <part repeat="0x800000"> FF</part>
         <interleave output="64">
             <part name="pzf.14m" crc="2d4881cb" map="00000021"/>
@@ -63,9 +64,9 @@
             <part name="pzf.18m" crc="e43aac33" map="00210000"/>
             <part name="pzf.20m" crc="7f536ff1" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1140014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1140000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1142014 bytes - 17672 kBytes -->
+        <!-- Total 0x1142000 bytes - 17672 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -81,7 +82,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 35</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

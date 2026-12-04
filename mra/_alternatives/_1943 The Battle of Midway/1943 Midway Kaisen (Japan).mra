@@ -44,8 +44,8 @@
         <interleave output="16">
             <part name="bm04.5h" crc="46cb9d3d" map="12"/>
         </interleave>
-        <!-- MAP1_START -->
         <!-- JTFRAME_BA1_START -->
+        <!-- MAP1_START -->
         <!-- tilerom - starts at 0x38000 - length 0x10000 (16 bits) -->
         <interleave output="16">
             <part name="bm14.5f" crc="4d3c6401" map="12"/>
@@ -117,7 +117,7 @@
     </rom>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 51</part>
+        <part>05 12</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="f8,ff">
         <DSWA/>

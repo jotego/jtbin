@@ -63,7 +63,7 @@
         <!-- Total 0x100100 bytes - 1024 kBytes -->
     </rom>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 A5</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,20,fd">
         <DSW1/>

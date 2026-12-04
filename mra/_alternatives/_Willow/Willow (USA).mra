@@ -32,7 +32,9 @@
     <joystick>8</joystick>
     <region>World</region>
     <rom index="0" zip="willowu.zip|willow.zip" md5="None" address="0x30000000" asm_md5="b692e6ca608e1704249ec551f4d1242d">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 04 40 04 40 05 FF FF
             FF FF FF FF FF FF FF FF
@@ -78,7 +80,7 @@
         <!-- Total 0x450000 bytes - 4416 kBytes -->
     </rom>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 5F</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff,fa">
         <DSWA/>

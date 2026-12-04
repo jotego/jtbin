@@ -31,10 +31,10 @@
     <rbf>jts16b</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="toryumon.zip" md5="None" address="0x30000000" asm_md5="1af2f900df45b579cdbd5afab88def89">
+    <rom index="0" zip="toryumon.zip" md5="None" address="0x30000000" asm_md5="38a038954ed73dfcb8417d0042ab1d4f">
         <!--  -->
         <part>
-            00 00 00 00 00 00 00 00
+            01 00 00 00 00 00 00 00
             00 00 00 00 00 00 00 00
             00 00 00 00 00 00 00 00
             20 00 00 00 00 00 00 00

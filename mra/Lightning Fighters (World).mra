@@ -61,10 +61,10 @@
         <!-- z-tilemap - starts at 0x2D0000 -->
         <!-- Total 0x2D0000 bytes - 2880 kBytes -->
     </rom>
-    <nvram index="2" size="41153"/>
-    <!-- Vertical screen. -->
+    <nvram index="2" size="2176"/>
+    <!-- Vertical screen. 8-pxl black frame on sides. -->
     <rom index="1">
-        <part>01 80</part>
+        <part>21 A7</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="20" default="5e,ff,fd">
         <DSW1/>

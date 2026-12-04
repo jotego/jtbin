@@ -31,32 +31,33 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="ecofghtru.zip|ecofghtr.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="eaf77e47cca677daa96d6d5cef43273c">
-        <!--  -->
+    <rom index="0" zip="ecofghtru.zip|ecofghtr.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="95b432ed4c58e36f667aa2eb860c1205">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 08 80 08 80 18 80 48
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FE FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FE 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="ecofghtru.key" crc="611aa137"/>
-        <!-- maincpu - starts at 0x14 - length 0x200000 (21 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x200000 (21 bits) -->
         <part name="uecu.03a" crc="22d88a4d"/>
         <part name="uecu.04a" crc="6436cfcd"/>
         <part name="uecu.05a" crc="336f121b"/>
         <part name="uecu.06a" crc="6f99d984"/>
-        <!-- audiocpu - starts at 0x200014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x200000 - length 0x20000 (17 bits) -->
         <part name="uec.01" crc="c235bd15"/>
-        <!-- qsound - starts at 0x220014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x220000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="uec.11m" crc="81b25d39" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="uec.12m" crc="27729e52" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x620014 - length 0xC00000 (24 bits) -->
+        <!-- gfx - starts at 0x620000 - length 0xC00000 (24 bits) -->
         <interleave output="64">
             <part name="uec.13m" crc="dcaf1436" map="00000021"/>
             <part name="uec.15m" crc="2807df41" map="00002100"/>
@@ -69,9 +70,9 @@
             <part name="uec.18m" crc="b167ae12" map="00210000"/>
             <part name="uec.20m" crc="1064bdc2" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1220014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1220000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1222014 bytes - 18568 kBytes -->
+        <!-- Total 0x1222000 bytes - 18568 kBytes -->
     </rom>
     <rom index="2">
         <part>

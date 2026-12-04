@@ -31,7 +31,7 @@
     <rbf>jtgng</rbf>
     <joystick>4</joystick>
     <region>World</region>
-    <rom index="0" zip="gngt.zip|gng.zip" md5="None" asm_md5="713a7b3018709f387b8fdabfb92e8d43">
+    <rom index="0" zip="gngt.zip|gng.zip" md5="None" asm_md5="f7841af4a6e802c78d305425536b8531">
         <!-- maincpu - starts at 0x0 - length 0x14000 (17 bits) -->
         <part name="mmt03d.8n" crc="fb040b42"/>
         <part name="mmt04d.10n" crc="652406f6"/>
@@ -59,7 +59,7 @@
             <part name="mm10.1e" crc="7302529d" map="1000"/>
         </interleave>
         <!-- JTFRAME_BA3_START -->
-        <!-- sprites - starts at 0x40000 - length 0x18000 (17 bits) -->
+        <!-- sprites - starts at 0x40000 - length 0x20000 (17 bits) -->
         <interleave output="16">
             <part name="mm14.4l" crc="6aaf12f9" map="01"/>
             <part name="mm17.4n" crc="93e50a8f" map="10"/>
@@ -72,7 +72,29 @@
             <part name="mm12.1l" crc="7780a925" map="01"/>
             <part name="mm15.1n" crc="bc1fe02d" map="10"/>
         </interleave>
-        <!-- Total 0x58000 bytes - 352 kBytes -->
+        <part repeat="0x8000"> FF</part>
+        <!-- Total 0x60000 bytes - 384 kBytes -->
+        <patch offset="0x21982">01 01 8E 8F 01 01</patch>
+        <patch offset="0x21A02">02 02 4C 4F 03 03</patch>
+        <patch offset="0x21D46">00 00</patch>
+        <patch offset="0x2DE82">        00 00 C0 C0 00 00 40 5F 1F 1F 00 FF E1 E1 00 E3
+        01 01 00 01 01 01 40 43 02 02 40 43 02 02 40 43
+        02 02 40 43 02 02 20 23 02 02 20 23 02 02 20 23
+        02 02 40 43 02 02 40 43 02 02 40 43 02 02 00 00
+        00 00 FC FC 00 00 03 03 80 80
+    </patch>
+        <patch offset="0x2DF0E">        00 00 8E 8E 00 00 00 FF FF FF 00 FF 09 09 00 09
+        31 31 80 81 00 00 80 83 02 02 80 83 02 02 80 83
+        01 01 80 83 01 01 80 81 01 01 40 41 00 00 40 41
+        00 00 00 00 00 00 00 00 00 00 3F 3F 00 00 F0 F0
+        00 00
+    </patch>
+        <patch offset="0x2DF86">        00 00 80 80 00 00 80 8E 04 04 00 FF DF DF 00 CB
+        35 35 00 00 00 00 80 80 00 00 80 80 00 00 80 80
+        00 00 80 80 00 00 80 80 00 00 80 80 00 00 80 80
+        00 00 80 80 00 00 80 80 00 00 00 00 00 00 9F 9F
+        00 00 60 60 00 00
+    </patch>
     </rom>
     <rom index="1">
         <part>00 7F</part>

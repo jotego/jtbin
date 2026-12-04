@@ -134,7 +134,7 @@
         <!-- Total 0x42C000 bytes - 4272 kBytes -->
     </rom>
     <rom index="1">
-        <part>00 FF</part>
+        <part>00 8F</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,df,ff,ff">
         <DSW1/>

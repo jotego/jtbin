@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "spool3i.rom"
-			},
-			{
-				"id": 2,
-				"filename": "spool3i.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x8000"
+				"data": "0xA300"
 			},
 			{
 				"address": "0xfc000000",

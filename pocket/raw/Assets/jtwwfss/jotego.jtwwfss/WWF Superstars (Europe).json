@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "wwfsstar.rom"
-			},
-			{
-				"id": 2,
-				"filename": "wwfsstar.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x8000"
+				"data": "0xBB00"
 			},
 			{
 				"address": "0xfc000000",

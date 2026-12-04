@@ -31,27 +31,28 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="jyangoku.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="7ae7b0471ea7dde0b0ff13962bfddcc8">
-        <!--  -->
+    <rom index="0" zip="jyangoku.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="050e5b5ce4528056159b093b134f45af">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 02 80 02 80 12 80 52
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="jyangoku.key" crc="95b0a560"/>
-        <!-- maincpu - starts at 0x14 - length 0x80000 (19 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x80000 (19 bits) -->
         <part name="majj.03" crc="4614a3b2"/>
-        <!-- audiocpu - starts at 0x80014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x80000 - length 0x20000 (17 bits) -->
         <part name="maj.01" crc="1fe8c213"/>
-        <!-- qsound - starts at 0xA0014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0xA0000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="maj5_a.simm5" crc="5ad9ee53" map="01"/>
             <part name="maj5_b.simm5" crc="efb3dbfb" map="10"/>
         </interleave>
-        <!-- gfx - starts at 0x4A0014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x4A0000 - length 0x1000000 (24 bits) -->
         <interleave output="64">
             <part name="maj1_d.simm1" crc="ba0fe27b" map="00000001"/>
             <part name="maj1_c.simm1" crc="2cd141bf" map="00000010"/>
@@ -62,9 +63,9 @@
             <part name="maj3_b.simm3" crc="ec737d9d" map="01000000"/>
             <part name="maj3_a.simm3" crc="c23b6f22" map="10000000"/>
         </interleave>
-        <!-- firmware - starts at 0x14A0014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x14A0000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x14A2014 bytes - 21128 kBytes -->
+        <!-- Total 0x14A2000 bytes - 21128 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -80,7 +81,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 E9</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

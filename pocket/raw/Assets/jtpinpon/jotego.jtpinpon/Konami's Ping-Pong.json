@@ -15,7 +15,7 @@
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0xC100"
+				"data": "0xCF00"
 			},
 			{
 				"address": "0xfc000000",

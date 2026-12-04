@@ -73,7 +73,6 @@
         <part name="prom27.j3" crc="e616ae85"/>
         <!-- Total 0x2B4200 bytes - 2768 kBytes -->
     </rom>
-    <nvram index="2" size="12288"/>
     <rom index="1">
         <part>00 80</part>
     </rom>

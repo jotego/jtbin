@@ -63,7 +63,7 @@
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 5,
+				"defaultval": 7,
 				"value": 0,
 				"mask": "0xFFFFF8FF",
 				"options": [
@@ -299,7 +299,7 @@
 				"persist": false,
 				"writeonly": true,
 				"address": "0xfa000000",
-				"defaultval": 8388607,
+				"defaultval": 16777087,
 				"value": 0
 			}
 		],

@@ -31,16 +31,16 @@
     <rbf>jtrastan</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="rastana.zip|rastan.zip|cchip.zip" md5="None" address="0x30000000" asm_md5="8b8c2cddd7ec66ea1add2079da6d352c">
+    <rom index="0" zip="rastana.zip|rastan.zip|cchip.zip" md5="None" address="0x30000000" asm_md5="5876255510b8d1a193234d6026eb135d">
         <!-- 
-  0[0]: rastan     Rastan hardware
-  0[1]: opwolf     Operation Wolf hardware
-  0[2]: rbisland   Rainbow Islands
-  0[3]: cchip      C-chip present
+  3[0]: rastan     Rastan hardware
+  3[1]: opwolf     Operation Wolf hardware
+  3[2]: rbisland   Rainbow Islands
+  3[3]: cchip      C-chip present
 1[7:0]: gun_xoff8  Light-gun X offset (signed)
 2[7:0]: gun_yoff8  Light-gun Y offset (signed) -->
         <part>
-            01 00 00 00 00 00 00 00
+            00 00 00 01 00 00 00 00
         </part>
         <!-- maincpu - starts at 0x0 - length 0x80000 (19 bits) -->
         <interleave output="16">
@@ -89,7 +89,7 @@
     </rom>
     <nvram index="2" size="77857"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 28</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="fe,ff">
         <DSWA/>

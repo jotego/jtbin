@@ -1,0 +1,121 @@
+<!--          FPGA arcade hardware by Jotego
+
+              This core is available for hardware compatible with MiST and MiSTer
+              Other FPGA systems may be supported by the time you read this.
+              This work is not mantained by the MiSTer project. Please contact the
+              core author for issues and updates.
+
+              (c) Jose Tejada, 2026. Please support this research
+              Patreon: https://patreon.com/jotego
+
+              The author does not endorse or participate in illegal distribution
+              of copyrighted material. This work can be used with compatible
+              software. This software can be homebrew projects or legally
+              obtained memory dumps of compatible games.
+
+              This file license is GNU GPLv2.
+              You can read the whole license file in
+              https://opensource.org/licenses/gpl-2.0.php
+
+-->
+
+<misterromdescription>
+    <about author="jotego" webpage="https://patreon.com/jotego" twitter="@topapate" source="https://jotego/jtcores"/>
+    <rotation>horizontal</rotation>
+    <name>Double Dragon II: The Revenge (World) (Fast)</name>
+    <setname>ddragon2-fast</setname>
+    <mameversion>0282</mameversion>
+    <year>1988</year>
+    <manufacturer>Technos Japan</manufacturer>
+    <players>2</players>
+    <rbf>jtdd2</rbf>
+    <joystick>8</joystick>
+    <region>World</region>
+    <rom index="0" zip="ddragon2.zip" md5="None" asm_md5="ee5ff67deb739a89fc27b6fc0ca78e2b">
+        <!-- maincpu - starts at 0x0 - length 0x28000 (18 bits) -->
+        <part name="26aa-03.bin" crc="44dd5d4b"/>
+        <part name="26ab-0.bin" crc="49ddddcd"/>
+        <part name="26ac-0e.63" crc="57acad2c"/>
+        <part name="26ac-0e.63" crc="57acad2c"/>
+        <part name="26a9-04.bin" crc="f2cfc649"/>
+        <!-- JTFRAME_BA1_START -->
+        <!-- soundcpu - starts at 0x28000 - length 0x8000 (15 bits) -->
+        <part name="26ad-0.bin" crc="75e36cd6"/>
+        <!-- ADPCM0_START -->
+        <!-- oki - starts at 0x30000 - length 0x50000 (19 bits) -->
+        <part name="26j6-0.bin" crc="a84b2a29"/>
+        <part name="26j7-0.bin" crc="bc6a48d5"/>
+        <part repeat="0x10000"> FF</part>
+        <!-- CHAR_START -->
+        <!-- JTFRAME_BA2_START -->
+        <!-- chars - starts at 0x80000 - length 0x10000 (16 bits) -->
+        <part name="26a8-0e.19" crc="4e80cd36"/>
+        <!-- SCR_START -->
+        <!-- tiles - starts at 0x90000 - length 0x80000 (19 bits) -->
+        <interleave output="16">
+            <part name="26j4-0.bin" crc="a8c93e76" map="01"/>
+            <part name="26j5-0.bin" crc="ee555237" map="10"/>
+        </interleave>
+        <part repeat="0x40000"> FF</part>
+        <!-- JTFRAME_BA3_START -->
+        <!-- OBJ_START -->
+        <!-- sprites - starts at 0x110000 - length 0x100000 (20 bits) -->
+        <interleave output="16">
+            <part name="26j0-0.bin" crc="db309c84" map="01"/>
+            <part name="26j2-0.bin" crc="589564ae" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="26j1-0.bin" crc="c3081e0c" map="01"/>
+            <part name="26j3-0.bin" crc="daf040d6" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="26af-0.bin" crc="3a615aad" map="01"/>
+            <part name="26a10-0.bin" crc="6d16d889" map="10"/>
+        </interleave>
+        <part repeat="0x40000"> FF</part>
+        <!-- MCU_START -->
+        <!-- sub - starts at 0x210000 - length 0x10000 (16 bits) -->
+        <part name="26ae-0.bin" crc="ea437867"/>
+        <!-- JTFRAME_PROM_START -->
+        <!-- proms - starts at 0x220000 - length 0x100 (8 bits) -->
+        <part name="21j-k-0" crc="fdb130a9"/>
+        <!-- Total 0x220100 bytes - 2176 kBytes -->
+        <patch offset="0x2001B">BD FD 18</patch>
+        <patch offset="0x20056">7E FE 02</patch>
+        <patch offset="0x27D18">11 3D 01 7E FE 95</patch>
+        <patch offset="0x27E02">10 38 8E 20 81 10 8E 28 00 10 86 01 7C 11 38 12 10 39 EC 1E 8C 21 FD 7E 80 66</patch>
+        <patch offset="0x1FD">7E FC D2 12</patch>
+        <patch offset="0x17DD6">BD FC E8</patch>
+        <patch offset="0x27CD2">7F 21 FF 34 04 C6 05 7E 42 01</patch>
+        <patch offset="0x27CE8">7F 21 FF 8E 20 81 39</patch>
+        <patch offset="0x210042">C3 2A BA</patch>
+        <patch offset="0x210097">C3 99 B9</patch>
+        <patch offset="0x210260">78 07 07 E6 03 C3 6D 02</patch>
+        <patch offset="0x210346">C3 40 BA</patch>
+        <patch offset="0x21B999">3A FD C1 B7 C2 20 BA 3A 00 C0 FE 41 38 79 FE 62 30 75 E6 07 3D 20 70 3A FF C1 B7 28 3E 2A F9 C1</patch>
+        <patch offset="0x21B9B9">ED 5B B1 C2 ED 52 20 33 2A FB C1 ED 5B B3 C2 ED 52 20 28 3A 00 C0 21 30 C2 BE 20 1F 3D 47 2C 11</patch>
+        <patch offset="0x21B9D9">01 C0 1A BE 20 15 1C 2C 10 F8 3A FF C1 B7 28 0B 3A B5 C2 32 FD C1 AF 32 00 C0 C9 3A 00 C0 4F 06</patch>
+        <patch offset="0x21B9F9">00 21 00 C0 11 30 C2 ED B0 2A F9 C1 22 B1 C2 2A FB C1 22 B3 C2 3E 01 32 FF C1 21 01 C0 CD 9A 00</patch>
+        <patch offset="0x21BA19">3A FD C1 32 B5 C2 C9 AF 32 FF C1 21 01 C0 C3 9A 00 32 26 C2 32 FF C1 C3 45 00</patch>
+        <patch offset="0x21BA40">ED 5B 0A C2 21 21 C2 01 05 00 ED A0 ED A0 ED A0 ED A0 ED A0 ED 53 0A C2 2A 08 C2 3A FD C1 3C 32</patch>
+        <patch offset="0x21BA60">FD C1 FE 4B D0 3A 13 C2 3D 32 13 C2 C8 C3 15 02</patch>
+    </rom>
+    <rom index="1">
+        <part>00 C7</part>
+    </rom>
+    <switches page_id="1" page_name="Switches" base="16" default="ff,96">
+        <DSW0/>
+        <dip name="Coin A" bits="0,2" ids="4/1,3/1,2/1,1/5,1/4,1/3,1/2,1/1"/>
+        <dip name="Coin B" bits="3,5" ids="4/1,3/1,2/1,1/5,1/4,1/3,1/2,1/1"/>
+        <dip name="Cabinet" bits="6" ids="Cocktail,Upright"/>
+        <dip name="Flip Screen" bits="7" ids="On,Off"/>
+        <DSW1/>
+        <dip name="Difficulty" bits="8,9" ids="Hardest,Easy,Hard,Medium"/>
+        <dip name="Demo Sounds" bits="10" ids="Off,On"/>
+        <dip name="Hurricane Kick" bits="11" ids="Easy,Normal"/>
+        <dip name="Timer" bits="12,13" ids="Very Fast,Fast,Slow,Normal"/>
+        <dip name="Lives" bits="14,15" ids="4,3,2,1"/>
+        <dip name="Turbo" ids="off,on" bits="16"/>
+    </switches>
+    <buttons names="Left Attack,Jump,Right Attack,Start,Coin,Core credits,Test,Service" default="Y,X,A,Start,Select,L2,R2,L3" count="3"/>
+</misterromdescription>

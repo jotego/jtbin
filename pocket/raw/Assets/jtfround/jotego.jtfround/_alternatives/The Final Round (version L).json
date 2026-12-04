@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "froundl.rom"
-			},
-			{
-				"id": 2,
-				"filename": "froundl.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0xFA00"
+				"data": "0x4D00"
 			},
 			{
 				"address": "0xfc000000",

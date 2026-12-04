@@ -32,7 +32,9 @@
     <joystick/>
     <region>World</region>
     <rom index="0" zip="mpumpkin.zip" md5="None" address="0x30000000" asm_md5="bce61e3b5079a60c89eb310ec5947167">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 02 40 02 40 03 FF FF
             FF FF FF FF FF FF FF FF
@@ -73,7 +75,7 @@
     </rom>
     <!-- Dial controller reversed. -->
     <rom index="1">
-        <part>00 80 03</part>
+        <part>00 CD 03</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="be,fb,ff,ff">
         <DSWA/>

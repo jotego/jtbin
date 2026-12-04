@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "metafox.rom"
-			},
-			{
-				"id": 2,
-				"filename": "metafox.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x8005"
+				"data": "0x2505"
 			},
 			{
 				"address": "0xfc000000",

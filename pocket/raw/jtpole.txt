@@ -1,0 +1,32 @@
+jtpole - Arcade compatible hardware for Pocket FPGA
+Developed by JOTEGO - https://patreon.com/jotego
+
+The following arcade titles are compatible with this core. Generate
+the required .rom file using the mra tool (read below).
+Place the *.rom files in Assets/jtpole/common
+
+Pole Position (World) --> polepos.rom
+Pole Position II (Japan) --> polepos2.rom
+Pole Position II (Atari) --> polepos2a.rom
+Pole Position II (bootleg) --> polepos2b.rom
+Pole Position (Atari version 1) --> poleposa1.rom
+Pole Position (Atari version 1 on Namco PCB) --> poleposa1n.rom
+Pole Position (Atari version 2) --> poleposa2.rom
+Pole Position (Japan) --> poleposj.rom
+Speed Up (Spanish bootleg of Pole Position) --> ppspeed.rom
+Top Racer (with MB8841 + MB8842, 1984) --> topracer.rom
+Top Racer (with MB8841 + MB8842, 1983) --> topracera.rom
+
+
+These files are generated using the mra tool in:
+https://github.com/sebdel/mra-tools-c/tree/master/release
+
+Boogermann's ORCA tool can also be used to generate the files:
+https://github.com/opengateware/tools-orca
+
+Check out the short tutorial in:
+https://github.com/jotego/jtbin/wiki/Analogue-Pocket-Cores
+
+DISCLAIMER: This PocketFPGA core is licensed to be used only
+with legally owned dumps of videogame data. It is also licensed
+to be used with freeware (homebrew) compatible with the platform.

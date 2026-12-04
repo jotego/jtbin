@@ -87,9 +87,9 @@
         <!-- Adding 8 bytes to the patch offset to make up for the MRA header -->
         <patch offset="0x1076">71 4E 71 4E 71 4E</patch>
     </rom>
-    <nvram index="2" size="28833"/>
+    <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 66</part>
+        <part>00 46</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="20" default="ff,5e,ff">
         <DSW1/>

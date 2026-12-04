@@ -62,10 +62,9 @@
         <part name="pm006e.67" crc="57aec037"/>
         <!-- Total 0x600000 bytes - 6144 kBytes -->
     </rom>
-    <nvram index="2" size="272384"/>
     <!-- Vertical screen. -->
     <rom index="1">
-        <part>01 80</part>
+        <part>01 FF</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSW1/>

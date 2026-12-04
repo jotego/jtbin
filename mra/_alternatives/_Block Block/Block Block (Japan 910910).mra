@@ -66,10 +66,22 @@
         <!-- eeprom - starts at 0x340000 -->
         <!-- Total 0x340000 bytes - 3328 kBytes -->
     </rom>
+    <rom index="2">
+        <part>
+00 11 01 00 00 01 01 03 03 03 00 00 00 00 00 00
+4C 42 31 39 39 30 30 31 FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
+</part>
+    </rom>
     <nvram index="2" size="128"/>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 F3</part>
+        <part>05 68</part>
     </rom>
     <buttons names="button 1,button 2,-,-,Start,Coin,Core credits,Test,Service" default="A,B,Start,Select,L2,R2,L3" count="2"/>
 </misterromdescription>

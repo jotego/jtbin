@@ -75,7 +75,7 @@
         <!-- upd - starts at 0x310000 -->
         <!-- Total 0x310000 bytes - 3136 kBytes -->
     </rom>
-    <nvram index="2" size="315404"/>
+    <nvram index="2" size="32768"/>
     <!-- 8-pxl black frame on sides. -->
     <rom index="1">
         <part>20 80</part>

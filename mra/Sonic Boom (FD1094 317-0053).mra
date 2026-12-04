@@ -102,7 +102,7 @@
     <nvram index="2" size="16384"/>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 AD</part>
+        <part>05 4C</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,7f">
         <DSW1/>

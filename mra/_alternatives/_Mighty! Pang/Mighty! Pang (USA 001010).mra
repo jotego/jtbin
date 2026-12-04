@@ -31,28 +31,29 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="mpangu.zip|mpang.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="22246db29d51880ccaf009d64b3bb4e4">
-        <!--  -->
+    <rom index="0" zip="mpangu.zip|mpang.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="da6f4dc4ff1f0885af41ab0e6771ba96">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 04 80 04 80 14 80 54
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="mpang.key" crc="95354b0f"/>
-        <!-- maincpu - starts at 0x14 - length 0x100000 (20 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x100000 (20 bits) -->
         <part name="mpnu.03" crc="6e7ed03c"/>
         <part name="mpnu.04" crc="de079131"/>
-        <!-- audiocpu - starts at 0x100014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x100000 - length 0x20000 (17 bits) -->
         <part name="mpn.01" crc="90c7adb6"/>
-        <!-- qsound - starts at 0x120014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x120000 - length 0x400000 (22 bits) -->
         <part name="mpn.q1" crc="d21c1f5a"/>
         <part name="mpn.q2" crc="d22090b1"/>
         <part name="mpn.q3" crc="60aa5ef2"/>
         <part name="mpn.q4" crc="3a67d203"/>
-        <!-- gfx - starts at 0x520014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x520000 - length 0x1000000 (24 bits) -->
         <part repeat="0x800000"> FF</part>
         <interleave output="64">
             <part name="mpn.13m" crc="c5f123dc" map="00000021"/>
@@ -60,9 +61,9 @@
             <part name="mpn.17m" crc="cfcd73d2" map="00210000"/>
             <part name="mpn.19m" crc="2db1ffbc" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1520014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1520000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1522014 bytes - 21640 kBytes -->
+        <!-- Total 0x1522000 bytes - 21640 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -78,7 +79,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 4E</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

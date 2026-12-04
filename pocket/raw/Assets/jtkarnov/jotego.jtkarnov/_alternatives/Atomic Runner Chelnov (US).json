@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "chelnovu.rom"
-			},
-			{
-				"id": 2,
-				"filename": "chelnovu.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x4800"
+				"data": "0x3800"
 			},
 			{
 				"address": "0xfc000000",

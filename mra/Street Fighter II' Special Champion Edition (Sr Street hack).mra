@@ -32,7 +32,9 @@
     <joystick>8</joystick>
     <region>World</region>
     <rom index="0" zip="sf2hfsce.zip" md5="None" address="0x30000000">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 06 40 06 40 07 FF FF
             FF FF FF FF FF FF FF FF

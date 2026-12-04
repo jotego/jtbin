@@ -31,33 +31,34 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="sfar2.zip|sfa.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="2558dee640adbc24df0f3e5e17087fe5">
-        <!--  -->
+    <rom index="0" zip="sfar2.zip|sfa.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="9cc7c90e0f42696cdd9c70e0e96dd99f">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 08 00 09 00 19 00 59
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="sfa.key" crc="7c095631"/>
-        <!-- maincpu - starts at 0x14 - length 0x200000 (21 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x200000 (21 bits) -->
         <part name="sfze.03b" crc="2bf5708e"/>
         <part name="sfz.04a" crc="5f99e9a5"/>
         <part name="sfz.05a" crc="0810544d"/>
         <part name="sfz.06" crc="806e8f38"/>
-        <!-- audiocpu - starts at 0x200014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x200000 - length 0x40000 (18 bits) -->
         <part name="sfz.01" crc="ffffec7d"/>
         <part name="sfz.02" crc="45f46a08"/>
-        <!-- qsound - starts at 0x240014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x240000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="sfz.11m" crc="c4b093cd" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="sfz.12m" crc="8bdbc4b4" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x640014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x640000 - length 0x1000000 (24 bits) -->
         <part repeat="0x800000"> FF</part>
         <interleave output="64">
             <part name="sfz.14m" crc="90fefdb3" map="00000021"/>
@@ -65,9 +66,9 @@
             <part name="sfz.18m" crc="41a1e790" map="00210000"/>
             <part name="sfz.20m" crc="a549df98" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1640014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1640000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1642014 bytes - 22792 kBytes -->
+        <!-- Total 0x1642000 bytes - 22792 kBytes -->
     </rom>
     <rom index="2">
         <part>

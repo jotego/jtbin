@@ -96,7 +96,7 @@
     </rom>
     <!-- Vertical screen. -->
     <rom index="1">
-        <part>01 B2</part>
+        <part>01 7F</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSW0/>

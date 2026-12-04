@@ -106,8 +106,8 @@
         <!-- ZOOM_START -->
         <!-- sprites:zoom - starts at 0x1D0000 - length 0x2000 (13 bits) -->
         <part name="epr-6844.ic123" crc="e3ec7bd6"/>
-        <!-- MCU_START -->
         <!-- JTFRAME_PROM_START -->
+        <!-- MCU_START -->
         <!-- mcu - starts at 0x1D2000 - length 0x1000 (12 bits) -->
         <part repeat="0x1000"> FF</part>
         <!-- MAINKEY_START -->
@@ -139,7 +139,7 @@
     </rom>
     <nvram index="2" size="45056"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 52</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,7e,ff">
         <COINAGE/>

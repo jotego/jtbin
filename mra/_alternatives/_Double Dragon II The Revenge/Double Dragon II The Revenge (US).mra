@@ -57,8 +57,8 @@
             <part name="26j5-0.bin" crc="ee555237" map="10"/>
         </interleave>
         <part repeat="0x40000"> FF</part>
-        <!-- JTFRAME_BA3_START -->
         <!-- OBJ_START -->
+        <!-- JTFRAME_BA3_START -->
         <!-- sprites - starts at 0x110000 - length 0x100000 (20 bits) -->
         <interleave output="16">
             <part name="26j0-0.bin" crc="db309c84" map="01"/>
@@ -82,7 +82,7 @@
         <!-- Total 0x220100 bytes - 2176 kBytes -->
     </rom>
     <rom index="1">
-        <part>00 FF</part>
+        <part>00 C7</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,96">
         <DSW0/>

@@ -75,10 +75,9 @@
         </interleave>
         <!-- Total 0x4E0000 bytes - 4992 kBytes -->
     </rom>
-    <nvram index="2" size="34828"/>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 80</part>
+        <part>05 25</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,f1">
         <DSW/>

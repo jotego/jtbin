@@ -31,32 +31,33 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="pzloop2jd.zip|pzloop2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="6545381800fad4f7278d119f319944c0">
-        <!--  -->
+    <rom index="0" zip="pzloop2jd.zip|pzloop2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="cdd88defbd60331fab6432e4bc08008a">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 08 80 08 80 18 80 58
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FD FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FD 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="phoenix.key" crc="2cf772b0"/>
-        <!-- maincpu - starts at 0x14 - length 0x200000 (21 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x200000 (21 bits) -->
         <part name="pl2j_d.03a" crc="1f5d41c9"/>
         <part name="pl2j_d.04a" crc="60721b73"/>
         <part name="pl2j_d.05a" crc="0c39799f"/>
         <part name="pl2j_d.06a" crc="f3974d76"/>
-        <!-- audiocpu - starts at 0x200014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x200000 - length 0x20000 (17 bits) -->
         <part name="pl2.01" crc="35697569"/>
-        <!-- qsound - starts at 0x220014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x220000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="pl2-simm.05a" crc="85d8fbe8" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="pl2-simm.05b" crc="1ed62584" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x620014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x620000 - length 0x1000000 (24 bits) -->
         <interleave output="64">
             <part name="pl2-simm.01c" crc="137b13a7" map="00000001"/>
             <part name="pl2-simm.01d" crc="a2db1507" map="00000010"/>
@@ -67,9 +68,9 @@
             <part name="pl2-simm.03a" crc="b60c9f8e" map="01000000"/>
             <part name="pl2-simm.03b" crc="83fef284" map="10000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1620014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1620000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1622014 bytes - 22664 kBytes -->
+        <!-- Total 0x1622000 bytes - 22664 kBytes -->
     </rom>
     <rom index="2">
         <part>

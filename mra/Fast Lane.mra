@@ -52,7 +52,7 @@
     </rom>
     <!-- Vertical screen. -->
     <rom index="1">
-        <part>01 30</part>
+        <part>01 17</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,5a,ff">
         <DSW1/>

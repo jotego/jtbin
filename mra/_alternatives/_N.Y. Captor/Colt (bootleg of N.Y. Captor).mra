@@ -109,7 +109,7 @@
     <nvram index="2" size="4353"/>
     <!-- Light gun -->
     <rom index="1">
-        <part>02 80</part>
+        <part>02 EB</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="bf,00,fb">
         <DSWA/>

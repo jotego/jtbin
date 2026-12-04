@@ -85,9 +85,9 @@
         <part name="687_i02.7c" crc="e5947501"/>
         <!-- Total 0x330000 bytes - 3264 kBytes -->
     </rom>
-    <nvram index="2" size="315404"/>
+    <nvram index="2" size="32768"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 2B</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="20" default="ff,5e,ff">
         <DSW1/>

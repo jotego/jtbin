@@ -101,7 +101,7 @@
     </rom>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 8C</part>
+        <part>05 31</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="f7,ff">
         <DSW1/>

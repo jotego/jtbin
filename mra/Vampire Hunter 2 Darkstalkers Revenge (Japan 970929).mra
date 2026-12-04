@@ -31,18 +31,19 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="vhunt2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="7788ced3931d1ba923ab5e27b2c329bc">
-        <!--  -->
+    <rom index="0" zip="vhunt2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="6a854752325e70a616b409374a8b0dd6">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 10 00 11 00 31 00 B1
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="vhunt2.key" crc="61306b20"/>
-        <!-- maincpu - starts at 0x14 - length 0x400000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x400000 (22 bits) -->
         <part name="vh2j.03a" crc="9ae8f186"/>
         <part name="vh2j.04a" crc="e2fabf53"/>
         <part name="vh2j.05" crc="de34f624"/>
@@ -51,17 +52,17 @@
         <part name="vh2j.08" crc="ac873dff"/>
         <part name="vh2j.09" crc="eaefce9c"/>
         <part name="vh2j.10" crc="11730952"/>
-        <!-- audiocpu - starts at 0x400014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x400000 - length 0x40000 (18 bits) -->
         <part name="vh2.01" crc="67b9f779"/>
         <part name="vh2.02" crc="aaf15fcb"/>
-        <!-- qsound - starts at 0x440014 - length 0x800000 (23 bits) -->
+        <!-- qsound - starts at 0x440000 - length 0x800000 (23 bits) -->
         <interleave output="16">
             <part name="vh2.11m" crc="38922efd" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="vh2.12m" crc="6e2430af" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0xC40014 - length 0x2000000 (25 bits) -->
+        <!-- gfx - starts at 0xC40000 - length 0x2000000 (25 bits) -->
         <interleave output="64">
             <part name="vh2.13m" crc="3b02ddaa" map="00000021"/>
             <part name="vh2.15m" crc="4e40de66" map="00002100"/>
@@ -74,9 +75,9 @@
             <part name="vh2.18m" crc="778dc4f6" map="00210000"/>
             <part name="vh2.20m" crc="605d9d1d" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x2C40014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x2C40000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x2C42014 bytes - 45320 kBytes -->
+        <!-- Total 0x2C42000 bytes - 45320 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -92,7 +93,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 FF</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

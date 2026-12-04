@@ -31,16 +31,16 @@
     <rbf>jtrastan</rbf>
     <joystick/>
     <region>World</region>
-    <rom index="0" zip="opwolfu.zip|opwolf.zip|cchip.zip" md5="None" address="0x30000000" asm_md5="0fd4ef2d7a1969510df344a14702ece7">
+    <rom index="0" zip="opwolfu.zip|opwolf.zip|cchip.zip" md5="None" address="0x30000000" asm_md5="d37d5e0941e086e859676f2d8932cff1">
         <!-- 
-  0[0]: rastan     Rastan hardware
-  0[1]: opwolf     Operation Wolf hardware
-  0[2]: rbisland   Rainbow Islands
-  0[3]: cchip      C-chip present
+  3[0]: rastan     Rastan hardware
+  3[1]: opwolf     Operation Wolf hardware
+  3[2]: rbisland   Rainbow Islands
+  3[3]: cchip      C-chip present
 1[7:0]: gun_xoff8  Light-gun X offset (signed)
 2[7:0]: gun_yoff8  Light-gun Y offset (signed) -->
         <part>
-            0A 15 E0 00 00 00 00 00
+            01 15 E0 0A 00 00 00 00
         </part>
         <!-- maincpu - starts at 0x0 - length 0x80000 (19 bits) -->
         <interleave output="16">

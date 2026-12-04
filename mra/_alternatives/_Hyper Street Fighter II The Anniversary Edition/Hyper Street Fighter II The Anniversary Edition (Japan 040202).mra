@@ -31,18 +31,19 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="hsf2j.zip|hsf2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="f5668656cc694dc2a0253600120adc0b">
-        <!--  -->
+    <rom index="0" zip="hsf2j.zip|hsf2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="4bb28ba5a233b40d77f80b5c225a7d4b">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 10 00 11 00 31 00 B1
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="hsf2j.key" crc="19455a93"/>
-        <!-- maincpu - starts at 0x14 - length 0x400000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x400000 (22 bits) -->
         <part name="hs2j.03c" crc="6efe661f"/>
         <part name="hs2j.04b" crc="93f2500a"/>
         <part name="hs2j.05" crc="dde34a35"/>
@@ -51,23 +52,23 @@
         <part name="hs2j.08" crc="c9441533"/>
         <part name="hs2j.09" crc="3fc638a8"/>
         <part name="hs2j.10" crc="20d0f9e4"/>
-        <!-- audiocpu - starts at 0x400014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x400000 - length 0x40000 (18 bits) -->
         <part name="hs2.01" crc="c1a13786"/>
         <part name="hs2.02" crc="2d8794aa"/>
-        <!-- qsound - starts at 0x440014 - length 0x800000 (23 bits) -->
+        <!-- qsound - starts at 0x440000 - length 0x800000 (23 bits) -->
         <interleave output="16">
             <part name="hs2.11m" crc="0e15c359" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0xC40014 - length 0x2000000 (25 bits) -->
+        <!-- gfx - starts at 0xC40000 - length 0x2000000 (25 bits) -->
         <interleave output="64">
             <part name="hs2.13m" crc="a6ecab17" map="00000021"/>
             <part name="hs2.15m" crc="10a0ae4d" map="00002100"/>
             <part name="hs2.17m" crc="adfa7726" map="00210000"/>
             <part name="hs2.19m" crc="bb3ae322" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x2C40014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x2C40000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x2C42014 bytes - 45320 kBytes -->
+        <!-- Total 0x2C42000 bytes - 45320 kBytes -->
     </rom>
     <rom index="2">
         <part>

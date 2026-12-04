@@ -31,7 +31,7 @@
     <rbf>jtkiwi</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="tnzsj.zip|tnzs.zip" md5="None" asm_md5="96833c6f69326c2b9018b7b0bdfe046b">
+    <rom index="0" zip="tnzsj.zip|tnzs.zip" md5="None" asm_md5="6ba7b1af3b489d754dc05e9ba2d3ec78">
         <!-- bit 0 = MCU
              bit 1 = color PROM
              bit 2 = Kabuki Z (specific sound features)
@@ -46,9 +46,10 @@
              bit 2 = 3 MHz for FM module
              bit 3 = Kabuki Z with different memory map
              bit 4 = 13 bits tilemap code
-             bit 5 = PSG channels summed, not shorted -->
+             bit 5 = PSG channels summed, not shorted
+             Byte 2: PCB index for the audio gain (mem.yaml) -->
         <part>
-            94 0C 00 00 </part>
+            94 0C 01 00 </part>
         <!-- maincpu - starts at 0x0 - length 0x20000 (17 bits) -->
         <part name="b53-24.u1" crc="d66824c6"/>
         <!-- JTFRAME_BA1_START -->

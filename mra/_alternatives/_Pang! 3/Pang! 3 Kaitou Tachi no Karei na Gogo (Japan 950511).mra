@@ -32,7 +32,9 @@
     <joystick>4</joystick>
     <region>World</region>
     <rom index="0" zip="pang3j.zip|pang3.zip" md5="None" address="0x30000000" asm_md5="410670f7df493e707368d21994199c30">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 04 80 04 80 05 FF FF
             FF FF FF FF FF FF FF FF
@@ -60,6 +62,19 @@
         </interleave>
         <!-- Total 0x560000 bytes - 5504 kBytes -->
     </rom>
+    <rom index="2">
+        <part>
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0B 00 00 40 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 05 95 00 08 41 50 33 4E
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0B 00 00 40 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00 05 95 00 08 41 50 33 4E
+</part>
+    </rom>
+    <nvram index="2" size="128"/>
     <rom index="1">
         <part>00 80</part>
     </rom>

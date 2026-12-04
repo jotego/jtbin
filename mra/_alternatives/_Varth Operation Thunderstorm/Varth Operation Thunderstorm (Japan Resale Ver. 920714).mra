@@ -32,7 +32,9 @@
     <joystick>8</joystick>
     <region>World</region>
     <rom index="0" zip="varthjr.zip|varth.zip" md5="None" address="0x30000000" asm_md5="24afdc70340b3f5a63387c9c34d6f91c">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 04 40 04 40 05 FF FF
             FF FF FF FF FF FF FF FF
@@ -62,7 +64,7 @@
     </rom>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 80</part>
+        <part>05 5E</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,f4,9f">
         <DSWA/>

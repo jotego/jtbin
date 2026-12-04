@@ -10,10 +10,6 @@
 			{
 				"id": 1,
 				"filename": "tokia.rom"
-			},
-			{
-				"id": 2,
-				"filename": "tokia.sav"
 			}
 		],
 		"memory_writes": [

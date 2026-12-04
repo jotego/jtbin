@@ -31,26 +31,27 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="ssf2a.zip|ssf2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="afe74765324f5583550c6e3a23b79dc8">
-        <!--  -->
+    <rom index="0" zip="ssf2a.zip|ssf2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="5219941ba04bfe10ba99d97b87e56809">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 0A 80 0A 80 1A 80 4A
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="ssf2a.key" crc="5fb6013f"/>
-        <!-- maincpu - starts at 0x14 - length 0x280000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x280000 (22 bits) -->
         <part name="ssfa.03b" crc="83a059bf"/>
         <part name="ssfa.04a" crc="5d873642"/>
         <part name="ssfa.05" crc="f8fb4de2"/>
         <part name="ssfa.06b" crc="3185d19d"/>
         <part name="ssfa.07" crc="36e29217"/>
-        <!-- audiocpu - starts at 0x280014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x280000 - length 0x20000 (17 bits) -->
         <part name="ssf.01" crc="eb247e8c"/>
-        <!-- qsound - starts at 0x2A0014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x2A0000 - length 0x400000 (22 bits) -->
         <part name="ssf.q01" crc="a6f9da5c"/>
         <part name="ssf.q02" crc="8c66ae26"/>
         <part name="ssf.q03" crc="695cc2ca"/>
@@ -59,7 +60,7 @@
         <part name="ssf.q06" crc="4e79c951"/>
         <part name="ssf.q07" crc="cdd14313"/>
         <part name="ssf.q08" crc="6f5a088c"/>
-        <!-- gfx - starts at 0x6A0014 - length 0xC00000 (24 bits) -->
+        <!-- gfx - starts at 0x6A0000 - length 0xC00000 (24 bits) -->
         <interleave output="64">
             <part name="ssf.13m" crc="cf94d275" map="00000021"/>
             <part name="ssf.15m" crc="5eb703af" map="00002100"/>
@@ -72,9 +73,9 @@
             <part name="ssf.18m" crc="f5b1b336" map="00210000"/>
             <part name="ssf.20m" crc="459d5c6b" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x12A0014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x12A0000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x12A2014 bytes - 19080 kBytes -->
+        <!-- Total 0x12A2000 bytes - 19080 kBytes -->
     </rom>
     <rom index="2">
         <part>

@@ -10,17 +10,12 @@
 			{
 				"id": 1,
 				"filename": "ktigera.rom"
-			},
-			{
-				"id": 17,
-				"filename": "beta.bin",
-				"md5": "7ecc1117032b37ba8a571c5a05db418c"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x8005"
+				"data": "0x6305"
 			},
 			{
 				"address": "0xfc000000",

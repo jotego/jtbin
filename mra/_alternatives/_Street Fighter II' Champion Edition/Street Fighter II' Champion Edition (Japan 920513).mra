@@ -32,7 +32,9 @@
     <joystick>8</joystick>
     <region>World</region>
     <rom index="0" zip="sf2cejb.zip|sf2ce.zip" md5="None" address="0x30000000" asm_md5="f8b3e429eede51d7ec8d10b75cbd10ab">
-        <!--  -->
+        <!-- 
+ 39[7]: pang3      Pang! 3 ROM decryption
+40[1:0]: joymode    bit 0 low: dial enabled -->
         <part>
             00 06 40 06 40 07 FF FF
             FF FF FF FF FF FF FF FF
@@ -74,7 +76,7 @@
         <!-- Total 0x7D0000 bytes - 8000 kBytes -->
     </rom>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 46</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,fc,9f">
         <DSWA/>

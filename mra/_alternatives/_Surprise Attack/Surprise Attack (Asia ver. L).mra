@@ -59,7 +59,7 @@
         </interleave>
         <!-- Total 0x360000 bytes - 3456 kBytes -->
     </rom>
-    <nvram index="2" size="37025"/>
+    <nvram index="2" size="128"/>
     <rom index="1">
         <part>00 80</part>
     </rom>

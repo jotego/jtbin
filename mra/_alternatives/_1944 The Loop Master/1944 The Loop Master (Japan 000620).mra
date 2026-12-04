@@ -31,31 +31,32 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="1944j.zip|1944.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="77892d05a2840ccc208f545d169ae415">
-        <!--  -->
+    <rom index="0" zip="1944j.zip|1944.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="08806a9f1c1f1a58e5c76316f09d85ea">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 06 80 06 80 26 80 76
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="1944j.key" crc="210202aa"/>
-        <!-- maincpu - starts at 0x14 - length 0x180000 (21 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x180000 (21 bits) -->
         <part name="nffj.03" crc="247521ef"/>
         <part name="nffj.04" crc="dba1c66e"/>
         <part name="nffj.05" crc="7f20c2ef"/>
-        <!-- audiocpu - starts at 0x180014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x180000 - length 0x20000 (17 bits) -->
         <part name="nff.01" crc="d2e44318"/>
-        <!-- qsound - starts at 0x1A0014 - length 0x800000 (23 bits) -->
+        <!-- qsound - starts at 0x1A0000 - length 0x800000 (23 bits) -->
         <interleave output="16">
             <part name="nff.11m" crc="243e4e05" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="nff.12m" crc="4fcf1600" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x9A0014 - length 0x1400000 (25 bits) -->
+        <!-- gfx - starts at 0x9A0000 - length 0x1400000 (25 bits) -->
         <interleave output="64">
             <part name="nff.13m" crc="c9fca741" map="00000021"/>
             <part name="nff.15m" crc="f809d898" map="00002100"/>
@@ -68,9 +69,9 @@
             <part name="nff.18m" crc="63ca5988" map="00210000"/>
             <part name="nff.20m" crc="21eb8f3b" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1DA0014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1DA0000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1DA2014 bytes - 30344 kBytes -->
+        <!-- Total 0x1DA2000 bytes - 30344 kBytes -->
     </rom>
     <rom index="2">
         <part>

@@ -10,10 +10,6 @@
 			{
 				"id": 1,
 				"filename": "tokiua.rom"
-			},
-			{
-				"id": 2,
-				"filename": "tokiua.sav"
 			}
 		],
 		"memory_writes": [

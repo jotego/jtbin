@@ -74,8 +74,8 @@
         <part name="rev2_narc_sound_rom_u36.u36" crc="16cdbb13"/>
         <part name="rev2_narc_sound_rom_u37.u37" crc="29dbeffd"/>
         <part name="rev2_narc_sound_rom_u38.u38" crc="09b03b80"/>
-        <!-- JTFRAME_BA1_START -->
         <!-- JTFRAME_BA2_START -->
+        <!-- JTFRAME_BA1_START -->
         <!-- gfx - starts at 0x160000 - length 0x3C0000 (22 bits) -->
         <interleave output="32">
             <part name="rev2_narc_image_rom_u94.u94" crc="ca3194e4" map="0001"/>

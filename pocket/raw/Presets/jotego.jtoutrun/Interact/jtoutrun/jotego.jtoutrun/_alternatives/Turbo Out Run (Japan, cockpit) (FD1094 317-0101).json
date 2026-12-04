@@ -3,6 +3,27 @@
 		"magic": "APF_VER_1",
 		"variables": [
 			{
+				"name": "Gear button",
+				"id": 1014,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfb000004",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xBFFFFFFF",
+				"options": [
+					{
+						"name": "Toggle",
+						"value": "0x0"
+					},
+					{
+						"name": "Hold",
+						"value": "0x40000000"
+					}
+				]
+			},
+			{
 				"name": "Coin A",
 				"id": 0,
 				"type": "list",
@@ -277,34 +298,13 @@
 				]
 			},
 			{
-				"name": "Gear Button",
-				"id": 7,
-				"type": "list",
-				"enabled": true,
-				"persist": true,
-				"address": "0xfa000000",
-				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFEFFFF",
-				"options": [
-					{
-						"name": "Toggle",
-						"value": "0x0"
-					},
-					{
-						"name": "Hold for Low",
-						"value": "0x10000"
-					}
-				]
-			},
-			{
 				"name": "Gear Indicator",
-				"id": 8,
+				"id": 7,
 				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 1,
+				"defaultval": 0,
 				"value": 0,
 				"value_off": 131072,
 				"mask": "0xFFFDFFFF"

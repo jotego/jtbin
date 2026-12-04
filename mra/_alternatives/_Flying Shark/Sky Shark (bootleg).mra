@@ -95,9 +95,6 @@
         <part name="82s123.ic99" crc="4fb5df2a"/>
         <!-- Total 0xF9260 bytes - 996 kBytes -->
     </rom>
-    <rom index="17" zip="jtbeta.zip" md5="None" asm_md5="7ecc1117032b37ba8a571c5a05db418c">
-        <part name="beta.bin" crc="3df60dfd"/>
-    </rom>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
         <part>05 80</part>

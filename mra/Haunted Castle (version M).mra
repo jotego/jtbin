@@ -60,7 +60,7 @@
     </rom>
     <!-- 8-pxl black frame on sides. -->
     <rom index="1">
-        <part>20 47</part>
+        <part>20 2D</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,53,ff">
         <DSW1/>

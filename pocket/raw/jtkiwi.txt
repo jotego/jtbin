@@ -27,6 +27,7 @@ Kageki (World) --> kageki.rom
 Kageki (hack) --> kagekih.rom
 Kageki (Japan) --> kagekij.rom
 Kageki (US) --> kagekiu.rom
+Plump Pop (Japan) --> plumppop.rom
 The NewZealand Story (World, new version) (P0-043A PCB) --> tnzs.rom
 The NewZealand Story (Japan, new version) (P0-043A PCB) --> tnzsj.rom
 The NewZealand Story (Japan, old version) (P0-041A PCB) --> tnzsjo.rom

@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "karnova.rom"
-			},
-			{
-				"id": 2,
-				"filename": "karnova.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x8200"
+				"data": "0x2700"
 			},
 			{
 				"address": "0xfc000000",

@@ -31,18 +31,19 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="sfz3j.zip|sfa3.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="781251f05149aca14c1a83b3e2012b08">
-        <!--  -->
+    <rom index="0" zip="sfz3j.zip|sfa3.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="4484b7feb7ae128608df20b5895a0dbd">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 10 00 11 00 31 00 B1
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="sfz3j.key" crc="d30cca8d"/>
-        <!-- maincpu - starts at 0x14 - length 0x400000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x400000 (22 bits) -->
         <part name="sz3j.03c" crc="cadf4a51"/>
         <part name="sz3j.04c" crc="fcb31228"/>
         <part name="sz3.05c" crc="57fd0a40"/>
@@ -51,17 +52,17 @@
         <part name="sz3.08c" crc="910c4a3b"/>
         <part name="sz3.09c" crc="b29e5199"/>
         <part name="sz3.10b" crc="deb2ff52"/>
-        <!-- audiocpu - starts at 0x400014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x400000 - length 0x40000 (18 bits) -->
         <part name="sz3.01" crc="de810084"/>
         <part name="sz3.02" crc="72445dc4"/>
-        <!-- qsound - starts at 0x440014 - length 0x800000 (23 bits) -->
+        <!-- qsound - starts at 0x440000 - length 0x800000 (23 bits) -->
         <interleave output="16">
             <part name="sz3.11m" crc="1c89eed1" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="sz3.12m" crc="f392b13a" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0xC40014 - length 0x2000000 (25 bits) -->
+        <!-- gfx - starts at 0xC40000 - length 0x2000000 (25 bits) -->
         <interleave output="64">
             <part name="sz3.13m" crc="0f7a60d9" map="00000021"/>
             <part name="sz3.15m" crc="8e933741" map="00002100"/>
@@ -74,9 +75,9 @@
             <part name="sz3.18m" crc="40631ed5" map="00210000"/>
             <part name="sz3.20m" crc="763409b4" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x2C40014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x2C40000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x2C42014 bytes - 45320 kBytes -->
+        <!-- Total 0x2C42000 bytes - 45320 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -92,7 +93,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 A5</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

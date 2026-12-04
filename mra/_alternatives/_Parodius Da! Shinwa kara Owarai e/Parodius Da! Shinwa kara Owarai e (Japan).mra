@@ -65,10 +65,10 @@
         </interleave>
         <!-- Total 0x3E0000 bytes - 3968 kBytes -->
     </rom>
-    <nvram index="2" size="37025"/>
+    <nvram index="2" size="128"/>
     <!-- 16-pxl black frame on sides. -->
     <rom index="1">
-        <part>60 B0</part>
+        <part>60 8E</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="20" default="ff,52,ff">
         <DSW1/>

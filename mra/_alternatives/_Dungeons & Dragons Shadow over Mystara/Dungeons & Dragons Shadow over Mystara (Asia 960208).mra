@@ -31,18 +31,19 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="ddsomar1.zip|ddsom.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="6db1cb0ff14abe82f3e4949d73c845fb">
-        <!--  -->
+    <rom index="0" zip="ddsomar1.zip|ddsom.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="b46d3933d91dedc3b02002a41f6c82d3">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 10 00 11 00 21 00 81
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="ddsoma.key" crc="8c3cc560"/>
-        <!-- maincpu - starts at 0x14 - length 0x400000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x400000 (22 bits) -->
         <part name="dd2a.03c" crc="17162039"/>
         <part name="dd2a.04c" crc="950bec38"/>
         <part name="dd2a.05c" crc="fa298eba"/>
@@ -51,17 +52,17 @@
         <part name="dd2.08" crc="e53c4d01"/>
         <part name="dd2.09" crc="5f86279f"/>
         <part name="dd2.10" crc="ad954c26"/>
-        <!-- audiocpu - starts at 0x400014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x400000 - length 0x40000 (18 bits) -->
         <part name="dd2.01" crc="99d657e5"/>
         <part name="dd2.02" crc="117a3824"/>
-        <!-- qsound - starts at 0x440014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x440000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="dd2.11m" crc="98d0c325" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="dd2.12m" crc="5ea2e7fa" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x840014 - length 0x1800000 (25 bits) -->
+        <!-- gfx - starts at 0x840000 - length 0x1800000 (25 bits) -->
         <interleave output="64">
             <part name="dd2.13m" crc="a46b4e6e" map="00000021"/>
             <part name="dd2.15m" crc="d5fc50fc" map="00002100"/>
@@ -74,9 +75,9 @@
             <part name="dd2.18m" crc="acddd149" map="00210000"/>
             <part name="dd2.20m" crc="117fb0c0" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x2040014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x2040000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x2042014 bytes - 33032 kBytes -->
+        <!-- Total 0x2042000 bytes - 33032 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -92,7 +93,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 FF</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

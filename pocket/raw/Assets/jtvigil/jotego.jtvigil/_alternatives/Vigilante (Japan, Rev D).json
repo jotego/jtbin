@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "vigilantd.rom"
-			},
-			{
-				"id": 2,
-				"filename": "vigilantd.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x5900"
+				"data": "0x5300"
 			},
 			{
 				"address": "0xfc000000",

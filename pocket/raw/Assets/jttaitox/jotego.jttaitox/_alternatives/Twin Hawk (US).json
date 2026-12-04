@@ -12,10 +12,6 @@
 				"filename": "twinhawku.rom"
 			},
 			{
-				"id": 2,
-				"filename": "twinhawku.sav"
-			},
-			{
 				"id": 17,
 				"filename": "beta.bin",
 				"md5": "7ecc1117032b37ba8a571c5a05db418c"
@@ -24,7 +20,7 @@
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x800D"
+				"data": "0x270D"
 			},
 			{
 				"address": "0xfc000000",

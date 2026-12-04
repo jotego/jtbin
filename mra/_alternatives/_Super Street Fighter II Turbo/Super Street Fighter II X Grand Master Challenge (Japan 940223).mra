@@ -31,18 +31,19 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="ssf2xjr1.zip|ssf2t.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="49635257a7dbdfb0e6d4a0bafe301844">
-        <!--  -->
+    <rom index="0" zip="ssf2xjr1.zip|ssf2t.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="d62f3e9ab699cb762df0ae866914ae76">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 0E 00 0F 00 1F 00 5F
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FC FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FC 00 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="ssf2xj.key" crc="160d1424"/>
-        <!-- maincpu - starts at 0x14 - length 0x380000 (22 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x380000 (22 bits) -->
         <part name="sfxj.03c" crc="a7417b79"/>
         <part name="sfxj.04a" crc="af7767b4"/>
         <part name="sfxj.05" crc="f4ff18f5"/>
@@ -50,17 +51,17 @@
         <part name="sfxj.07" crc="1324d02a"/>
         <part name="sfxj.08" crc="2de76f10"/>
         <part name="sfx.09" crc="642fae3f"/>
-        <!-- audiocpu - starts at 0x380014 - length 0x40000 (18 bits) -->
+        <!-- audiocpu - starts at 0x380000 - length 0x40000 (18 bits) -->
         <part name="sfx.01" crc="b47b8835"/>
         <part name="sfx.02" crc="0022633f"/>
-        <!-- qsound - starts at 0x3C0014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x3C0000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="sfx.11m" crc="9bdbd476" map="12"/>
         </interleave>
         <interleave output="16">
             <part name="sfx.12m" crc="a05e3aab" map="12"/>
         </interleave>
-        <!-- gfx - starts at 0x7C0014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x7C0000 - length 0x1000000 (24 bits) -->
         <interleave output="64">
             <part name="sfx.13m" crc="cf94d275" map="00000021"/>
             <part name="sfx.15m" crc="5eb703af" map="00002100"/>
@@ -79,9 +80,9 @@
             <part name="sfx.25m" crc="1ee90208" map="00210000"/>
             <part name="sfx.27m" crc="f814400f" map="21000000"/>
         </interleave>
-        <!-- firmware - starts at 0x17C0014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x17C0000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x17C2014 bytes - 24328 kBytes -->
+        <!-- Total 0x17C2000 bytes - 24328 kBytes -->
     </rom>
     <rom index="2">
         <part>

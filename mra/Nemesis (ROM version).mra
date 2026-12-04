@@ -1,0 +1,86 @@
+<!--          FPGA arcade hardware by Jotego
+
+              This core is available for hardware compatible with MiST and MiSTer
+              Other FPGA systems may be supported by the time you read this.
+              This work is not mantained by the MiSTer project. Please contact the
+              core author for issues and updates.
+
+              (c) Jose Tejada, 2026. Please support this research
+              Patreon: https://patreon.com/jotego
+
+              The author does not endorse or participate in illegal distribution
+              of copyrighted material. This work can be used with compatible
+              software. This software can be homebrew projects or legally
+              obtained memory dumps of compatible games.
+
+              This file license is GNU GPLv2.
+              You can read the whole license file in
+              https://opensource.org/licenses/gpl-2.0.php
+
+-->
+
+<misterromdescription>
+    <about author="LMN-san,OScherler,Raki" webpage="https://gx400-friends.github.io/" twitter="-" source="https://jotego/jtcores"/>
+    <rotation>horizontal</rotation>
+    <name>Nemesis (ROM version)</name>
+    <setname>nemesis</setname>
+    <mameversion>0282</mameversion>
+    <year>1985</year>
+    <manufacturer>Konami</manufacturer>
+    <players>2</players>
+    <rbf>jtnemsis</rbf>
+    <joystick>8</joystick>
+    <region>World</region>
+    <rom index="0" zip="nemesis.zip" md5="None" asm_md5="7c4487ee0991e59828fe319c1574b894">
+        <!--  -->
+        <part>
+            00 00 00 00 </part>
+        <!-- maincpu - starts at 0x0 - length 0x40000 (18 bits) -->
+        <interleave output="16">
+            <part name="456-d05.12c" crc="23155faa" map="01"/>
+            <part name="456-d01.12a" crc="35ff1aaa" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="456-d06.13c" crc="023f22a9" map="01"/>
+            <part name="456-d02.13a" crc="ac0cf163" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="456-d07.14c" crc="d50b82cb" map="01"/>
+            <part name="456-d03.14a" crc="8cefb25f" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="456-d08.15c" crc="03c0b7f5" map="01"/>
+            <part name="456-d04.15a" crc="9ca75592" map="10"/>
+        </interleave>
+        <!-- JTFRAME_BA1_START -->
+        <!-- audiocpu - starts at 0x40000 - length 0x4000 (14 bits) -->
+        <part name="456-d09.9c" crc="26bf9636"/>
+        <!-- JTFRAME_PROM_START -->
+        <!-- k005289 - starts at 0x44000 - length 0x200 (9 bits) -->
+        <part name="400-a01.fse" crc="5827b1e8"/>
+        <part name="400-a02.fse" crc="2f44f970"/>
+        <!-- Total 0x44200 bytes - 272 kBytes -->
+    </rom>
+    <rom index="17" zip="jtbeta.zip" md5="None" asm_md5="7ecc1117032b37ba8a571c5a05db418c">
+        <part name="beta.bin" crc="3df60dfd"/>
+    </rom>
+    <rom index="1">
+        <part>00 80</part>
+    </rom>
+    <switches page_id="1" page_name="Switches" base="16" default="ff,5b,ff">
+        <DSW0/>
+        <dip name="Coin A" bits="0,3" ids="Free Play,4/3,4/1,3/4,3/2,3/1,2/5,2/3,2/1,1/7,1/6,1/5,1/4,1/3,1/2,1/1"/>
+        <dip name="Coin B" bits="4,7" ids="None,4/3,4/1,3/4,3/2,3/1,2/5,2/3,2/1,1/7,1/6,1/5,1/4,1/3,1/2,1/1"/>
+        <DSW1/>
+        <dip name="Lives" bits="8,9" ids="7,5,4,3"/>
+        <dip name="Cabinet" bits="10" ids="Upright,Cocktail"/>
+        <dip name="Bonus Life" bits="11,12" ids="100k,50k,30k,50k &amp; *100k"/>
+        <dip name="Difficulty" bits="13,14" ids="Hardest,Hard,Normal,Easy"/>
+        <dip name="Demo Sounds" bits="15" ids="On,Off"/>
+        <TEST/>
+        <dip name="Flip Screen" bits="16" ids="On,Off"/>
+        <dip name="Upright Controls" bits="17" ids="Dual,Single"/>
+        <dip name="Service Mode" bits="18" ids="On,Off"/>
+    </switches>
+    <buttons names="Option,Fire,Bomb,-,Start,Coin,Core credits,Test,Service" default="Y,B,A,Start,Select,L2,R2,L3" count="3"/>
+</misterromdescription>

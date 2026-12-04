@@ -1,0 +1,360 @@
+{
+	"interact":{
+		"magic": "APF_VER_1",
+		"variables": [
+			{
+				"name": "Dial sensitivity",
+				"id": 0,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfb000004",
+				"defaultval": 3,
+				"value": 0,
+				"mask": "0xFFFFFFFC",
+				"options": [
+					{
+						"name": "very high",
+						"value": "0x1"
+					},
+					{
+						"name": "high",
+						"value": "0x0"
+					},
+					{
+						"name": "low",
+						"value": "0x3"
+					},
+					{
+						"name": "very low",
+						"value": "0x2"
+					}
+				]
+			},
+			{
+				"name": "Gear button",
+				"id": 1014,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfb000004",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xBFFFFFFF",
+				"options": [
+					{
+						"name": "Toggle",
+						"value": "0x0"
+					},
+					{
+						"name": "Hold",
+						"value": "0x40000000"
+					}
+				]
+			},
+			{
+				"name": "Racing Laps",
+				"id": 1,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"mask": "0xFFFFFFFE",
+				"options": [
+					{
+						"name": "4",
+						"value": "0x0"
+					},
+					{
+						"name": "3",
+						"value": "0x1"
+					}
+				]
+			},
+			{
+				"name": "Game Time",
+				"id": 2,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 3,
+				"value": 0,
+				"mask": "0xFFFFFFF9",
+				"options": [
+					{
+						"name": "120 secs.",
+						"value": "0x0"
+					},
+					{
+						"name": "100 secs.",
+						"value": "0x2"
+					},
+					{
+						"name": "110 secs.",
+						"value": "0x4"
+					},
+					{
+						"name": "90 secs.",
+						"value": "0x6"
+					}
+				]
+			},
+			{
+				"name": "Coin B",
+				"id": 3,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 3,
+				"value": 0,
+				"mask": "0xFFFFFFE7",
+				"options": [
+					{
+						"name": "4 Coins/3 Credits",
+						"value": "0x0"
+					},
+					{
+						"name": "2 Coins/1 Credit",
+						"value": "0x8"
+					},
+					{
+						"name": "3 Coins/2 Credits",
+						"value": "0x10"
+					},
+					{
+						"name": "1 Coin/1 Credit",
+						"value": "0x18"
+					}
+				]
+			},
+			{
+				"name": "Coin A",
+				"id": 4,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 7,
+				"value": 0,
+				"mask": "0xFFFFFF1F",
+				"options": [
+					{
+						"name": "Free Play",
+						"value": "0x0"
+					},
+					{
+						"name": "2 Coins/1 Credit",
+						"value": "0x20"
+					},
+					{
+						"name": "3 Coins/2 Credits",
+						"value": "0x40"
+					},
+					{
+						"name": "1 Coin/2 Credits",
+						"value": "0x60"
+					},
+					{
+						"name": "4 Coins/3 Credits",
+						"value": "0x80"
+					},
+					{
+						"name": "1 Coin/3 Credits",
+						"value": "0xA0"
+					},
+					{
+						"name": "3 Coins/1 Credit",
+						"value": "0xC0"
+					},
+					{
+						"name": "1 Coin/1 Credit",
+						"value": "0xE0"
+					}
+				]
+			},
+			{
+				"name": "Demo Sounds",
+				"id": 5,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"value_off": 256,
+				"mask": "0xFFFFFEFF"
+			},
+			{
+				"name": "Speed Unit",
+				"id": 6,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFFFDFF",
+				"options": [
+					{
+						"name": "mph",
+						"value": "0x0"
+					},
+					{
+						"name": "km/h",
+						"value": "0x200"
+					}
+				]
+			},
+			{
+				"name": "Extended Rank",
+				"id": 7,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 5,
+				"value": 0,
+				"mask": "0xFFFFE3FF",
+				"options": [
+					{
+						"name": "H",
+						"value": "0x0"
+					},
+					{
+						"name": "D",
+						"value": "0x400"
+					},
+					{
+						"name": "F",
+						"value": "0x800"
+					},
+					{
+						"name": "B",
+						"value": "0xC00"
+					},
+					{
+						"name": "G",
+						"value": "0x1000"
+					},
+					{
+						"name": "C",
+						"value": "0x1400"
+					},
+					{
+						"name": "E",
+						"value": "0x1800"
+					},
+					{
+						"name": "A",
+						"value": "0x1C00"
+					}
+				]
+			},
+			{
+				"name": "Practice Rank",
+				"id": 8,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 3,
+				"value": 0,
+				"mask": "0xFFFF1FFF",
+				"options": [
+					{
+						"name": "H",
+						"value": "0x0"
+					},
+					{
+						"name": "D",
+						"value": "0x2000"
+					},
+					{
+						"name": "F",
+						"value": "0x4000"
+					},
+					{
+						"name": "B",
+						"value": "0x6000"
+					},
+					{
+						"name": "G",
+						"value": "0x8000"
+					},
+					{
+						"name": "C",
+						"value": "0xA000"
+					},
+					{
+						"name": "E",
+						"value": "0xC000"
+					},
+					{
+						"name": "A",
+						"value": "0xE000"
+					}
+				]
+			},
+			{
+				"name": "Service Mode",
+				"id": 9,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"value_off": 8388608,
+				"mask": "0xFF7FFFFF"
+			},
+			{
+				"name": "Gear Indicator",
+				"id": 10,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 4194304,
+				"mask": "0xFFBFFFFF"
+			},
+			{
+				"name": "Steering",
+				"id": 11,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"mask": "0xFFDFFFFF",
+				"options": [
+					{
+						"name": "Analog stick",
+						"value": "0x0"
+					},
+					{
+						"name": "Spinner",
+						"value": "0x200000"
+					}
+				]
+			},
+			{
+				"name": "Default",
+				"id": 1015,
+				"type": "number_u32",
+				"enabled": false,
+				"persist": false,
+				"writeonly": true,
+				"address": "0xfa000000",
+				"defaultval": 16741631,
+				"value": 0
+			}
+		],
+		"messages": []
+	}
+}

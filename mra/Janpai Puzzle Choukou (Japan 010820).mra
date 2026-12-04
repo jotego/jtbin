@@ -31,28 +31,29 @@
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="choko.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="9f42ff25fd71993cd48aa2948345f78e">
-        <!--  -->
+    <rom index="0" zip="choko.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="bc91535162aec7ace382399ce27f743f">
+        <!-- 
+40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>
             00 04 80 04 80 14 80 54
             FF FF FF FF FF FF FF FF
             32 FF 00 02 04 06 26 28
             2A 2C 2E 00 00 30 02 04
             08 30 FF FF FF FF FF FF
-            FF FF FF FF </part>
-        <!-- key - starts at 0x0 - length 0x14 (5 bits) -->
+            FF 01 FF FF </part>
+        <!-- key - starts at 0x0 -->
         <part name="choko.key" crc="08505e8b"/>
-        <!-- maincpu - starts at 0x14 - length 0x100000 (20 bits) -->
+        <!-- maincpu - starts at 0x0 - length 0x100000 (20 bits) -->
         <part name="tkoj.03" crc="11f5452f"/>
         <part name="tkoj.04" crc="68655378"/>
-        <!-- audiocpu - starts at 0x100014 - length 0x20000 (17 bits) -->
+        <!-- audiocpu - starts at 0x100000 - length 0x20000 (17 bits) -->
         <part name="tko.01" crc="6eda50c2"/>
-        <!-- qsound - starts at 0x120014 - length 0x400000 (22 bits) -->
+        <!-- qsound - starts at 0x120000 - length 0x400000 (22 bits) -->
         <interleave output="16">
             <part name="tkoj5_a.simm5" crc="ab45d509" map="01"/>
             <part name="tkoj5_b.simm5" crc="fa905c3d" map="10"/>
         </interleave>
-        <!-- gfx - starts at 0x520014 - length 0x1000000 (24 bits) -->
+        <!-- gfx - starts at 0x520000 - length 0x1000000 (24 bits) -->
         <interleave output="64">
             <part name="tkoj1_d.simm1" crc="6933377d" map="00000001"/>
             <part name="tkoj1_c.simm1" crc="7f668950" map="00000010"/>
@@ -63,9 +64,9 @@
             <part name="tkoj3_b.simm3" crc="4d3f919a" map="01000000"/>
             <part name="tkoj3_a.simm3" crc="cfef17ab" map="10000000"/>
         </interleave>
-        <!-- firmware - starts at 0x1520014 - length 0x2000 (13 bits) -->
+        <!-- firmware - starts at 0x1520000 - length 0x2000 (13 bits) -->
         <part name="dl-1425.bin" crc="d6cf5ef5" length="0x2000"/>
-        <!-- Total 0x1522014 bytes - 21640 kBytes -->
+        <!-- Total 0x1522000 bytes - 21640 kBytes -->
     </rom>
     <rom index="2">
         <part>
@@ -81,7 +82,7 @@
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 FF</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,ff">
         <DSWA/>

@@ -88,10 +88,9 @@
         <part name="ea-20.l6" crc="619f9d1e"/>
         <!-- Total 0x139800 bytes - 1254 kBytes -->
     </rom>
-    <nvram index="2" size="8216"/>
     <!-- Vertical screen. Orientation reversed. -->
     <rom index="1">
-        <part>05 60</part>
+        <part>05 2D</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="7f,ff">
         <DSW/>

@@ -298,7 +298,7 @@
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 0,
+				"defaultval": 1,
 				"value": 65536,
 				"mask": "0xFFFEFFFF"
 			},

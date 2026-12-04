@@ -67,7 +67,7 @@
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 4,
+				"defaultval": 7,
 				"value": 0,
 				"mask": "0xFFFFFFF8",
 				"options": [

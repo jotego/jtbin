@@ -5,6 +5,9 @@ The following arcade titles are compatible with this core. Generate
 the required .rom file using the mra tool (read below).
 Place the *.rom files in Assets/jtriders/common
 
+Bells & Whistles (World, version L) --> blswhstl.rom
+Bells & Whistles (Asia, version M) --> blswhstla.rom
+Detana!! Twin Bee (Japan, version J) --> detatwin.rom
 Golfing Greats (World, version L) --> glfgreat.rom
 Golfing Greats (US, version K) --> glfgreatu.rom
 Lightning Fighters (World) --> lgtnfght.rom

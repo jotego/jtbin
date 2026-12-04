@@ -9,7 +9,8 @@
 		"data_slots": [
 			{
 				"id": 1,
-				"filename": "rungun.rom"
+				"filename": "rungun.rom",
+				"md5": "ef58338c6eec144686d3634228a6f277"
 			},
 			{
 				"id": 2,

@@ -114,7 +114,7 @@
     <nvram index="2" size="23584"/>
     <!-- Vertical screen. 8-pxl black frame on sides. -->
     <rom index="1">
-        <part>21 80</part>
+        <part>21 B1</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,5a,ff">
         <DSW1/>

@@ -68,9 +68,8 @@
         <part name="eb06.k15" crc="1fbd4b59"/>
         <!-- Total 0x50400 bytes - 321 kBytes -->
     </rom>
-    <nvram index="2" size="2584"/>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 A3</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="bf">
         <DSW/>

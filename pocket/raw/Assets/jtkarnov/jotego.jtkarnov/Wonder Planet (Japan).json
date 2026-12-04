@@ -10,16 +10,12 @@
 			{
 				"id": 1,
 				"filename": "wndrplnt.rom"
-			},
-			{
-				"id": 2,
-				"filename": "wndrplnt.sav"
 			}
 		],
 		"memory_writes": [
 			{
 				"address": "0xf9000000",
-				"data": "0x6005"
+				"data": "0x2D05"
 			},
 			{
 				"address": "0xfc000000",

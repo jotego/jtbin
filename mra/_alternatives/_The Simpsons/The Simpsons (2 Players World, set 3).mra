@@ -77,13 +77,12 @@
 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
 00 00 00 00 00 00 00 00 00 00 00 00 01 00 01 00
 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 03
-00 00 00 00 00 00 00 00 00 00 00 00 3F 3F 10 10
 </part>
     </rom>
-    <nvram index="2" size="28833"/>
+    <nvram index="2" size="128"/>
     <!-- 16-pxl black frame on sides. -->
     <rom index="1">
-        <part>60 53</part>
+        <part>60 76</part>
     </rom>
     <buttons names="Attack,Jump,-,Start,Coin,Core credits,Test,Service" default="A,B,Start,Select,L2,R2,L3" count="2"/>
 </misterromdescription>
