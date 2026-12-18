@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtktiger</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="ktigera.zip|twincobr.zip" md5="None" asm_md5="ce9e52f5e80be09f33510f0ccdc11d0e">
         <!-- 
   0[0]: tcobr      Twin Cobra board

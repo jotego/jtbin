@@ -30,7 +30,7 @@
     <players>3</players>
     <rbf>jtcps15</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="dinoj.zip|dino.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="4aad52242fdd6f996b0400ac7ebff7fb">
         <!--  -->
         <part>

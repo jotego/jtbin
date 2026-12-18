@@ -3,37 +3,8 @@
 		"magic": "APF_VER_1",
 		"variables": [
 			{
-				"name": "Start Credits (P1\u0026P2)/Extra",
+				"name": "Defns. Time",
 				"id": 0,
-				"type": "list",
-				"enabled": true,
-				"persist": true,
-				"address": "0xfa000000",
-				"defaultval": 3,
-				"value": 0,
-				"mask": "0xFFFFFFFC",
-				"options": [
-					{
-						"name": "2\u00261/200% (duplicate)",
-						"value": "0x0"
-					},
-					{
-						"name": "1\u00261/200%",
-						"value": "0x1"
-					},
-					{
-						"name": "2\u00262/100%",
-						"value": "0x2"
-					},
-					{
-						"name": "1\u00262/100%",
-						"value": "0x3"
-					}
-				]
-			},
-			{
-				"name": "Formation Time (Defense)",
-				"id": 1,
 				"type": "list",
 				"enabled": true,
 				"persist": true,
@@ -62,7 +33,7 @@
 			},
 			{
 				"name": "Timer Speed",
-				"id": 2,
+				"id": 1,
 				"type": "list",
 				"enabled": true,
 				"persist": true,
@@ -91,7 +62,7 @@
 			},
 			{
 				"name": "Formation Time (Offense)",
-				"id": 3,
+				"id": 2,
 				"type": "list",
 				"enabled": true,
 				"persist": true,
@@ -119,8 +90,8 @@
 				]
 			},
 			{
-				"name": "1P Game Time",
-				"id": 4,
+				"name": "1P time",
+				"id": 3,
 				"type": "list",
 				"enabled": true,
 				"persist": true,
@@ -149,7 +120,7 @@
 			},
 			{
 				"name": "Demo Sounds",
-				"id": 5,
+				"id": 4,
 				"type": "check",
 				"enabled": true,
 				"persist": true,
@@ -160,7 +131,7 @@
 			},
 			{
 				"name": "Controls",
-				"id": 6,
+				"id": 5,
 				"type": "list",
 				"enabled": true,
 				"persist": true,

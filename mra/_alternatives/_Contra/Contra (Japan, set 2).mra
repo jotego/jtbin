@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcontra</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="contraj1.zip|contra.zip" md5="None" asm_md5="2e0f55e205ea39765601334d211f3d04">
         <!-- maincpu - starts at 0x0 - length 0x20000 (17 bits) -->
         <part name="633k02.17a" crc="5d5f7438"/>

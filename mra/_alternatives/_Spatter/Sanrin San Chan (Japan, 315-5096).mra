@@ -1,0 +1,144 @@
+<!--          FPGA arcade hardware by Jotego
+
+              This core is available for hardware compatible with MiST and MiSTer
+              Other FPGA systems may be supported by the time you read this.
+              This work is not mantained by the MiSTer project. Please contact the
+              core author for issues and updates.
+
+              (c) Jose Tejada, 2026. Please support this research
+              Patreon: https://patreon.com/jotego
+
+              The author does not endorse or participate in illegal distribution
+              of copyrighted material. This work can be used with compatible
+              software. This software can be homebrew projects or legally
+              obtained memory dumps of compatible games.
+
+              This file license is GNU GPLv2.
+              You can read the whole license file in
+              https://opensource.org/licenses/gpl-2.0.php
+
+-->
+
+<misterromdescription>
+    <about author="jotego" webpage="https://patreon.com/jotego" twitter="@topapate" source="https://jotego/jtcores"/>
+    <rotation>horizontal</rotation>
+    <name>Sanrin San Chan (Japan, 315-5096)</name>
+    <setname>ssanchan</setname>
+    <mameversion>0282</mameversion>
+    <year>1984</year>
+    <manufacturer>Sega</manufacturer>
+    <players>2</players>
+    <rbf>jtsys1</rbf>
+    <joystick>8</joystick>
+    <region>Japan</region>
+    <rom index="0" zip="ssanchan.zip|spatter.zip" md5="None" asm_md5="34fdf4c1097b1d921ba99fba1726c6d9">
+        <!-- Bytes 0-9: start of the ROM regions (offset table). The PROMs come first
+Byte 10 bit 0: MC-8123 encrypted main CPU
+Byte 10 bit 1: opcodes in the upper half of the main CPU ROM (bootlegs)
+Byte 10 bit 2: row scroll
+Byte 10 bits 5-3: Sega Z80 encryption chip
+Byte 11 bit 0: System 1 board, bit 1: Z80 PIO, bits 3-2: ROM banking
+Byte 11 bit 4: 8751 MCU, bit 5: Shooting Master light gun, bit 6: Water Match twin joysticks
+Byte 12 bits 3-0: Sega 315-50xx encryption chip, bit 4: SN76489 #2 at 2 MHz, bit 5: dials, bit 6: colours from palette RAM
+Byte 12 bit 7: DakkoChan House key matrix
+
+ 10[0]: enc_en     MC-8123 encrypted main CPU
+ 10[1]: opc_en     separate opcode ROM half
+ 10[2]: rowscr     row scroll
+10[5:3]: crp_sel    Sega 315-51xx/317-000x encryption: 1=5176 2=5177 3=5162 4=5178 5=5179 6=317-0006 7=317-0007
+12[3:0]: cpt_sel    Sega 315-50xx encryption (jtsys1_crpt)
+ 12[6]: palram     colours from the palette RAM (no colour PROMs)
+ 12[7]: mjkey      DakkoChan House key matrix on ports 0 and 4
+ 12[5]: dial_en    dials (Block Gal)
+ 12[4]: sn2_slow   SN76489 #2 at 2 MHz
+ 11[0]: sys1       System 1 board
+ 11[4]: mcu        8751 MCU
+ 11[6]: twin       Water Match twin joysticks
+ 11[5]: gun        Shooting Master light gun
+ 11[1]: pio        Z80 PIO
+11[3:2]: bank_mode  ROM banking: 0=bits 3,2 1=none 2=bits 6,2 -->
+        <part>
+            00 00 00 24 02 24 02 A4
+            04 A4 00 07 4F 00 00 00
+        </part>
+        <!-- lookup_proms - starts at 0x0 - length 0x100 (8 bits) -->
+        <part name="pr-5317.106" crc="648350b8"/>
+        <!-- color_proms - starts at 0x100 - length 0x300 (10 bits) -->
+        <part repeat="0x300"> FF</part>
+        <!-- maincpu:key - starts at 0x400 - length 0x2000 (13 bits) -->
+        <part repeat="0x2000"> FF</part>
+        <!-- MCU_START -->
+        <!-- mcu - starts at 0x2400 -->
+        <!-- maincpu - starts at 0x2400 - length 0x20000 (17 bits) -->
+        <part name="epr-6310.116" crc="26b43701"/>
+        <part name="epr-6311.109" crc="cb2bc620"/>
+        <part name="epr-6312.96" crc="71b15b47"/>
+        <part repeat="0x14000"> FF</part>
+        <!-- soundcpu - starts at 0x22400 - length 0x8000 (15 bits) -->
+        <part name="epr-6316.120" crc="1df95511"/>
+        <part repeat="0x6000"> FF</part>
+        <!-- tiles - starts at 0x2A400 - length 0x20000 (17 bits) -->
+        <interleave output="32">
+            <part name="epr-6328.62" crc="a2bf2832" map="0001"/>
+            <part name="epr-6326.64" crc="269fbb4c" map="0010"/>
+            <part name="epr-6324.66" crc="8ab3b563" map="0100"/>
+            <part name="epr-6328.62" crc="a2bf2832" map="1000"/>
+        </interleave>
+        <interleave output="32">
+            <part name="epr-6327.61" crc="53298109" map="0001"/>
+            <part name="epr-6325.63" crc="bf038745" map="0010"/>
+            <part name="epr-6323.65" crc="0394673c" map="0100"/>
+            <part name="epr-6327.61" crc="53298109" map="1000"/>
+        </interleave>
+        <interleave output="32">
+            <part name="epr-6328.62" crc="a2bf2832" map="0001"/>
+            <part name="epr-6326.64" crc="269fbb4c" map="0010"/>
+            <part name="epr-6324.66" crc="8ab3b563" map="0100"/>
+            <part name="epr-6328.62" crc="a2bf2832" map="1000"/>
+        </interleave>
+        <interleave output="32">
+            <part name="epr-6327.61" crc="53298109" map="0001"/>
+            <part name="epr-6325.63" crc="bf038745" map="0010"/>
+            <part name="epr-6323.65" crc="0394673c" map="0100"/>
+            <part name="epr-6327.61" crc="53298109" map="1000"/>
+        </interleave>
+        <!-- sprites - starts at 0x4A400 - length 0x40000 (18 bits) -->
+        <part name="epr-6306.04" crc="e871e132"/>
+        <part name="epr-6308.117" crc="99c2d90e"/>
+        <part name="epr-6307.05" crc="0a5ad543"/>
+        <part name="epr-6309.110" crc="7423ad98"/>
+        <part name="epr-6306.04" crc="e871e132"/>
+        <part name="epr-6308.117" crc="99c2d90e"/>
+        <part name="epr-6307.05" crc="0a5ad543"/>
+        <part name="epr-6309.110" crc="7423ad98"/>
+        <part name="epr-6306.04" crc="e871e132"/>
+        <part name="epr-6308.117" crc="99c2d90e"/>
+        <part name="epr-6307.05" crc="0a5ad543"/>
+        <part name="epr-6309.110" crc="7423ad98"/>
+        <part name="epr-6306.04" crc="e871e132"/>
+        <part name="epr-6308.117" crc="99c2d90e"/>
+        <part name="epr-6307.05" crc="0a5ad543"/>
+        <part name="epr-6309.110" crc="7423ad98"/>
+        <!-- Total 0x8A400 bytes - 553 kBytes -->
+    </rom>
+    <rom index="17" zip="jtbeta.zip" md5="None" asm_md5="7ecc1117032b37ba8a571c5a05db418c">
+        <part name="beta.bin" crc="3df60dfd"/>
+    </rom>
+    <!-- 16-pxl black frame on sides. -->
+    <rom index="1">
+        <part>60 79</part>
+    </rom>
+    <switches page_id="1" page_name="Switches" base="16" default="ff,fc">
+        <SWA/>
+        <dip name="Coin A" bits="0,3" ids="-,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1"/>
+        <dip name="Coin B" bits="4,7" ids="-,1/1 2/3,1/1 4/5,1/1 5/6,2/1 4/3,2/1 5/3 6/4,2/3,4/1,3/1,2/1,1/6,1/5,1/4,1/3,1/2,1/1"/>
+        <SWB/>
+        <dip name="Cabinet" bits="8" ids="Upright,Cocktail"/>
+        <dip name="Demo Sounds" bits="9" ids="On,Off"/>
+        <dip name="Lives" bits="10,11" ids="Infinite,4,2,3"/>
+        <dip name="Bonus Life" bits="12,13" ids="None,100k only,50k and 200k,40 120 and 480"/>
+        <dip name="Reset Timer/Objects On Life Loss" bits="14" ids="Yes,No"/>
+        <dip name="SW 0 Read From" bits="15" ids="Port $10,Port $0D"/>
+    </switches>
+    <buttons names="button 1,button 2,-,-,-,Start,Coin,Core credits,Test,Service" default="A,B,Start,Select,L2,R2,L3" count="2"/>
+</misterromdescription>

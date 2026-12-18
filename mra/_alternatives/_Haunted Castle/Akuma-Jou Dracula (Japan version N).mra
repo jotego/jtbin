@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcastle</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="akumajoun.zip|hcastle.zip" md5="None" asm_md5="5b4cfc76c4e5b30762d872bf639bd19d">
         <!-- maincpu - starts at 0x0 - length 0x28000 (18 bits) -->
         <part name="768j06.k8" crc="42283c3e"/>

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="pnickj.zip" md5="None" address="0x30000000" asm_md5="39d46d81dfc6c10c94b02cf812bfd817">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

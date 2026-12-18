@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttaitox</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="daisenpu.zip|twinhawk.zip|cchip.zip" md5="None" asm_md5="c852766451d759bcd00e45b5a23ef0c8">
         <!-- 
   0[0]: cchip      Taito P0-039A (C-chip)

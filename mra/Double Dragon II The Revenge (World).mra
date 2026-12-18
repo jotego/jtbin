@@ -96,7 +96,6 @@
         <dip name="Hurricane Kick" bits="11" ids="Easy,Normal"/>
         <dip name="Timer" bits="12,13" ids="Very Fast,Fast,Slow,Normal"/>
         <dip name="Lives" bits="14,15" ids="4,3,2,1"/>
-        <dip name="Turbo" ids="off,on" bits="16"/>
     </switches>
     <buttons names="Left Attack,Jump,Right Attack,Start,Coin,Core credits,Test,Service" default="Y,X,A,Start,Select,L2,R2,L3" count="3"/>
 </misterromdescription>

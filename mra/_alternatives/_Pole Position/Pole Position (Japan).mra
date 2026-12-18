@@ -30,7 +30,7 @@
     <players>1</players>
     <rbf>jtpole</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="poleposj.zip|polepos.zip|namco51.zip|namco52.zip|namco53.zip|namco54.zip" md5="None" asm_md5="98e853016dcc4832300a2cd5ef470895">
         <!-- Byte 0 configures the hardware variant.
   bit 0  pp2   Pole Position II ROM set: 8 kB alpha and view ROMs (tile code

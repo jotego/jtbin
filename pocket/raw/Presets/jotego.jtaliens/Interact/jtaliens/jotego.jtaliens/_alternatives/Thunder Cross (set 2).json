@@ -18,63 +18,63 @@
 						"value": "0x0"
 					},
 					{
-						"name": "4 Coins/3 Credits",
+						"name": "4/3",
 						"value": "0x1"
 					},
 					{
-						"name": "4 Coins/1 Credit",
+						"name": "4/1",
 						"value": "0x2"
 					},
 					{
-						"name": "3 Coins/4 Credits",
+						"name": "3/4",
 						"value": "0x3"
 					},
 					{
-						"name": "3 Coins/2 Credits",
+						"name": "3/2",
 						"value": "0x4"
 					},
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x5"
 					},
 					{
-						"name": "2 Coins/5 Credits",
+						"name": "2/5",
 						"value": "0x6"
 					},
 					{
-						"name": "2 Coins/3 Credits",
+						"name": "2/3",
 						"value": "0x7"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x8"
 					},
 					{
-						"name": "1 Coin/7 Credits",
+						"name": "1/7",
 						"value": "0x9"
 					},
 					{
-						"name": "1 Coin/6 Credits",
+						"name": "1/6",
 						"value": "0xA"
 					},
 					{
-						"name": "1 Coin/5 Credits",
+						"name": "1/5",
 						"value": "0xB"
 					},
 					{
-						"name": "1 Coin/4 Credits",
+						"name": "1/4",
 						"value": "0xC"
 					},
 					{
-						"name": "1 Coin/3 Credits",
+						"name": "1/3",
 						"value": "0xD"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0xE"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0xF"
 					}
 				]
@@ -91,67 +91,67 @@
 				"mask": "0xFFFFFF0F",
 				"options": [
 					{
-						"name": "No Coin B",
+						"name": "No B",
 						"value": "0x0"
 					},
 					{
-						"name": "4 Coins/3 Credits",
+						"name": "4/3",
 						"value": "0x10"
 					},
 					{
-						"name": "4 Coins/1 Credit",
+						"name": "4/1",
 						"value": "0x20"
 					},
 					{
-						"name": "3 Coins/4 Credits",
+						"name": "3/4",
 						"value": "0x30"
 					},
 					{
-						"name": "3 Coins/2 Credits",
+						"name": "3/2",
 						"value": "0x40"
 					},
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x50"
 					},
 					{
-						"name": "2 Coins/5 Credits",
+						"name": "2/5",
 						"value": "0x60"
 					},
 					{
-						"name": "2 Coins/3 Credits",
+						"name": "2/3",
 						"value": "0x70"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x80"
 					},
 					{
-						"name": "1 Coin/7 Credits",
+						"name": "1/7",
 						"value": "0x90"
 					},
 					{
-						"name": "1 Coin/6 Credits",
+						"name": "1/6",
 						"value": "0xA0"
 					},
 					{
-						"name": "1 Coin/5 Credits",
+						"name": "1/5",
 						"value": "0xB0"
 					},
 					{
-						"name": "1 Coin/4 Credits",
+						"name": "1/4",
 						"value": "0xC0"
 					},
 					{
-						"name": "1 Coin/3 Credits",
+						"name": "1/3",
 						"value": "0xD0"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0xE0"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0xF0"
 					}
 				]
@@ -209,19 +209,19 @@
 				"mask": "0xFFFFE7FF",
 				"options": [
 					{
-						"name": "50000",
+						"name": "50k",
 						"value": "0x0"
 					},
 					{
-						"name": "30000",
+						"name": "30k",
 						"value": "0x800"
 					},
 					{
-						"name": "50000 300000",
+						"name": "50k 300k",
 						"value": "0x1000"
 					},
 					{
-						"name": "30000 200000",
+						"name": "30k 200k",
 						"value": "0x1800"
 					}
 				]

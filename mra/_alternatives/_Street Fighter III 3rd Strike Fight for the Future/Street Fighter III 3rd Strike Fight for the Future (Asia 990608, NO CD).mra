@@ -30,8 +30,8 @@
     <players>2</players>
     <rbf>jtcps3</rbf>
     <joystick>8</joystick>
-    <region>World</region>
-    <rom index="0" zip="sfiii3na.zip|sfiii3.zip" md5="None" address="0x30000000" asm_md5="bd7db8d31073308ca1692ab90ecf4c38">
+    <region>Asia</region>
+    <rom index="0" zip="sfiii3na.zip|sfiii3.zip" md5="None" address="0x30000000">
         <!--  -->
         <part>
             00 08 00 88 01 88 02 88

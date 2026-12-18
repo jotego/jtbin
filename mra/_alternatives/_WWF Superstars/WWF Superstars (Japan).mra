@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtwwfss</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="wwfsstarj.zip|wwfsstar.zip" md5="None" asm_md5="1820d1799a1d9a91e5bce010e52c9f3a">
         <!-- maincpu - starts at 0x0 - length 0x40000 (18 bits) -->
         <interleave output="16">

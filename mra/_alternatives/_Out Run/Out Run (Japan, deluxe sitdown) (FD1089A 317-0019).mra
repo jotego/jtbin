@@ -30,7 +30,7 @@
     <players>1</players>
     <rbf>jtoutrun</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="outrundxj.zip|outrun.zip" md5="None" asm_md5="ed3f405241ba86d3477fe379156c6b7d">
         <!--  -->
         <part>

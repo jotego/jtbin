@@ -14,35 +14,35 @@
 				"mask": "0xFFFFFFF8",
 				"options": [
 					{
-						"name": "4 Coins/1 Credit",
+						"name": "4/1",
 						"value": "0x0"
 					},
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x1"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x2"
 					},
 					{
-						"name": "1 Coin/5 Credits",
+						"name": "1/5",
 						"value": "0x3"
 					},
 					{
-						"name": "1 Coin/4 Credits",
+						"name": "1/4",
 						"value": "0x4"
 					},
 					{
-						"name": "1 Coin/3 Credits",
+						"name": "1/3",
 						"value": "0x5"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x6"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x7"
 					}
 				]
@@ -59,35 +59,35 @@
 				"mask": "0xFFFFFFC7",
 				"options": [
 					{
-						"name": "4 Coins/1 Credit",
+						"name": "4/1",
 						"value": "0x0"
 					},
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x8"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x10"
 					},
 					{
-						"name": "1 Coin/5 Credits",
+						"name": "1/5",
 						"value": "0x18"
 					},
 					{
-						"name": "1 Coin/4 Credits",
+						"name": "1/4",
 						"value": "0x20"
 					},
 					{
-						"name": "1 Coin/3 Credits",
+						"name": "1/3",
 						"value": "0x28"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x30"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x38"
 					}
 				]
@@ -166,7 +166,7 @@
 				"mask": "0xFFFFFBFF"
 			},
 			{
-				"name": "Bonus Life",
+				"name": "Bonus",
 				"id": 6,
 				"type": "list",
 				"enabled": true,
@@ -185,11 +185,11 @@
 						"value": "0x1000"
 					},
 					{
-						"name": "40k and every 80k",
+						"name": "40k \u0026 *80k",
 						"value": "0x2000"
 					},
 					{
-						"name": "30k and every 60k",
+						"name": "30k \u0026 *60k",
 						"value": "0x3000"
 					}
 				]
@@ -206,7 +206,7 @@
 				"mask": "0xFFFF3FFF",
 				"options": [
 					{
-						"name": "Infinite (Cheat)",
+						"name": "Infinite",
 						"value": "0x0"
 					},
 					{

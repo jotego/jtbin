@@ -282,6 +282,33 @@
 | slap     | Tiger-Heli (US)                                                              | tigerh    |
 | slyspy   | Boulder Dash - Boulder Dash Part 2 (World)                                   | bouldash  |
 | slyspy   | Secret Agent (World, revision 3)                                             | secretag  |
+| sys1     | 4-D Warriors (315-5162)                                                      | 4dwarrio  |
+| sys1     | Block Gal (MC-8123B, 317-0029)                                               | blockgal  |
+| sys1     | Brain                                                                        | brain     |
+| sys1     | Bullfight (315-5065)                                                         | bullfgt   |
+| sys1     | Choplifter (8751 315-5151)                                                   | choplift  |
+| sys1     | DakkoChan House (MC-8123B, 317-5014)                                         | dakkochn  |
+| sys1     | Flicky (128k Version, 315-5051)                                              | flicky    |
+| sys1     | Gardia (317-0006)                                                            | gardia    |
+| sys1     | Heavy Metal (315-5135)                                                       | hvymetal  |
+| sys1     | I'm Sorry (315-5110, US)                                                     | imsorry   |
+| sys1     | Mister Viking (315-5041)                                                     | mrviking  |
+| sys1     | My Hero (US, not encrypted)                                                  | myhero    |
+| sys1     | Pitfall II (315-5093)                                                        | pitfall2  |
+| sys1     | Rafflesia (315-5162)                                                         | raflesia  |
+| sys1     | Regulus (315-5033, Rev A.)                                                   | regulus   |
+| sys1     | SWAT (315-5048)                                                              | swat      |
+| sys1     | Sega Ninja (315-5102)                                                        | seganinj  |
+| sys1     | Shooting Master (8751 315-5159a)                                             | shtngmst  |
+| sys1     | Spatter (315-5096)                                                           | spatter   |
+| sys1     | Star Jacker (Sega)                                                           | starjack  |
+| sys1     | TeddyBoy Blues (315-5115, New Ver.)                                          | teddybb   |
+| sys1     | Toki no Senshi - Chrono Soldier (MC-8123, 317-0040)                          | tokisens  |
+| sys1     | Ufo Senshi Yohko Chan (MC-8123, 317-0064)                                    | ufosensi  |
+| sys1     | Up'n Down (315-5030)                                                         | upndown   |
+| sys1     | Water Match (315-5064)                                                       | wmatch    |
+| sys1     | Wonder Boy (set 1, 315-5177)                                                 | wboy      |
+| sys1     | Wonder Boy: Monster Land (Japan New Ver., MC-8123, 317-0043)                 | wbml      |
 | taitox   | Balloon Brothers                                                             | ballbros  |
 | taitox   | Gigandes                                                                     | gigandes  |
 | taitox   | Last Striker - Kyuukyoku no Striker                                          | kyustrkr  |
@@ -317,4 +344,4 @@
 | xmen     | X-Men (4 Players ver EBA)                                                    | xmen      |
 | yiear    | Yie Ar Kung-Fu (version I)                                                   | yiear     |
 
-95 cores, supporting 316 games
+96 cores, supporting 343 games

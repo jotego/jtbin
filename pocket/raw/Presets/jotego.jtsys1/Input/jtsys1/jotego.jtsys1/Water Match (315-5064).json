@@ -1,0 +1,37 @@
+{
+	"input":{
+		"magic": "APF_VER_1",
+		"controllers": [
+			{
+				"type": "default",
+				"mappings": [
+					{
+						"id": 0,
+						"name": "Turn",
+						"key": "pad_trig_l"
+					},
+					{
+						"id": 1,
+						"name": "Right stick right",
+						"key": "pad_btn_a"
+					},
+					{
+						"id": 2,
+						"name": "Right stick left",
+						"key": "pad_btn_y"
+					},
+					{
+						"id": 3,
+						"name": "Right stick up",
+						"key": "pad_btn_x"
+					},
+					{
+						"id": 4,
+						"name": "Right stick down",
+						"key": "pad_btn_b"
+					}
+				]
+			}
+		]
+	}
+}

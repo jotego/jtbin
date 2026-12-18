@@ -1,426 +1,432 @@
 - core: jt1942
   target: mist
-  sta: 3.380ns
+  sta: 3.080ns
   LE: 43%
   BRAM: 44%
   Free-BRAM: 37
 - core: jt1943
   target: mist
-  sta: 3.776ns
-  LE: 68%
+  sta: 4.085ns
+  LE: 69%
   BRAM: 100%
   Free-BRAM: 0
 - core: jt88game
   target: mist
-  sta: 0.313ns
+  sta: 0.844ns
   LE: 76%
   BRAM: 82%
   Free-BRAM: 12
 - core: jtajax
   target: mist
-  sta: 1.303ns
+  sta: 1.756ns
   LE: 97%
-  BRAM: 88%
-  Free-BRAM: 8
+  BRAM: 86%
+  Free-BRAM: 9
 - core: jtaliens
   target: mist
-  sta: 0.963ns
-  LE: 78%
+  sta: 1.652ns
+  LE: 79%
   BRAM: 73%
   Free-BRAM: 18
 - core: jtbombjack
   target: mist
-  sta: 3.280ns
+  sta: 4.019ns
   LE: 45%
   BRAM: 47%
   Free-BRAM: 35
 - core: jtbtiger
   target: mist
-  sta: 2.923ns
-  LE: 77%
+  sta: 3.433ns
+  LE: 78%
   BRAM: 77%
   Free-BRAM: 15
 - core: jtbubl
   target: mist
-  sta: 2.707ns
-  LE: 88%
+  sta: 2.970ns
+  LE: 87%
   BRAM: 68%
   Free-BRAM: 21
 - core: jtcastle
   target: mist
-  sta: 3.004ns
+  sta: 3.164ns
   LE: 80%
   BRAM: 64%
   Free-BRAM: 24
 - core: jtcircus
   target: mist
-  sta: 3.411ns
+  sta: 3.567ns
   LE: 45%
   BRAM: 27%
   Free-BRAM: 48
 - core: jtcommnd
   target: mist
-  sta: 3.955ns
+  sta: 3.385ns
   LE: 60%
   BRAM: 50%
   Free-BRAM: 33
 - core: jtcomsc
   target: mist
-  sta: 1.013ns
+  sta: 1.362ns
   LE: 89%
   BRAM: 65%
   Free-BRAM: 23
 - core: jtcontra
   target: mist
-  sta: 0.409ns
-  LE: 93%
+  sta: 0.832ns
+  LE: 92%
   BRAM: 58%
   Free-BRAM: 28
 - core: jtcop
   target: mist
-  sta: 3.852ns
+  sta: 3.623ns
   LE: 89%
   BRAM: 65%
   Free-BRAM: 23
 - core: jtcps1
   target: mist
-  sta: 0.447ns
-  LE: 93%
+  sta: 0.425ns
+  LE: 94%
   BRAM: 64%
   Free-BRAM: 24
 - core: jtcps15
   target: mist
-  sta: 0.255ns
+  sta: 0.032ns
   LE: 75%
   BRAM: 82%
   Free-BRAM: 12
 - core: jtcps2
   target: mist
-  sta: 0.202ns
+  sta: 0.527ns
   LE: 81%
   BRAM: 100%
   Free-BRAM: 0
 - core: jtdd
   target: mist
-  sta: 0.849ns
+  sta: 0.226ns
   LE: 94%
   BRAM: 45%
   Free-BRAM: 36
 - core: jtdd2
   target: mist
-  sta: 0.003ns
+  sta: 0.497ns
   LE: 93%
   BRAM: 48%
   Free-BRAM: 34
 - core: jtddrbl
   target: mist
-  sta: 1.210ns
-  LE: 85%
+  sta: 2.293ns
+  LE: 86%
   BRAM: 71%
   Free-BRAM: 19
 - core: jtexed
   target: mist
-  sta: 3.679ns
-  LE: 46%
+  sta: 3.800ns
+  LE: 47%
   BRAM: 50%
   Free-BRAM: 33
 - core: jtflane
   target: mist
-  sta: 3.912ns
+  sta: 3.700ns
   LE: 56%
   BRAM: 29%
   Free-BRAM: 47
 - core: jtflstory
   target: mist
-  sta: 3.667ns
+  sta: 3.471ns
   LE: 91%
   BRAM: 41%
   Free-BRAM: 39
 - core: jtgae1
   target: mist
-  sta: -0.493ns
+  sta: 0.544ns
   LE: 72%
   BRAM: 80%
   Free-BRAM: 13
 - core: jtgng
   target: mist
-  sta: 2.718ns
+  sta: 2.890ns
   LE: 62%
   BRAM: 47%
   Free-BRAM: 35
 - core: jtgunsmk
   target: mist
-  sta: 2.776ns
+  sta: 3.944ns
   LE: 61%
   BRAM: 56%
   Free-BRAM: 29
 - core: jtkarnov
   target: mist
-  sta: 3.305ns
-  LE: 95%
+  sta: 2.995ns
+  LE: 93%
   BRAM: 59%
   Free-BRAM: 27
 - core: jtkchamp
   target: mist
-  sta: 4.568ns
+  sta: 4.405ns
   LE: 44%
   BRAM: 27%
   Free-BRAM: 48
 - core: jtkicker
   target: mist
-  sta: 2.897ns
+  sta: 3.722ns
   LE: 32%
   BRAM: 23%
   Free-BRAM: 51
 - core: jtkiwi
   target: mist
-  sta: 2.421ns
+  sta: 2.959ns
   LE: 56%
   BRAM: 100%
   Free-BRAM: 0
 - core: jtkunio
   target: mist
-  sta: 3.200ns
+  sta: 4.046ns
   LE: 60%
   BRAM: 41%
   Free-BRAM: 39
 - core: jtlabrun
   target: mist
-  sta: 3.653ns
-  LE: 79%
+  sta: 4.619ns
+  LE: 78%
   BRAM: 36%
   Free-BRAM: 42
 - core: jtmeikyu
   target: mist
-  sta: 1.342ns
+  sta: 1.554ns
   LE: 61%
   BRAM: 44%
   Free-BRAM: 37
 - core: jtmidres
   target: mist
-  sta: 3.794ns
+  sta: 3.978ns
   LE: 80%
   BRAM: 58%
   Free-BRAM: 28
 - core: jtmikie
   target: mist
-  sta: 3.830ns
+  sta: 3.571ns
   LE: 44%
   BRAM: 26%
   Free-BRAM: 49
 - core: jtmx5k
   target: mist
-  sta: 0.367ns
+  sta: 0.533ns
   LE: 82%
   BRAM: 45%
   Free-BRAM: 36
 - core: jtmzone
   target: mist
-  sta: 3.952ns
+  sta: 3.716ns
   LE: 50%
   BRAM: 35%
   Free-BRAM: 43
 - core: jtninja
   target: mist
-  sta: 2.943ns
+  sta: 3.175ns
   LE: 93%
   BRAM: 58%
   Free-BRAM: 28
 - core: jtpaclan
   target: mist
-  sta: 2.579ns
+  sta: 3.083ns
   LE: 47%
   BRAM: 59%
   Free-BRAM: 27
 - core: jtpang
   target: mist
-  sta: 3.520ns
+  sta: 3.001ns
   LE: 41%
   BRAM: 48%
   Free-BRAM: 34
 - core: jtparoda
   target: mist
-  sta: 1.299ns
-  LE: 94%
+  sta: 1.324ns
+  LE: 95%
   BRAM: 91%
   Free-BRAM: 6
 - core: jtpinpon
   target: mist
-  sta: 3.824ns
+  sta: 4.134ns
   LE: 27%
   BRAM: 20%
   Free-BRAM: 53
 - core: jtpktgal
   target: mist
-  sta: 3.603ns
+  sta: 3.244ns
   LE: 60%
   BRAM: 35%
   Free-BRAM: 43
 - core: jtrastan
   target: mist
-  sta: 2.513ns
+  sta: 2.241ns
   LE: 95%
   BRAM: 97%
   Free-BRAM: 2
 - core: jtroadf
   target: mist
-  sta: 3.822ns
+  sta: 3.104ns
   LE: 51%
   BRAM: 30%
   Free-BRAM: 46
 - core: jtroc
   target: mist
-  sta: 3.606ns
+  sta: 3.572ns
   LE: 47%
   BRAM: 32%
   Free-BRAM: 45
 - core: jtroller
   target: mist
-  sta: 0.476ns
+  sta: 0.259ns
   LE: 69%
   BRAM: 55%
   Free-BRAM: 30
 - core: jtrumble
   target: mist
-  sta: 3.303ns
+  sta: 3.329ns
   LE: 65%
   BRAM: 62%
   Free-BRAM: 25
 - core: jtsarms
   target: mist
-  sta: 3.606ns
+  sta: 3.885ns
   LE: 63%
   BRAM: 47%
   Free-BRAM: 35
 - core: jtsbaskt
   target: mist
-  sta: 3.279ns
+  sta: 3.434ns
   LE: 50%
   BRAM: 30%
   Free-BRAM: 46
 - core: jtsectnz
   target: mist
-  sta: 3.778ns
+  sta: 2.350ns
   LE: 60%
   BRAM: 47%
   Free-BRAM: 35
 - core: jtsf
   target: mist
-  sta: 1.246ns
+  sta: 1.096ns
   LE: 98%
   BRAM: 61%
   Free-BRAM: 26
 - core: jtsimson
   target: mist
-  sta: 1.378ns
+  sta: 1.649ns
   LE: 96%
   BRAM: 91%
   Free-BRAM: 6
 - core: jtskykid
   target: mist
-  sta: 2.496ns
+  sta: 3.134ns
   LE: 47%
   BRAM: 53%
   Free-BRAM: 31
 - core: jtslap
   target: mist
-  sta: 2.858ns
+  sta: 3.694ns
   LE: 52%
   BRAM: 48%
   Free-BRAM: 34
 - core: jtslyspy
   target: mist
-  sta: 3.549ns
-  LE: 80%
+  sta: 3.556ns
+  LE: 79%
   BRAM: 48%
   Free-BRAM: 34
+- core: jtsys1
+  target: mist
+  sta: 3.603ns
+  LE: 90%
+  BRAM: 86%
+  Free-BRAM: 9
 - core: jtthundr
   target: mist
-  sta: 1.206ns
-  LE: 92%
+  sta: 1.451ns
+  LE: 93%
   BRAM: 83%
   Free-BRAM: 11
 - core: jttmnt
   target: mist
-  sta: 1.254ns
+  sta: 1.626ns
   LE: 94%
   BRAM: 74%
   Free-BRAM: 17
 - core: jttora
   target: mist
-  sta: 3.053ns
-  LE: 95%
+  sta: 3.369ns
+  LE: 96%
   BRAM: 86%
   Free-BRAM: 9
 - core: jttrack
   target: mist
-  sta: 3.503ns
+  sta: 3.798ns
   LE: 50%
   BRAM: 29%
   Free-BRAM: 47
 - core: jttrojan
   target: mist
-  sta: 2.585ns
+  sta: 2.904ns
   LE: 90%
   BRAM: 56%
   Free-BRAM: 29
 - core: jtvigil
   target: mist
-  sta: 1.587ns
+  sta: 0.182ns
   LE: 62%
   BRAM: 39%
   Free-BRAM: 40
 - core: jtwardnr
   target: mist
-  sta: 3.960ns
-  LE: 57%
+  sta: 2.979ns
+  LE: 56%
   BRAM: 95%
   Free-BRAM: 3
 - core: jtwc
   target: mist
-  sta: 3.059ns
+  sta: 3.379ns
   LE: 58%
   BRAM: 42%
   Free-BRAM: 38
 - core: jtwwfss
   target: mist
-  sta: 0.795ns
+  sta: 1.780ns
   LE: 78%
   BRAM: 44%
   Free-BRAM: 37
 - core: jtyiear
   target: mist
-  sta: 3.523ns
+  sta: 3.960ns
   LE: 37%
   BRAM: 17%
   Free-BRAM: 55
 - core: jt1942
   target: mister
-  sta: 0.515ns
+  sta: 0.598ns
   LE: 32%
   BRAM: 21%
   Free-BRAM: 436
 - core: jt1943
   target: mister
-  sta: 0.356ns
+  sta: 0.443ns
   LE: 39%
   BRAM: 33%
   Free-BRAM: 368
 - core: jt88game
   target: mister
-  sta: 0.623ns
+  sta: 0.445ns
   LE: 37%
   BRAM: 27%
   Free-BRAM: 403
 - core: jtajax
   target: mister
-  sta: 0.171ns
-  LE: 46%
+  sta: 0.745ns
+  LE: 47%
   BRAM: 28%
   Free-BRAM: 397
 - core: jtaliens
   target: mister
-  sta: 0.400ns
+  sta: 0.623ns
   LE: 38%
   BRAM: 26%
   Free-BRAM: 408
@@ -432,796 +438,808 @@
   Free-BRAM: 332
 - core: jtbiocom
   target: mister
-  sta: 0.271ns
+  sta: 0.331ns
   LE: 41%
   BRAM: 29%
   Free-BRAM: 390
 - core: jtblkout
   target: mister
-  sta: 0.530ns
+  sta: 0.556ns
   LE: 39%
   BRAM: 51%
   Free-BRAM: 271
 - core: jtbombjack
   target: mister
-  sta: 0.430ns
+  sta: 0.663ns
   LE: 32%
   BRAM: 22%
   Free-BRAM: 434
 - core: jtbtiger
   target: mister
-  sta: 0.507ns
+  sta: 0.626ns
   LE: 39%
   BRAM: 29%
   Free-BRAM: 395
 - core: jtbubl
   target: mister
-  sta: 0.487ns
+  sta: 0.594ns
   LE: 41%
   BRAM: 27%
-  Free-BRAM: 402
+  Free-BRAM: 403
 - core: jtcal50
   target: mister
-  sta: 0.436ns
+  sta: 0.489ns
   LE: 37%
   BRAM: 50%
   Free-BRAM: 274
 - core: jtcastle
   target: mister
-  sta: 0.405ns
+  sta: 0.480ns
   LE: 38%
   BRAM: 25%
-  Free-BRAM: 414
+  Free-BRAM: 415
 - core: jtcircus
   target: mister
-  sta: 0.366ns
+  sta: 0.573ns
   LE: 33%
   BRAM: 20%
   Free-BRAM: 444
 - core: jtcommnd
   target: mister
-  sta: 0.495ns
+  sta: 0.499ns
   LE: 34%
   BRAM: 24%
   Free-BRAM: 421
 - core: jtcomsc
   target: mister
-  sta: 0.553ns
+  sta: 0.651ns
   LE: 43%
   BRAM: 24%
   Free-BRAM: 418
 - core: jtcontra
   target: mister
-  sta: 0.400ns
+  sta: 0.583ns
   LE: 43%
-  BRAM: 23%
-  Free-BRAM: 424
+  BRAM: 24%
+  Free-BRAM: 422
 - core: jtcop
   target: mister
-  sta: 0.620ns
-  LE: 39%
+  sta: 0.673ns
+  LE: 40%
   BRAM: 27%
-  Free-BRAM: 401
+  Free-BRAM: 402
 - core: jtcps1
   target: mister
-  sta: 0.400ns
-  LE: 43%
+  sta: 0.541ns
+  LE: 44%
   BRAM: 60%
   Free-BRAM: 221
 - core: jtcps15
   target: mister
-  sta: 0.383ns
+  sta: 0.083ns
   LE: 42%
   BRAM: 63%
   Free-BRAM: 206
 - core: jtcps2
   target: mister
-  sta: 0.326ns
+  sta: 0.378ns
   LE: 43%
   BRAM: 66%
   Free-BRAM: 188
 - core: jtcps3
   target: mister
-  sta: -0.192ns
-  LE: 50%
+  sta: 0.035ns
+  LE: 51%
   BRAM: 97%
   Free-BRAM: 17
 - core: jtdd
   target: mister
-  sta: 0.017ns
-  LE: 42%
+  sta: 0.367ns
+  LE: 43%
   BRAM: 23%
   Free-BRAM: 426
 - core: jtdd2
   target: mister
-  sta: 0.132ns
+  sta: 0.467ns
   LE: 42%
   BRAM: 23%
   Free-BRAM: 426
 - core: jtddrbl
   target: mister
-  sta: 0.416ns
+  sta: 0.318ns
   LE: 43%
   BRAM: 25%
   Free-BRAM: 412
 - core: jtexed
   target: mister
-  sta: 0.683ns
+  sta: 0.412ns
   LE: 33%
   BRAM: 22%
   Free-BRAM: 429
 - core: jtflane
   target: mister
-  sta: 0.500ns
+  sta: 0.559ns
   LE: 39%
   BRAM: 20%
   Free-BRAM: 442
 - core: jtflstory
   target: mister
-  sta: 0.351ns
+  sta: 0.664ns
   LE: 42%
   BRAM: 22%
   Free-BRAM: 434
 - core: jtfround
   target: mister
-  sta: 0.544ns
+  sta: 0.622ns
   LE: 43%
   BRAM: 29%
   Free-BRAM: 391
 - core: jtgae1
   target: mister
-  sta: 0.542ns
+  sta: 0.304ns
   LE: 40%
   BRAM: 27%
-  Free-BRAM: 401
+  Free-BRAM: 402
 - core: jtgaiden
   target: mister
-  sta: 0.619ns
+  sta: 0.425ns
   LE: 41%
   BRAM: 38%
   Free-BRAM: 343
 - core: jtgals
   target: mister
-  sta: 0.770ns
+  sta: 0.576ns
   LE: 36%
   BRAM: 94%
   Free-BRAM: 32
 - core: jtgng
   target: mister
-  sta: 0.511ns
+  sta: 0.357ns
   LE: 35%
   BRAM: 24%
   Free-BRAM: 423
 - core: jtgrad3
   target: mister
-  sta: 0.434ns
+  sta: 0.383ns
   LE: 49%
   BRAM: 35%
   Free-BRAM: 357
 - core: jtgunsmk
   target: mister
-  sta: 0.368ns
-  LE: 34%
+  sta: 0.697ns
+  LE: 35%
   BRAM: 25%
   Free-BRAM: 417
 - core: jtharier
   target: mister
-  sta: 0.365ns
+  sta: 0.519ns
   LE: 57%
   BRAM: 44%
   Free-BRAM: 308
 - core: jtkarnov
   target: mister
-  sta: 0.632ns
+  sta: 0.519ns
   LE: 44%
-  BRAM: 27%
-  Free-BRAM: 406
+  BRAM: 26%
+  Free-BRAM: 407
 - core: jtkchamp
   target: mister
-  sta: 0.544ns
-  LE: 32%
+  sta: 0.347ns
+  LE: 33%
   BRAM: 20%
   Free-BRAM: 444
 - core: jtkicker
   target: mister
-  sta: 0.533ns
+  sta: 0.371ns
   LE: 30%
   BRAM: 19%
   Free-BRAM: 449
 - core: jtkiwi
   target: mister
-  sta: 0.506ns
+  sta: 0.243ns
   LE: 37%
   BRAM: 31%
   Free-BRAM: 382
 - core: jtktiger
   target: mister
-  sta: 0.292ns
-  LE: 36%
+  sta: 0.522ns
+  LE: 37%
   BRAM: 31%
-  Free-BRAM: 381
+  Free-BRAM: 382
 - core: jtkunio
   target: mister
-  sta: 0.579ns
+  sta: 0.634ns
   LE: 35%
-  BRAM: 22%
-  Free-BRAM: 434
+  BRAM: 21%
+  Free-BRAM: 435
 - core: jtlabrun
   target: mister
-  sta: 0.302ns
+  sta: 0.267ns
   LE: 40%
   BRAM: 22%
   Free-BRAM: 431
 - core: jtmeikyu
   target: mister
-  sta: 0.426ns
+  sta: 0.702ns
   LE: 33%
   BRAM: 23%
   Free-BRAM: 428
 - core: jtmidres
   target: mister
-  sta: 0.277ns
+  sta: 0.681ns
   LE: 37%
-  BRAM: 26%
-  Free-BRAM: 411
+  BRAM: 25%
+  Free-BRAM: 412
 - core: jtmikie
   target: mister
-  sta: 0.435ns
-  LE: 32%
+  sta: 0.324ns
+  LE: 33%
   BRAM: 20%
   Free-BRAM: 444
 - core: jtmx5k
   target: mister
-  sta: 0.639ns
+  sta: 0.526ns
   LE: 42%
   BRAM: 23%
-  Free-BRAM: 428
+  Free-BRAM: 426
 - core: jtmzone
   target: mister
-  sta: 0.312ns
-  LE: 34%
+  sta: 0.566ns
+  LE: 35%
   BRAM: 20%
   Free-BRAM: 444
 - core: jtnarc
   target: mister
-  sta: 0.588ns
+  sta: 0.264ns
   LE: 80%
   BRAM: 79%
   Free-BRAM: 115
 - core: jtnemsis
   target: mister
-  sta: 0.661ns
+  sta: 0.590ns
   LE: 36%
   BRAM: 64%
   Free-BRAM: 199
 - core: jtninja
   target: mister
-  sta: 0.151ns
-  LE: 46%
-  BRAM: 27%
-  Free-BRAM: 404
+  sta: 0.499ns
+  LE: 44%
+  BRAM: 26%
+  Free-BRAM: 407
 - core: jtoutrun
   target: mister
-  sta: 0.446ns
-  LE: 47%
+  sta: 0.500ns
+  LE: 46%
   BRAM: 47%
   Free-BRAM: 295
 - core: jtpaclan
   target: mister
-  sta: 0.445ns
+  sta: 0.543ns
   LE: 33%
   BRAM: 24%
   Free-BRAM: 422
 - core: jtpang
   target: mister
-  sta: 0.366ns
+  sta: 0.281ns
   LE: 31%
   BRAM: 23%
   Free-BRAM: 425
 - core: jtparoda
   target: mister
-  sta: 0.521ns
+  sta: 0.761ns
   LE: 42%
   BRAM: 28%
   Free-BRAM: 396
 - core: jtpinpon
   target: mister
-  sta: 0.602ns
+  sta: 0.235ns
   LE: 28%
   BRAM: 18%
   Free-BRAM: 451
 - core: jtpktgal
   target: mister
-  sta: 0.579ns
+  sta: 0.594ns
   LE: 33%
-  BRAM: 24%
-  Free-BRAM: 423
+  BRAM: 23%
+  Free-BRAM: 424
 - core: jtpole
   target: mister
-  sta: 0.449ns
+  sta: 0.378ns
   LE: 46%
   BRAM: 39%
   Free-BRAM: 337
 - core: jtprmr
   target: mister
-  sta: 0.546ns
+  sta: 0.586ns
   LE: 43%
   BRAM: 39%
   Free-BRAM: 339
 - core: jtrastan
   target: mister
-  sta: 0.291ns
+  sta: 0.326ns
   LE: 41%
   BRAM: 41%
   Free-BRAM: 329
 - core: jtriders
   target: mister
-  sta: 0.622ns
+  sta: 0.430ns
   LE: 46%
   BRAM: 84%
   Free-BRAM: 88
 - core: jtroadf
   target: mister
-  sta: 0.644ns
+  sta: 0.561ns
   LE: 35%
   BRAM: 20%
   Free-BRAM: 444
 - core: jtroc
   target: mister
-  sta: 0.471ns
-  LE: 33%
+  sta: 0.543ns
+  LE: 34%
   BRAM: 20%
   Free-BRAM: 444
 - core: jtroller
   target: mister
-  sta: 0.691ns
+  sta: 0.499ns
   LE: 36%
   BRAM: 23%
-  Free-BRAM: 424
+  Free-BRAM: 425
 - core: jtrumble
   target: mister
-  sta: 0.634ns
+  sta: 0.402ns
   LE: 36%
   BRAM: 26%
   Free-BRAM: 411
+- core: jtrungun
+  target: mister
+  sta: 0.377ns
+  LE: 47%
+  BRAM: 78%
+  Free-BRAM: 120
 - core: jts16
   target: mister
-  sta: 0.470ns
-  LE: 46%
+  sta: 0.434ns
+  LE: 47%
   BRAM: 31%
   Free-BRAM: 384
 - core: jts16b
   target: mister
-  sta: 0.538ns
-  LE: 47%
+  sta: 0.565ns
+  LE: 48%
   BRAM: 30%
   Free-BRAM: 386
 - core: jts18
   target: mister
-  sta: 0.504ns
-  LE: 61%
+  sta: 0.469ns
+  LE: 62%
   BRAM: 68%
   Free-BRAM: 176
 - core: jtsarms
   target: mister
-  sta: 0.319ns
+  sta: 0.276ns
   LE: 35%
   BRAM: 24%
   Free-BRAM: 423
 - core: jtsbaskt
   target: mister
-  sta: 0.141ns
-  LE: 34%
+  sta: 0.415ns
+  LE: 35%
   BRAM: 20%
   Free-BRAM: 443
 - core: jtsectnz
   target: mister
-  sta: 0.478ns
+  sta: 0.485ns
   LE: 34%
   BRAM: 23%
   Free-BRAM: 424
 - core: jtsf
   target: mister
-  sta: 0.424ns
+  sta: 0.611ns
   LE: 47%
   BRAM: 25%
   Free-BRAM: 417
 - core: jtshanon
   target: mister
-  sta: 0.712ns
+  sta: 0.237ns
   LE: 44%
   BRAM: 41%
   Free-BRAM: 325
 - core: jtshouse
   target: mister
-  sta: 0.232ns
+  sta: 0.545ns
   LE: 47%
   BRAM: 64%
   Free-BRAM: 200
 - core: jtsimson
   target: mister
-  sta: 0.564ns
+  sta: 0.111ns
   LE: 43%
   BRAM: 28%
   Free-BRAM: 396
 - core: jtskykid
   target: mister
-  sta: 0.361ns
+  sta: 0.219ns
   LE: 33%
   BRAM: 23%
   Free-BRAM: 428
 - core: jtslyspy
   target: mister
-  sta: 0.346ns
+  sta: 0.607ns
   LE: 37%
-  BRAM: 25%
-  Free-BRAM: 417
+  BRAM: 24%
+  Free-BRAM: 418
+- core: jtsys1
+  target: mister
+  sta: 0.523ns
+  LE: 45%
+  BRAM: 28%
+  Free-BRAM: 397
 - core: jttaitox
   target: mister
-  sta: 0.550ns
+  sta: 0.624ns
   LE: 49%
   BRAM: 36%
-  Free-BRAM: 354
+  Free-BRAM: 352
 - core: jtthundr
   target: mister
-  sta: 0.454ns
+  sta: 0.301ns
   LE: 41%
   BRAM: 28%
   Free-BRAM: 398
 - core: jttmnt
   target: mister
-  sta: 0.202ns
+  sta: 0.653ns
   LE: 42%
   BRAM: 26%
   Free-BRAM: 410
 - core: jttoki
   target: mister
-  sta: 0.541ns
+  sta: 0.401ns
   LE: 40%
   BRAM: 25%
   Free-BRAM: 415
 - core: jttora
   target: mister
-  sta: 0.462ns
+  sta: 0.537ns
   LE: 45%
   BRAM: 29%
   Free-BRAM: 390
 - core: jttrack
   target: mister
-  sta: 0.373ns
+  sta: 0.878ns
   LE: 34%
   BRAM: 19%
   Free-BRAM: 446
 - core: jttrojan
   target: mister
-  sta: 0.368ns
+  sta: 0.558ns
   LE: 43%
   BRAM: 26%
   Free-BRAM: 409
 - core: jttwin16
   target: mister
-  sta: 0.621ns
+  sta: 0.776ns
   LE: 50%
   BRAM: 87%
   Free-BRAM: 70
 - core: jtvigil
   target: mister
-  sta: 0.562ns
+  sta: 0.557ns
   LE: 33%
   BRAM: 22%
   Free-BRAM: 432
 - core: jtvlfied
   target: mister
-  sta: 0.330ns
+  sta: 0.538ns
   LE: 41%
   BRAM: 33%
   Free-BRAM: 371
 - core: jtwardnr
   target: mister
-  sta: 0.341ns
+  sta: 0.357ns
   LE: 34%
   BRAM: 28%
-  Free-BRAM: 396
+  Free-BRAM: 397
 - core: jtwc
   target: mister
-  sta: 0.429ns
+  sta: 0.398ns
   LE: 35%
   BRAM: 22%
   Free-BRAM: 434
 - core: jtwwfss
   target: mister
-  sta: 0.359ns
+  sta: 0.535ns
   LE: 39%
   BRAM: 23%
   Free-BRAM: 427
 - core: jtxmen
   target: mister
-  sta: 0.153ns
+  sta: 0.762ns
   LE: 45%
   BRAM: 41%
   Free-BRAM: 326
 - core: jtyiear
   target: mister
-  sta: 0.551ns
-  LE: 30%
+  sta: 0.647ns
+  LE: 31%
   BRAM: 18%
   Free-BRAM: 453
 - core: jt1942
   target: pocket
-  sta: 3.913ns
+  sta: 4.102ns
   LE: 29%
   BRAM: 11%
   Free-BRAM: 275
 - core: jt1943
   target: pocket
-  sta: 3.455ns
+  sta: 3.516ns
   LE: 45%
   BRAM: 33%
   Free-BRAM: 207
 - core: jt88game
   target: pocket
-  sta: 0.703ns
+  sta: 1.920ns
   LE: 41%
   BRAM: 21%
   Free-BRAM: 244
 - core: jtajax
   target: pocket
-  sta: 2.059ns
-  LE: 60%
+  sta: 1.733ns
+  LE: 61%
   BRAM: 23%
   Free-BRAM: 238
 - core: jtaliens
   target: pocket
-  sta: 2.180ns
+  sta: 1.993ns
   LE: 43%
   BRAM: 19%
   Free-BRAM: 249
 - core: jtarblst
   target: pocket
-  sta: 4.383ns
+  sta: 3.996ns
   LE: 40%
   BRAM: 43%
   Free-BRAM: 175
 - core: jtbiocom
   target: pocket
-  sta: 2.097ns
+  sta: 2.034ns
   LE: 50%
   BRAM: 25%
   Free-BRAM: 231
 - core: jtblkout
   target: pocket
-  sta: 3.019ns
+  sta: 4.358ns
   LE: 46%
   BRAM: 65%
   Free-BRAM: 108
 - core: jtbombjack
   target: pocket
-  sta: 3.956ns
+  sta: 3.521ns
   LE: 30%
   BRAM: 11%
   Free-BRAM: 274
 - core: jtbtiger
   target: pocket
-  sta: 4.012ns
+  sta: 3.301ns
   LE: 45%
   BRAM: 24%
   Free-BRAM: 234
 - core: jtbubl
   target: pocket
-  sta: 2.699ns
-  LE: 50%
+  sta: 4.405ns
+  LE: 49%
   BRAM: 21%
-  Free-BRAM: 242
+  Free-BRAM: 243
 - core: jtcal50
   target: pocket
-  sta: 3.029ns
+  sta: 4.290ns
   LE: 41%
   BRAM: 62%
   Free-BRAM: 117
 - core: jtcastle
   target: pocket
-  sta: 2.503ns
+  sta: 3.607ns
   LE: 46%
-  BRAM: 19%
-  Free-BRAM: 251
+  BRAM: 18%
+  Free-BRAM: 252
 - core: jtcircus
   target: pocket
-  sta: 3.738ns
+  sta: 3.967ns
   LE: 30%
   BRAM: 8%
   Free-BRAM: 283
 - core: jtcommnd
   target: pocket
-  sta: 3.711ns
+  sta: 3.512ns
   LE: 34%
   BRAM: 18%
   Free-BRAM: 252
 - core: jtcomsc
   target: pocket
-  sta: 0.843ns
+  sta: 1.274ns
   LE: 54%
   BRAM: 19%
   Free-BRAM: 251
 - core: jtcontra
   target: pocket
-  sta: 2.168ns
+  sta: 0.597ns
   LE: 56%
   BRAM: 16%
   Free-BRAM: 259
 - core: jtcop
   target: pocket
-  sta: 3.332ns
+  sta: 3.696ns
   LE: 47%
-  BRAM: 22%
-  Free-BRAM: 241
+  BRAM: 21%
+  Free-BRAM: 242
 - core: jtcps1
   target: pocket
-  sta: 0.717ns
-  LE: 53%
+  sta: 0.616ns
+  LE: 54%
   BRAM: 81%
   Free-BRAM: 58
 - core: jtcps15
   target: pocket
-  sta: 0.221ns
+  sta: 0.501ns
   LE: 48%
   BRAM: 85%
   Free-BRAM: 45
 - core: jtcps2
   target: pocket
-  sta: 0.599ns
+  sta: 0.440ns
   LE: 51%
   BRAM: 90%
   Free-BRAM: 30
 - core: jtdd
   target: pocket
-  sta: 0.606ns
-  LE: 53%
+  sta: 0.976ns
+  LE: 54%
   BRAM: 13%
   Free-BRAM: 267
 - core: jtdd2
   target: pocket
-  sta: 1.399ns
+  sta: 0.341ns
   LE: 52%
   BRAM: 15%
   Free-BRAM: 263
 - core: jtddrbl
   target: pocket
-  sta: 1.473ns
+  sta: 2.055ns
   LE: 54%
   BRAM: 20%
-  Free-BRAM: 245
+  Free-BRAM: 246
 - core: jtexed
   target: pocket
-  sta: 4.507ns
+  sta: 3.862ns
   LE: 30%
   BRAM: 13%
   Free-BRAM: 268
 - core: jtflane
   target: pocket
-  sta: 3.963ns
+  sta: 4.045ns
   LE: 38%
   BRAM: 9%
   Free-BRAM: 281
 - core: jtflstory
   target: pocket
-  sta: 3.387ns
+  sta: 3.244ns
   LE: 51%
   BRAM: 11%
   Free-BRAM: 275
 - core: jtfround
   target: pocket
-  sta: 1.513ns
-  LE: 53%
+  sta: 1.113ns
+  LE: 54%
   BRAM: 25%
   Free-BRAM: 230
 - core: jtgae1
   target: pocket
-  sta: 1.200ns
+  sta: 1.220ns
   LE: 48%
   BRAM: 22%
-  Free-BRAM: 240
+  Free-BRAM: 241
 - core: jtgaiden
   target: pocket
-  sta: 4.000ns
+  sta: 3.226ns
   LE: 50%
   BRAM: 44%
   Free-BRAM: 174
 - core: jtgals
   target: pocket
-  sta: 1.335ns
+  sta: 1.533ns
   LE: 39%
   BRAM: 98%
   Free-BRAM: 7
 - core: jtgng
   target: pocket
-  sta: 2.386ns
-  LE: 36%
+  sta: 2.935ns
+  LE: 37%
   BRAM: 18%
   Free-BRAM: 254
 - core: jtgrad3
   target: pocket
-  sta: 1.279ns
+  sta: 1.631ns
   LE: 68%
   BRAM: 36%
   Free-BRAM: 198
 - core: jtgunsmk
   target: pocket
-  sta: 3.393ns
+  sta: 3.994ns
   LE: 34%
   BRAM: 19%
   Free-BRAM: 248
 - core: jtharier
   target: pocket
-  sta: 0.893ns
+  sta: 1.163ns
   LE: 86%
   BRAM: 52%
   Free-BRAM: 149
 - core: jtkarnov
   target: pocket
-  sta: 2.362ns
+  sta: 3.343ns
   LE: 55%
   BRAM: 20%
-  Free-BRAM: 246
+  Free-BRAM: 247
 - core: jtkchamp
   target: pocket
-  sta: 3.990ns
+  sta: 4.345ns
   LE: 29%
   BRAM: 9%
   Free-BRAM: 281
 - core: jtkicker
   target: pocket
-  sta: 3.352ns
+  sta: 3.972ns
   LE: 24%
   BRAM: 7%
   Free-BRAM: 286
 - core: jtkiwi
   target: pocket
-  sta: 2.427ns
+  sta: 3.554ns
   LE: 41%
   BRAM: 30%
   Free-BRAM: 217
 - core: jtktiger
   target: pocket
-  sta: 3.507ns
+  sta: 3.189ns
   LE: 39%
-  BRAM: 30%
-  Free-BRAM: 217
+  BRAM: 29%
+  Free-BRAM: 218
 - core: jtkunio
   target: pocket
-  sta: 2.333ns
+  sta: 2.149ns
   LE: 36%
   BRAM: 13%
-  Free-BRAM: 268
+  Free-BRAM: 269
 - core: jtlabrun
   target: pocket
-  sta: 4.424ns
+  sta: 4.107ns
   LE: 47%
   BRAM: 16%
   Free-BRAM: 260
 - core: jtmeikyu
   target: pocket
-  sta: 2.206ns
+  sta: 2.056ns
   LE: 33%
   BRAM: 13%
   Free-BRAM: 268
 - core: jtmidres
   target: pocket
-  sta: 3.654ns
+  sta: 3.793ns
   LE: 43%
   BRAM: 20%
-  Free-BRAM: 246
+  Free-BRAM: 247
 - core: jtmikie
   target: pocket
-  sta: 3.393ns
+  sta: 4.109ns
   LE: 30%
   BRAM: 8%
   Free-BRAM: 283
 - core: jtmx5k
   target: pocket
-  sta: 1.187ns
+  sta: 1.602ns
   LE: 47%
   BRAM: 14%
-  Free-BRAM: 265
+  Free-BRAM: 266
 - core: jtmzone
   target: pocket
   sta: 3.559ns
@@ -1230,1189 +1248,1213 @@
   Free-BRAM: 281
 - core: jtnemsis
   target: pocket
-  sta: 3.555ns
+  sta: 3.801ns
   LE: 38%
   BRAM: 87%
   Free-BRAM: 39
 - core: jtngp
   target: pocket
-  sta: 1.201ns
+  sta: 0.488ns
   LE: 40%
   BRAM: 75%
   Free-BRAM: 77
 - core: jtngpc
   target: pocket
-  sta: 0.521ns
-  LE: 40%
+  sta: 1.657ns
+  LE: 41%
   BRAM: 76%
   Free-BRAM: 75
 - core: jtninja
   target: pocket
-  sta: 3.571ns
+  sta: 4.317ns
   LE: 54%
   BRAM: 20%
-  Free-BRAM: 246
+  Free-BRAM: 247
 - core: jtoutrun
   target: pocket
-  sta: 1.017ns
+  sta: 1.082ns
   LE: 69%
   BRAM: 59%
   Free-BRAM: 125
 - core: jtpaclan
   target: pocket
-  sta: 2.557ns
+  sta: 3.008ns
   LE: 32%
   BRAM: 14%
   Free-BRAM: 264
 - core: jtpang
   target: pocket
-  sta: 4.255ns
+  sta: 3.837ns
   LE: 26%
   BRAM: 15%
   Free-BRAM: 261
 - core: jtparoda
   target: pocket
-  sta: 2.235ns
+  sta: 1.227ns
   LE: 55%
   BRAM: 23%
   Free-BRAM: 236
 - core: jtpinpon
   target: pocket
-  sta: 4.257ns
+  sta: 3.223ns
   LE: 20%
   BRAM: 6%
   Free-BRAM: 288
 - core: jtpktgal
   target: pocket
-  sta: 3.500ns
+  sta: 4.280ns
   LE: 32%
-  BRAM: 15%
-  Free-BRAM: 263
+  BRAM: 14%
+  Free-BRAM: 264
 - core: jtpole
   target: pocket
-  sta: 3.001ns
+  sta: 2.035ns
   LE: 64%
   BRAM: 43%
   Free-BRAM: 177
 - core: jtprmr
   target: pocket
-  sta: 3.785ns
+  sta: 3.696ns
   LE: 55%
   BRAM: 42%
   Free-BRAM: 179
 - core: jtrastan
   target: pocket
-  sta: 2.970ns
+  sta: 3.275ns
   LE: 50%
   BRAM: 44%
   Free-BRAM: 172
 - core: jtriders
   target: pocket
-  sta: 1.376ns
+  sta: 1.464ns
   LE: 59%
   BRAM: 56%
   Free-BRAM: 136
 - core: jtroadf
   target: pocket
-  sta: 3.555ns
+  sta: 3.651ns
   LE: 34%
   BRAM: 9%
   Free-BRAM: 281
 - core: jtroc
   target: pocket
-  sta: 3.764ns
+  sta: 3.411ns
   LE: 31%
   BRAM: 9%
   Free-BRAM: 281
 - core: jtroller
   target: pocket
-  sta: 1.246ns
-  LE: 40%
+  sta: 1.241ns
+  LE: 41%
   BRAM: 16%
-  Free-BRAM: 258
+  Free-BRAM: 259
 - core: jtrumble
   target: pocket
-  sta: 2.188ns
+  sta: 3.427ns
   LE: 38%
   BRAM: 21%
   Free-BRAM: 243
+- core: jtrungun
+  target: pocket
+  sta: 0.472ns
+  LE: 70%
+  BRAM: 75%
+  Free-BRAM: 77
 - core: jts16
   target: pocket
-  sta: 2.976ns
+  sta: 2.031ns
   LE: 63%
   BRAM: 26%
   Free-BRAM: 228
 - core: jts16b
   target: pocket
-  sta: 2.189ns
+  sta: 2.382ns
   LE: 65%
   BRAM: 25%
   Free-BRAM: 230
 - core: jts18
   target: pocket
-  sta: 0.882ns
-  LE: 85%
+  sta: 1.675ns
+  LE: 86%
   BRAM: 92%
   Free-BRAM: 25
 - core: jtsarms
   target: pocket
-  sta: 4.076ns
+  sta: 4.001ns
   LE: 35%
   BRAM: 18%
   Free-BRAM: 254
 - core: jtsbaskt
   target: pocket
-  sta: 2.326ns
+  sta: 3.941ns
   LE: 34%
   BRAM: 9%
   Free-BRAM: 280
 - core: jtsectnz
   target: pocket
-  sta: 3.618ns
+  sta: 2.910ns
   LE: 34%
   BRAM: 18%
   Free-BRAM: 254
 - core: jtsf
   target: pocket
-  sta: 0.819ns
+  sta: 1.429ns
   LE: 66%
   BRAM: 16%
   Free-BRAM: 259
 - core: jtshanon
   target: pocket
-  sta: 2.879ns
+  sta: 2.827ns
   LE: 57%
   BRAM: 47%
   Free-BRAM: 163
 - core: jtshouse
   target: pocket
-  sta: 1.165ns
+  sta: 1.447ns
   LE: 63%
   BRAM: 86%
   Free-BRAM: 43
 - core: jtsimson
   target: pocket
-  sta: 2.116ns
+  sta: 1.170ns
   LE: 55%
   BRAM: 23%
   Free-BRAM: 237
 - core: jtskykid
   target: pocket
-  sta: 2.659ns
+  sta: 2.730ns
   LE: 32%
   BRAM: 13%
   Free-BRAM: 269
 - core: jtslyspy
   target: pocket
-  sta: 3.649ns
+  sta: 4.040ns
   LE: 42%
   BRAM: 18%
-  Free-BRAM: 252
+  Free-BRAM: 253
+- core: jtsys1
+  target: pocket
+  sta: 3.745ns
+  LE: 57%
+  BRAM: 19%
+  Free-BRAM: 251
 - core: jttaitox
   target: pocket
-  sta: 1.917ns
-  LE: 68%
-  BRAM: 38%
-  Free-BRAM: 190
+  sta: 2.587ns
+  LE: 69%
+  BRAM: 39%
+  Free-BRAM: 188
 - core: jtthundr
   target: pocket
-  sta: 1.683ns
-  LE: 51%
+  sta: 1.250ns
+  LE: 52%
   BRAM: 22%
   Free-BRAM: 241
 - core: jttmnt
   target: pocket
-  sta: 1.369ns
-  LE: 51%
+  sta: 1.858ns
+  LE: 52%
   BRAM: 19%
   Free-BRAM: 249
 - core: jttoki
   target: pocket
-  sta: 1.728ns
+  sta: 1.093ns
   LE: 47%
   BRAM: 19%
   Free-BRAM: 251
 - core: jttora
   target: pocket
-  sta: 3.366ns
-  LE: 57%
+  sta: 3.648ns
+  LE: 58%
   BRAM: 26%
   Free-BRAM: 229
 - core: jttrack
   target: pocket
-  sta: 3.448ns
+  sta: 3.066ns
   LE: 34%
   BRAM: 8%
   Free-BRAM: 283
 - core: jttrojan
   target: pocket
-  sta: 1.811ns
+  sta: 2.886ns
   LE: 51%
   BRAM: 19%
   Free-BRAM: 248
 - core: jttwin16
   target: pocket
-  sta: 0.975ns
+  sta: 0.978ns
   LE: 70%
   BRAM: 46%
   Free-BRAM: 165
 - core: jtvigil
   target: pocket
-  sta: 1.421ns
+  sta: 1.834ns
   LE: 33%
   BRAM: 12%
   Free-BRAM: 271
 - core: jtvlfied
   target: pocket
-  sta: 2.807ns
+  sta: 3.444ns
   LE: 49%
   BRAM: 33%
   Free-BRAM: 207
 - core: jtwardnr
   target: pocket
-  sta: 2.882ns
+  sta: 3.322ns
   LE: 33%
-  BRAM: 25%
-  Free-BRAM: 232
+  BRAM: 24%
+  Free-BRAM: 233
 - core: jtwc
   target: pocket
-  sta: 3.752ns
-  LE: 36%
+  sta: 3.906ns
+  LE: 37%
   BRAM: 11%
   Free-BRAM: 274
 - core: jtwwfss
   target: pocket
-  sta: 1.636ns
+  sta: 1.723ns
   LE: 46%
   BRAM: 14%
   Free-BRAM: 266
 - core: jtxmen
   target: pocket
-  sta: 1.455ns
+  sta: 1.670ns
   LE: 60%
   BRAM: 46%
   Free-BRAM: 167
 - core: jtyiear
   target: pocket
-  sta: 4.061ns
+  sta: 4.250ns
   LE: 26%
   BRAM: 6%
   Free-BRAM: 290
 - core: jt1942
   target: sidi
-  sta: 3.128ns
+  sta: 3.770ns
   LE: 48%
   BRAM: 45%
   Free-BRAM: 36
 - core: jt1943
   target: sidi
-  sta: 3.499ns
+  sta: 2.610ns
   LE: 76%
   BRAM: 100%
   Free-BRAM: 0
 - core: jt88game
   target: sidi
-  sta: 0.643ns
+  sta: 0.500ns
   LE: 75%
   BRAM: 89%
   Free-BRAM: 7
 - core: jtaliens
   target: sidi
-  sta: 1.313ns
-  LE: 77%
+  sta: 1.130ns
+  LE: 78%
   BRAM: 80%
   Free-BRAM: 13
 - core: jtbombjack
   target: sidi
-  sta: 2.580ns
+  sta: 3.547ns
   LE: 49%
   BRAM: 48%
   Free-BRAM: 34
 - core: jtbtiger
   target: sidi
-  sta: 2.777ns
+  sta: 3.077ns
   LE: 84%
   BRAM: 85%
   Free-BRAM: 10
 - core: jtbubl
   target: sidi
-  sta: 2.678ns
+  sta: 3.339ns
   LE: 93%
   BRAM: 76%
   Free-BRAM: 16
 - core: jtcastle
   target: sidi
-  sta: 2.504ns
-  LE: 71%
+  sta: 2.841ns
+  LE: 72%
   BRAM: 71%
   Free-BRAM: 19
 - core: jtcircus
   target: sidi
-  sta: 2.822ns
+  sta: 3.357ns
   LE: 50%
   BRAM: 29%
   Free-BRAM: 47
 - core: jtcommnd
   target: sidi
-  sta: 3.307ns
+  sta: 3.490ns
   LE: 65%
   BRAM: 58%
   Free-BRAM: 28
 - core: jtcomsc
   target: sidi
-  sta: 0.450ns
+  sta: 0.408ns
   LE: 85%
   BRAM: 73%
   Free-BRAM: 18
 - core: jtcontra
   target: sidi
-  sta: 0.465ns
+  sta: 0.423ns
   LE: 87%
   BRAM: 68%
   Free-BRAM: 21
 - core: jtcop
   target: sidi
-  sta: 3.197ns
+  sta: 3.286ns
   LE: 91%
   BRAM: 73%
   Free-BRAM: 18
 - core: jtcps1
   target: sidi
-  sta: 0.266ns
-  LE: 95%
+  sta: 0.425ns
+  LE: 93%
   BRAM: 71%
   Free-BRAM: 19
 - core: jtcps15
   target: sidi
-  sta: 0.397ns
+  sta: 0.256ns
   LE: 82%
   BRAM: 83%
   Free-BRAM: 11
 - core: jtcps2
   target: sidi
-  sta: 0.291ns
+  sta: 0.346ns
   LE: 88%
   BRAM: 100%
   Free-BRAM: 0
 - core: jtdd
   target: sidi
-  sta: 0.393ns
-  LE: 95%
+  sta: 0.420ns
+  LE: 94%
   BRAM: 53%
   Free-BRAM: 31
 - core: jtdd2
   target: sidi
-  sta: 0.196ns
-  LE: 94%
+  sta: 0.605ns
+  LE: 93%
   BRAM: 56%
   Free-BRAM: 29
 - core: jtddrbl
   target: sidi
-  sta: 0.469ns
-  LE: 91%
+  sta: 1.061ns
+  LE: 92%
   BRAM: 76%
   Free-BRAM: 16
 - core: jtexed
   target: sidi
-  sta: 3.554ns
+  sta: 2.578ns
   LE: 51%
   BRAM: 52%
   Free-BRAM: 32
 - core: jtflane
   target: sidi
-  sta: 3.448ns
+  sta: 4.107ns
   LE: 60%
   BRAM: 30%
   Free-BRAM: 46
 - core: jtflstory
   target: sidi
-  sta: 2.067ns
+  sta: 2.337ns
   LE: 95%
   BRAM: 42%
   Free-BRAM: 38
 - core: jtgae1
   target: sidi
-  sta: 0.642ns
+  sta: 0.454ns
   LE: 91%
   BRAM: 83%
   Free-BRAM: 11
 - core: jtgng
   target: sidi
-  sta: 2.385ns
+  sta: 2.722ns
   LE: 68%
   BRAM: 55%
   Free-BRAM: 30
 - core: jtgunsmk
   target: sidi
-  sta: 3.559ns
+  sta: 3.732ns
   LE: 66%
   BRAM: 64%
   Free-BRAM: 24
 - core: jtkarnov
   target: sidi
-  sta: 2.383ns
+  sta: 3.264ns
   LE: 99%
   BRAM: 67%
   Free-BRAM: 22
 - core: jtkchamp
   target: sidi
-  sta: 4.636ns
-  LE: 48%
+  sta: 4.746ns
+  LE: 49%
   BRAM: 29%
   Free-BRAM: 47
 - core: jtkicker
   target: sidi
-  sta: 4.075ns
+  sta: 3.444ns
   LE: 35%
   BRAM: 24%
   Free-BRAM: 50
 - core: jtkunio
   target: sidi
-  sta: 3.073ns
+  sta: 3.855ns
   LE: 63%
   BRAM: 45%
   Free-BRAM: 36
 - core: jtlabrun
   target: sidi
-  sta: 4.295ns
-  LE: 77%
+  sta: 3.916ns
+  LE: 78%
   BRAM: 45%
   Free-BRAM: 36
 - core: jtmeikyu
   target: sidi
-  sta: 1.741ns
+  sta: 1.717ns
   LE: 59%
   BRAM: 52%
   Free-BRAM: 32
 - core: jtmidres
   target: sidi
-  sta: 3.494ns
+  sta: 3.871ns
   LE: 84%
   BRAM: 65%
   Free-BRAM: 23
 - core: jtmikie
   target: sidi
-  sta: 3.255ns
+  sta: 3.679ns
   LE: 48%
   BRAM: 27%
   Free-BRAM: 48
 - core: jtmx5k
   target: sidi
-  sta: 0.378ns
-  LE: 81%
+  sta: 0.308ns
+  LE: 82%
   BRAM: 53%
   Free-BRAM: 31
 - core: jtmzone
   target: sidi
-  sta: 3.500ns
-  LE: 55%
+  sta: 3.626ns
+  LE: 56%
   BRAM: 36%
   Free-BRAM: 42
 - core: jtninja
   target: sidi
-  sta: 2.966ns
-  LE: 98%
+  sta: 2.976ns
+  LE: 99%
   BRAM: 65%
   Free-BRAM: 23
 - core: jtpaclan
   target: sidi
-  sta: 1.743ns
+  sta: 2.037ns
   LE: 52%
   BRAM: 61%
   Free-BRAM: 26
 - core: jtpang
   target: sidi
-  sta: 3.673ns
+  sta: 3.789ns
   LE: 46%
   BRAM: 52%
   Free-BRAM: 32
 - core: jtparoda
   target: sidi
-  sta: 1.248ns
+  sta: 0.801ns
   LE: 97%
   BRAM: 98%
   Free-BRAM: 1
 - core: jtpinpon
   target: sidi
-  sta: 4.859ns
+  sta: 4.685ns
   LE: 29%
   BRAM: 21%
   Free-BRAM: 52
 - core: jtpktgal
   target: sidi
-  sta: 3.747ns
+  sta: 4.296ns
   LE: 64%
   BRAM: 42%
   Free-BRAM: 38
 - core: jtrastan
   target: sidi
-  sta: 2.170ns
-  LE: 92%
+  sta: 1.875ns
+  LE: 91%
   BRAM: 100%
   Free-BRAM: 0
 - core: jtroadf
   target: sidi
-  sta: 4.741ns
+  sta: 4.046ns
   LE: 57%
   BRAM: 32%
   Free-BRAM: 45
 - core: jtroc
   target: sidi
-  sta: 3.932ns
+  sta: 3.854ns
   LE: 51%
   BRAM: 33%
   Free-BRAM: 44
 - core: jtroller
   target: sidi
-  sta: 0.531ns
+  sta: 0.657ns
   LE: 73%
   BRAM: 59%
   Free-BRAM: 27
 - core: jtrumble
   target: sidi
-  sta: 2.436ns
+  sta: 2.652ns
   LE: 70%
   BRAM: 70%
   Free-BRAM: 20
 - core: jtsarms
   target: sidi
-  sta: 3.708ns
+  sta: 3.435ns
   LE: 68%
   BRAM: 55%
   Free-BRAM: 30
 - core: jtsbaskt
   target: sidi
-  sta: 3.032ns
+  sta: 3.729ns
   LE: 56%
   BRAM: 32%
   Free-BRAM: 45
 - core: jtsectnz
   target: sidi
-  sta: 3.741ns
+  sta: 3.120ns
   LE: 65%
   BRAM: 55%
   Free-BRAM: 30
 - core: jtsimson
   target: sidi
-  sta: 1.332ns
+  sta: 1.417ns
   LE: 97%
   BRAM: 98%
   Free-BRAM: 1
 - core: jtskykid
   target: sidi
-  sta: 2.094ns
+  sta: 2.287ns
   LE: 52%
   BRAM: 55%
   Free-BRAM: 30
 - core: jtslap
   target: sidi
-  sta: 3.430ns
+  sta: 3.766ns
   LE: 57%
   BRAM: 50%
   Free-BRAM: 33
 - core: jtslyspy
   target: sidi
-  sta: 3.139ns
+  sta: 3.405ns
   LE: 84%
   BRAM: 58%
   Free-BRAM: 28
+- core: jtsys1
+  target: sidi
+  sta: 4.761ns
+  LE: 92%
+  BRAM: 89%
+  Free-BRAM: 7
 - core: jtthundr
   target: sidi
-  sta: 0.985ns
+  sta: 0.994ns
   LE: 93%
   BRAM: 91%
   Free-BRAM: 6
 - core: jttmnt
   target: sidi
-  sta: 1.269ns
+  sta: 1.088ns
   LE: 94%
   BRAM: 82%
   Free-BRAM: 12
 - core: jttrack
   target: sidi
-  sta: 4.048ns
+  sta: 3.842ns
   LE: 56%
   BRAM: 30%
   Free-BRAM: 46
 - core: jttrojan
   target: sidi
-  sta: 2.188ns
+  sta: 2.649ns
   LE: 92%
   BRAM: 64%
   Free-BRAM: 24
 - core: jtvigil
   target: sidi
-  sta: 1.655ns
+  sta: 0.962ns
   LE: 60%
   BRAM: 47%
   Free-BRAM: 35
 - core: jtwardnr
   target: sidi
-  sta: 2.463ns
+  sta: 3.771ns
   LE: 58%
   BRAM: 98%
   Free-BRAM: 1
 - core: jtwc
   target: sidi
-  sta: 3.017ns
+  sta: 3.252ns
   LE: 64%
   BRAM: 44%
   Free-BRAM: 37
 - core: jtwwfss
   target: sidi
-  sta: 1.819ns
+  sta: 2.055ns
   LE: 89%
   BRAM: 50%
   Free-BRAM: 33
 - core: jtyiear
   target: sidi
-  sta: 4.150ns
+  sta: 3.603ns
   LE: 41%
   BRAM: 18%
   Free-BRAM: 54
 - core: jt1942
   target: sidi128
-  sta: 3.312ns
+  sta: 4.114ns
   LE: 14%
   BRAM: 10%
   Free-BRAM: 389
 - core: jt1943
   target: sidi128
-  sta: 2.140ns
+  sta: 3.111ns
   LE: 20%
   BRAM: 25%
   Free-BRAM: 323
 - core: jt88game
   target: sidi128
-  sta: 1.093ns
+  sta: 0.892ns
   LE: 18%
   BRAM: 17%
   Free-BRAM: 359
 - core: jtajax
   target: sidi128
-  sta: 2.705ns
+  sta: 2.354ns
   LE: 26%
   BRAM: 19%
   Free-BRAM: 349
 - core: jtaliens
   target: sidi128
-  sta: 2.791ns
+  sta: 2.829ns
   LE: 19%
   BRAM: 17%
   Free-BRAM: 360
 - core: jtarblst
   target: sidi128
-  sta: 3.654ns
+  sta: 3.874ns
   LE: 20%
   BRAM: 33%
   Free-BRAM: 291
 - core: jtbiocom
   target: sidi128
-  sta: 1.975ns
+  sta: 2.000ns
   LE: 21%
   BRAM: 19%
   Free-BRAM: 348
 - core: jtblkout
   target: sidi128
-  sta: 3.779ns
+  sta: 4.251ns
   LE: 20%
   BRAM: 48%
   Free-BRAM: 224
 - core: jtbombjack
   target: sidi128
-  sta: 3.110ns
+  sta: 2.897ns
   LE: 15%
   BRAM: 10%
   Free-BRAM: 389
 - core: jtbtiger
   target: sidi128
-  sta: 2.918ns
+  sta: 2.175ns
   LE: 19%
   BRAM: 18%
   Free-BRAM: 355
 - core: jtbubl
   target: sidi128
-  sta: 2.812ns
+  sta: 2.268ns
   LE: 22%
   BRAM: 17%
   Free-BRAM: 359
 - core: jtcal50
   target: sidi128
-  sta: 3.126ns
+  sta: 4.008ns
   LE: 20%
   BRAM: 46%
   Free-BRAM: 233
 - core: jtcastle
   target: sidi128
-  sta: 2.557ns
+  sta: 3.583ns
   LE: 17%
   BRAM: 14%
   Free-BRAM: 371
 - core: jtcircus
   target: sidi128
-  sta: 3.445ns
+  sta: 3.006ns
   LE: 15%
   BRAM: 8%
   Free-BRAM: 399
 - core: jtcommnd
   target: sidi128
-  sta: 3.629ns
+  sta: 3.743ns
   LE: 16%
   BRAM: 15%
   Free-BRAM: 368
 - core: jtcomsc
   target: sidi128
-  sta: 1.454ns
+  sta: 0.806ns
   LE: 19%
   BRAM: 14%
   Free-BRAM: 370
 - core: jtcontra
   target: sidi128
-  sta: 0.128ns
+  sta: 0.620ns
   LE: 21%
   BRAM: 15%
   Free-BRAM: 369
 - core: jtcop
   target: sidi128
-  sta: 3.521ns
+  sta: 3.908ns
   LE: 21%
   BRAM: 16%
   Free-BRAM: 361
 - core: jtcps1
   target: sidi128
-  sta: 0.000ns
+  sta: -0.098ns
   LE: 24%
   BRAM: 62%
   Free-BRAM: 166
 - core: jtcps15
   target: sidi128
-  sta: -0.579ns
+  sta: -1.162ns
   LE: 22%
   BRAM: 62%
   Free-BRAM: 166
 - core: jtcps2
   target: sidi128
-  sta: -0.520ns
+  sta: -0.542ns
   LE: 23%
   BRAM: 65%
   Free-BRAM: 150
 - core: jtdd
   target: sidi128
-  sta: 0.720ns
+  sta: 0.271ns
   LE: 22%
   BRAM: 11%
   Free-BRAM: 384
 - core: jtdd2
   target: sidi128
-  sta: 1.240ns
+  sta: 1.443ns
   LE: 21%
   BRAM: 12%
   Free-BRAM: 379
 - core: jtddrbl
   target: sidi128
-  sta: 0.817ns
+  sta: 1.812ns
   LE: 22%
   BRAM: 15%
   Free-BRAM: 366
 - core: jtexed
   target: sidi128
-  sta: 3.742ns
+  sta: 3.710ns
   LE: 15%
   BRAM: 11%
   Free-BRAM: 384
 - core: jtflane
   target: sidi128
-  sta: 3.802ns
+  sta: 3.414ns
   LE: 17%
   BRAM: 8%
   Free-BRAM: 397
 - core: jtflstory
   target: sidi128
-  sta: 2.318ns
+  sta: 2.835ns
   LE: 23%
   BRAM: 10%
   Free-BRAM: 390
 - core: jtfround
   target: sidi128
-  sta: 3.405ns
+  sta: 3.015ns
   LE: 24%
   BRAM: 20%
   Free-BRAM: 345
 - core: jtgae1
   target: sidi128
-  sta: 2.210ns
+  sta: 1.243ns
   LE: 21%
   BRAM: 16%
   Free-BRAM: 361
 - core: jtgaiden
   target: sidi128
-  sta: 3.868ns
+  sta: 3.691ns
   LE: 22%
   BRAM: 32%
   Free-BRAM: 293
 - core: jtgals
   target: sidi128
-  sta: 4.433ns
+  sta: 4.156ns
   LE: 17%
   BRAM: 71%
   Free-BRAM: 127
 - core: jtgng
   target: sidi128
-  sta: 2.812ns
-  LE: 15%
+  sta: 1.958ns
+  LE: 16%
   BRAM: 13%
   Free-BRAM: 375
 - core: jtgrad3
   target: sidi128
-  sta: 2.122ns
-  LE: 29%
+  sta: 3.564ns
+  LE: 30%
   BRAM: 27%
   Free-BRAM: 314
 - core: jtgunsmk
   target: sidi128
-  sta: 3.745ns
+  sta: 4.113ns
   LE: 16%
   BRAM: 16%
   Free-BRAM: 364
 - core: jtharier
   target: sidi128
-  sta: 1.544ns
+  sta: 1.123ns
   LE: 36%
   BRAM: 39%
   Free-BRAM: 265
 - core: jtkarnov
   target: sidi128
-  sta: 2.985ns
+  sta: 3.280ns
   LE: 25%
   BRAM: 16%
   Free-BRAM: 363
 - core: jtkchamp
   target: sidi128
-  sta: 4.139ns
+  sta: 4.178ns
   LE: 14%
   BRAM: 8%
   Free-BRAM: 397
 - core: jtkicker
   target: sidi128
-  sta: 4.167ns
+  sta: 4.632ns
   LE: 12%
   BRAM: 7%
   Free-BRAM: 402
 - core: jtkiwi
   target: sidi128
-  sta: 1.814ns
+  sta: 2.854ns
   LE: 18%
   BRAM: 23%
   Free-BRAM: 333
 - core: jtktiger
   target: sidi128
-  sta: 2.884ns
+  sta: 3.140ns
   LE: 18%
   BRAM: 23%
   Free-BRAM: 334
 - core: jtkunio
   target: sidi128
-  sta: 2.406ns
+  sta: 3.490ns
   LE: 15%
   BRAM: 10%
   Free-BRAM: 390
 - core: jtlabrun
   target: sidi128
-  sta: 3.841ns
+  sta: 4.072ns
   LE: 19%
   BRAM: 13%
   Free-BRAM: 375
 - core: jtmeikyu
   target: sidi128
-  sta: 3.454ns
+  sta: 3.708ns
   LE: 15%
   BRAM: 11%
   Free-BRAM: 384
 - core: jtmidres
   target: sidi128
-  sta: 3.328ns
+  sta: 3.547ns
   LE: 19%
   BRAM: 15%
   Free-BRAM: 366
 - core: jtmikie
   target: sidi128
-  sta: 3.334ns
+  sta: 3.183ns
   LE: 14%
   BRAM: 8%
   Free-BRAM: 399
 - core: jtmx5k
   target: sidi128
-  sta: 1.022ns
+  sta: 0.750ns
   LE: 20%
   BRAM: 13%
   Free-BRAM: 377
 - core: jtmzone
   target: sidi128
-  sta: 3.955ns
+  sta: 4.122ns
   LE: 16%
   BRAM: 8%
   Free-BRAM: 397
 - core: jtnemsis
   target: sidi128
-  sta: 3.233ns
+  sta: 3.810ns
   LE: 17%
   BRAM: 63%
   Free-BRAM: 158
 - core: jtninja
   target: sidi128
-  sta: 3.592ns
+  sta: 3.821ns
   LE: 24%
   BRAM: 16%
   Free-BRAM: 361
 - core: jtoutrun
   target: sidi128
-  sta: 1.836ns
+  sta: 2.136ns
   LE: 30%
   BRAM: 44%
   Free-BRAM: 242
 - core: jtpaclan
   target: sidi128
-  sta: 2.911ns
+  sta: 2.639ns
   LE: 14%
   BRAM: 11%
   Free-BRAM: 384
 - core: jtpang
   target: sidi128
-  sta: 3.825ns
+  sta: 4.259ns
   LE: 13%
   BRAM: 13%
-  Free-BRAM: 377
+  Free-BRAM: 376
 - core: jtparoda
   target: sidi128
-  sta: 1.711ns
+  sta: 2.628ns
   LE: 24%
   BRAM: 18%
   Free-BRAM: 353
 - core: jtpinpon
   target: sidi128
-  sta: 4.688ns
+  sta: 4.242ns
   LE: 9%
   BRAM: 5%
   Free-BRAM: 409
 - core: jtpktgal
   target: sidi128
-  sta: 3.186ns
+  sta: 3.988ns
   LE: 15%
   BRAM: 11%
   Free-BRAM: 384
 - core: jtprmr
   target: sidi128
-  sta: 3.663ns
+  sta: 3.661ns
   LE: 23%
   BRAM: 32%
   Free-BRAM: 295
 - core: jtrastan
   target: sidi128
-  sta: 1.817ns
+  sta: 1.315ns
   LE: 22%
   BRAM: 34%
   Free-BRAM: 285
 - core: jtriders
   target: sidi128
-  sta: 2.908ns
+  sta: 3.132ns
   LE: 27%
   BRAM: 91%
   Free-BRAM: 40
 - core: jtroadf
   target: sidi128
-  sta: 4.060ns
+  sta: 4.190ns
   LE: 16%
   BRAM: 8%
   Free-BRAM: 397
 - core: jtroc
   target: sidi128
-  sta: 3.440ns
+  sta: 4.031ns
   LE: 15%
   BRAM: 8%
   Free-BRAM: 397
 - core: jtroller
   target: sidi128
-  sta: 1.130ns
+  sta: 1.274ns
   LE: 17%
   BRAM: 12%
   Free-BRAM: 381
 - core: jtrumble
   target: sidi128
-  sta: 2.048ns
+  sta: 2.709ns
   LE: 17%
   BRAM: 17%
   Free-BRAM: 358
 - core: jtrungun
   target: sidi128
-  sta: -1.040ns
+  sta: -0.329ns
   LE: 28%
   BRAM: 88%
   Free-BRAM: 50
 - core: jts16
   target: sidi128
-  sta: 1.955ns
+  sta: 1.958ns
   LE: 27%
   BRAM: 21%
   Free-BRAM: 340
 - core: jts16b
   target: sidi128
-  sta: 2.093ns
+  sta: 1.982ns
   LE: 28%
   BRAM: 21%
   Free-BRAM: 342
 - core: jts18
   target: sidi128
-  sta: 3.099ns
+  sta: 2.715ns
   LE: 42%
   BRAM: 53%
   Free-BRAM: 201
 - core: jtsarms
   target: sidi128
-  sta: 3.717ns
+  sta: 3.800ns
   LE: 16%
   BRAM: 13%
   Free-BRAM: 375
 - core: jtsbaskt
   target: sidi128
-  sta: 3.604ns
+  sta: 3.633ns
   LE: 16%
   BRAM: 8%
   Free-BRAM: 396
 - core: jtsectnz
   target: sidi128
-  sta: 3.609ns
+  sta: 3.887ns
   LE: 16%
   BRAM: 14%
   Free-BRAM: 371
 - core: jtsf
   target: sidi128
-  sta: 1.610ns
+  sta: 0.957ns
   LE: 28%
   BRAM: 13%
   Free-BRAM: 376
 - core: jtshanon
   target: sidi128
-  sta: 2.725ns
+  sta: 2.589ns
   LE: 25%
   BRAM: 35%
   Free-BRAM: 280
 - core: jtshouse
   target: sidi128
-  sta: 1.929ns
+  sta: 1.474ns
   LE: 26%
   BRAM: 64%
   Free-BRAM: 154
 - core: jtsimson
   target: sidi128
-  sta: 2.664ns
+  sta: 3.006ns
   LE: 24%
   BRAM: 18%
   Free-BRAM: 353
 - core: jtskykid
   target: sidi128
-  sta: 2.974ns
+  sta: 2.581ns
   LE: 14%
   BRAM: 10%
   Free-BRAM: 390
 - core: jtslap
   target: sidi128
-  sta: 2.977ns
+  sta: 4.153ns
   LE: 16%
   BRAM: 11%
   Free-BRAM: 386
 - core: jtslyspy
   target: sidi128
-  sta: 3.781ns
+  sta: 3.483ns
   LE: 19%
   BRAM: 14%
   Free-BRAM: 372
+- core: jtsys1
+  target: sidi128
+  sta: 3.712ns
+  LE: 25%
+  BRAM: 15%
+  Free-BRAM: 366
 - core: jttaitox
   target: sidi128
-  sta: 2.041ns
-  LE: 30%
-  BRAM: 30%
-  Free-BRAM: 301
+  sta: 2.058ns
+  LE: 31%
+  BRAM: 31%
+  Free-BRAM: 299
 - core: jtthundr
   target: sidi128
-  sta: 2.168ns
+  sta: 2.256ns
   LE: 21%
   BRAM: 17%
   Free-BRAM: 358
 - core: jttmnt
   target: sidi128
-  sta: 3.103ns
+  sta: 3.596ns
   LE: 24%
   BRAM: 17%
   Free-BRAM: 359
 - core: jttoki
   target: sidi128
-  sta: 3.320ns
+  sta: 3.760ns
   LE: 21%
   BRAM: 15%
-  Free-BRAM: 368
+  Free-BRAM: 367
 - core: jttora
   target: sidi128
-  sta: 3.381ns
+  sta: 2.333ns
   LE: 24%
   BRAM: 19%
   Free-BRAM: 350
 - core: jttrack
   target: sidi128
-  sta: 3.732ns
-  LE: 14%
+  sta: 3.994ns
+  LE: 15%
   BRAM: 6%
   Free-BRAM: 404
 - core: jttrojan
   target: sidi128
-  sta: 1.794ns
+  sta: 2.446ns
   LE: 23%
   BRAM: 16%
   Free-BRAM: 364
 - core: jttwin16
   target: sidi128
-  sta: 2.963ns
+  sta: 3.040ns
   LE: 30%
   BRAM: 94%
   Free-BRAM: 25
 - core: jtvigil
   target: sidi128
-  sta: 3.280ns
+  sta: 2.218ns
   LE: 15%
   BRAM: 10%
   Free-BRAM: 388
 - core: jtvlfied
   target: sidi128
-  sta: 2.571ns
+  sta: 1.819ns
   LE: 23%
   BRAM: 25%
   Free-BRAM: 323
 - core: jtwardnr
   target: sidi128
-  sta: 2.576ns
+  sta: 2.239ns
   LE: 15%
   BRAM: 18%
   Free-BRAM: 354
 - core: jtwc
   target: sidi128
-  sta: 3.203ns
+  sta: 2.825ns
   LE: 16%
   BRAM: 9%
   Free-BRAM: 394
 - core: jtwwfss
   target: sidi128
-  sta: 3.571ns
+  sta: 2.220ns
   LE: 20%
   BRAM: 12%
   Free-BRAM: 382
 - core: jtxmen
   target: sidi128
-  sta: 3.373ns
+  sta: 4.128ns
   LE: 25%
   BRAM: 37%
   Free-BRAM: 273
 - core: jtyiear
   target: sidi128
-  sta: 4.073ns
+  sta: 4.257ns
   LE: 12%
   BRAM: 5%
   Free-BRAM: 411

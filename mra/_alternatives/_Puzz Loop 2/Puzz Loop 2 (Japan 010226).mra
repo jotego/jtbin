@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="pzloop2j.zip|pzloop2.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="e6072e774d723d9f68a75ba0b170140e">
         <!-- 
 40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->

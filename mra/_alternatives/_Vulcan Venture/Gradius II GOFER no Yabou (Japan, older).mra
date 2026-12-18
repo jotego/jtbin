@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttwin16</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="gradius2b.zip|vulcan.zip" md5="None" asm_md5="81a502901c475e5b0fddba5867510fbc">
         <!--  -->
         <part>

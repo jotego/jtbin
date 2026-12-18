@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtajax</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="ajaxj.zip|ajax.zip" md5="None" address="0x30000000" asm_md5="ccbc9aa6ea57fa76d7429d3e6828c8ca">
         <!--  -->
         <part>

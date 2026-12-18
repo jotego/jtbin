@@ -14,19 +14,19 @@
 				"mask": "0xFFFFFFFC",
 				"options": [
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x1"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x2"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x3"
 					}
 				]
@@ -43,19 +43,19 @@
 				"mask": "0xFFFFFFF3",
 				"options": [
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x4"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x8"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0xC"
 					}
 				]
@@ -142,7 +142,7 @@
 				]
 			},
 			{
-				"name": "Player \u0026 Enemy Energy",
+				"name": "Energy scale",
 				"id": 6,
 				"type": "list",
 				"enabled": true,
@@ -171,7 +171,7 @@
 				]
 			},
 			{
-				"name": "Enemy Power Decrease on Continue",
+				"name": "Player strength",
 				"id": 7,
 				"type": "list",
 				"enabled": true,

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtriders</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="trigon.zip|lgtnfght.zip" md5="None" address="0x30000000" asm_md5="afec8997cd8a110769ac178bd21a1795">
         <!-- Offsets for each ROM region. Byte 15 = game selection. -->
         <part>

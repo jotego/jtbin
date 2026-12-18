@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtgng</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="makaimurbbl.zip|gng.zip" md5="None" asm_md5="d2ccb1e2f99e0fede6949316acbafd3c">
         <!-- maincpu - starts at 0x0 - length 0x14000 (17 bits) -->
         <part name="gg4.bin" crc="ac0b25fb"/>

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps3</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="sfiii3n.zip|sfiii3.zip" md5="None" address="0x30000000" asm_md5="ec04b2743ca465fce0cb80cc0c08a013">
         <!--  -->
         <part>

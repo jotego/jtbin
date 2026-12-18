@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcop</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="ffantasy.zip|hippodrm.zip" md5="None" asm_md5="9eff24d0ca0791d0ab806561515320e2">
         <!-- maincpu - starts at 0x0 - length 0x80000 (19 bits) -->
         <interleave output="16">

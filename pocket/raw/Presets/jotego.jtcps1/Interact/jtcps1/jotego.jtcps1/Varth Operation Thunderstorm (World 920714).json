@@ -54,7 +54,7 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "7 (Hardest)",
+						"name": "7",
 						"value": "0x0"
 					},
 					{
@@ -70,7 +70,7 @@
 						"value": "0x300"
 					},
 					{
-						"name": "3 (Normal)",
+						"name": "3",
 						"value": "0x400"
 					},
 					{
@@ -82,13 +82,13 @@
 						"value": "0x600"
 					},
 					{
-						"name": "0 (Easiest)",
+						"name": "0",
 						"value": "0x700"
 					}
 				]
 			},
 			{
-				"name": "Bonus Life",
+				"name": "Bonus",
 				"id": 3,
 				"type": "list",
 				"enabled": true,
@@ -111,7 +111,7 @@
 						"value": "0x1000"
 					},
 					{
-						"name": "600k and every 1.400k",
+						"name": "600k \u0026 *1.400k",
 						"value": "0x1800"
 					}
 				]

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtdd</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="ddragonj.zip|ddragon.zip" md5="None" asm_md5="20fd26784491a8d35a4799cc4227b68a">
         <!-- maincpu - starts at 0x0 - length 0x28000 (18 bits) -->
         <part name="21j-2-3.25" crc="5779705e"/>
@@ -140,7 +140,6 @@
         <dip name="Demo Sounds" bits="10" ids="Off,On"/>
         <dip name="Bonus" bits="12,13" ids="40k,20k,40k &amp; *80k,30k &amp; *60k"/>
         <dip name="Lives" bits="14,15" ids="Infinite,4,3,2"/>
-        <dip name="Turbo" ids="off,on" bits="16"/>
     </switches>
     <buttons names="Kick,Jump,Punch,Start,Coin,Core credits,Test,Service" default="A,B,X,Start,Select,L2,R2,L3" count="3"/>
 </misterromdescription>

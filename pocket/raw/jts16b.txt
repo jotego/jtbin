@@ -49,6 +49,7 @@ Fantasy Zone II - The Tears of Opa-Opa (System 16C version) --> fantzn2x.rom
 Fantasy Zone II - The Tears of Opa-Opa (System 16C version, prototype) --> fantzn2xp.rom
 Flash Point (set 2, Japan) (FD1094 317-0127A) --> fpoint.rom
 Flash Point (set 1, Japan) (FD1094 317-0127A) --> fpoint1.rom
+Golden Axe (set 6, US) (8751 317-123A) (Enhanced) --> goldnaxe-enhanced.rom
 Golden Axe (set 6, US) (8751 317-123A) --> goldnaxe.rom
 Golden Axe (set 1, World) (FD1094 317-0110) --> goldnaxe1.rom
 Golden Axe (set 2, US) (8751 317-0112) --> goldnaxe2.rom

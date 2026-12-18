@@ -43,7 +43,7 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "7 (Hardest)",
+						"name": "7",
 						"value": "0x0"
 					},
 					{
@@ -59,7 +59,7 @@
 						"value": "0x300"
 					},
 					{
-						"name": "3 (Normal)",
+						"name": "3",
 						"value": "0x400"
 					},
 					{
@@ -71,13 +71,13 @@
 						"value": "0x600"
 					},
 					{
-						"name": "0 (Easiest)",
+						"name": "0",
 						"value": "0x700"
 					}
 				]
 			},
 			{
-				"name": "2 Players Game",
+				"name": "2P Game",
 				"id": 2,
 				"type": "list",
 				"enabled": true,
@@ -88,11 +88,11 @@
 				"mask": "0xFFFFF7FF",
 				"options": [
 					{
-						"name": "2 Credits/Winner Continue",
+						"name": "2/Winner Continue",
 						"value": "0x0"
 					},
 					{
-						"name": "1 Credit/No Continue",
+						"name": "1/No Continue",
 						"value": "0x800"
 					}
 				]

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtbtiger</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="blkdrgon.zip|blktiger.zip" md5="None" asm_md5="b14ac15cf95a71b1c15ee75ad49f1a45">
         <!-- maincpu - starts at 0x0 - length 0x48000 (19 bits) -->
         <part name="bd_02.6e" crc="7d39c26f"/>

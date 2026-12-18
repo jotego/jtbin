@@ -1,0 +1,110 @@
+jtsys1 - Arcade compatible hardware for Pocket FPGA
+Developed by JOTEGO - https://patreon.com/jotego
+
+The following arcade titles are compatible with this core. Generate
+the required .rom file using the mra tool (read below).
+Place the *.rom files in Assets/jtsys1/common
+
+4-D Warriors (315-5162) --> 4dwarrio.rom
+Block Gal (MC-8123B, 317-0029) --> blockgal.rom
+Brain --> brain.rom
+Bullfight (315-5065) --> bullfgt.rom
+Choplifter (8751 315-5151) --> choplift.rom
+Choplifter (bootleg) --> chopliftbl.rom
+Choplifter (unprotected) --> chopliftu.rom
+DakkoChan House (MC-8123B, 317-5014) --> dakkochn.rom
+Flicky (128k Version, 315-5051) --> flicky.rom
+Flicky (128k Version, 315-5051, larger ROMs) --> flickya.rom
+Flicky (128k Version, 315-5051, larger ROMs, newer) --> flickyb.rom
+Flicky (64k Version, 315-5051, set 1) --> flickyo.rom
+Flicky (64k Version, 315-5051, set 2) --> flickys1.rom
+Flicky (128k Version, not encrypted) --> flickys2.rom
+Flicky (64k Version, on Up'n Down boardset, set 1) --> flickyup.rom
+Flicky (64k Version, on Up'n Down boardset, set 2) --> flickyupa.rom
+Gardia (317-0006) --> gardia.rom
+Gardia (317-0007?, bootleg) --> gardiab.rom
+Gardia (Japan, 317-0006) --> gardiaj.rom
+Heavy Metal (315-5135) --> hvymetal.rom
+I'm Sorry (315-5110, US) --> imsorry.rom
+Gonbee no I'm Sorry (315-5110, Japan) --> imsorryj.rom
+Mister Viking (315-5041) --> mrviking.rom
+Mister Viking (315-5041, Japan) --> mrvikingj.rom
+My Hero (US, not encrypted) --> myhero.rom
+My Hero (bootleg, 315-5132 encryption) --> myherobl.rom
+Cheongchun Ilbeonji (Korea) --> myherok.rom
+Ninja (315-5102) --> ninja.rom
+Ninja Princess (Japan, 315-5051, 64k Ver. bootleg?) --> nprinces.rom
+Ninja Princess (Japan, 315-5051?, 128k Ver. bootleg?) --> nprincesb.rom
+Ninja Princess (Japan, 315-5098, 128k Ver.) --> nprinceso.rom
+Ninja Princess (Japan, 64k Ver. not encrypted) --> nprincesu.rom
+Pitfall II (315-5093) --> pitfall2.rom
+Pitfall II (315-5093, Flicky Conversion) --> pitfall2a.rom
+Pitfall II (not encrypted) --> pitfall2u.rom
+Rafflesia (315-5162) --> raflesia.rom
+Rafflesia (not encrypted) --> raflesiau.rom
+Regulus (315-5033, Rev A.) --> regulus.rom
+Regulus (315-5033) --> reguluso.rom
+Regulus (not encrypted) --> regulusu.rom
+Sega Ninja (315-5102) --> seganinj.rom
+Sega Ninja (315-5113) --> seganinja.rom
+Sega Ninja (not encrypted) --> seganinju.rom
+Shooting Master (8751 315-5159a) --> shtngmst.rom
+Spatter (315-5096) --> spatter.rom
+Spatter (315-5099) --> spattera.rom
+Sanrin San Chan (Japan, 315-5096) --> ssanchan.rom
+Seishun Scandal (315-5132, Japan) --> sscandal.rom
+Star Jacker (Sega) --> starjack.rom
+Star Jacker (Stern Electronics) --> starjacks.rom
+SWAT (315-5048) --> swat.rom
+TeddyBoy Blues (315-5115, New Ver.) --> teddybb.rom
+TeddyBoy Blues (315-5115, Old Ver.) --> teddybbo.rom
+TeddyBoy Blues (315-5111, Old Ver.) --> teddybboa.rom
+TeddyBoy Blues (Old Ver. bootleg) --> teddybbobl.rom
+The Togyu (315-5065, Japan) --> thetogyu.rom
+Toki no Senshi - Chrono Soldier (MC-8123, 317-0040) --> tokisens.rom
+Toki no Senshi - Chrono Soldier (prototype?) --> tokisensa.rom
+Ufo Senshi Yohko Chan (MC-8123, 317-0064) --> ufosensi.rom
+Ufo Senshi Yohko Chan (bootleg, not encrypted) --> ufosensib.rom
+Up'n Down (315-5030) --> upndown.rom
+Up'n Down (not encrypted) --> upndownu.rom
+Wonder Boy Deluxe --> wbdeluxe.rom
+Wonder Boy: Monster Land (Japan New Ver., MC-8123, 317-0043) --> wbml.rom
+Wonder Boy: Monster Land (English bootleg set 1) --> wbmlb.rom
+Wonder Boy: Monster Land (English bootleg set 4) --> wbmlb2.rom
+Wonder Boy: Monster Land (English bootleg set 2) --> wbmlbg.rom
+Wonder Boy: Monster Land (English bootleg set 3) --> wbmlbge.rom
+Wonder Boy: Monster Land (decrypted bootleg of Japan New Ver., MC-8123, 317-0043) --> wbmld.rom
+Wonder Boy: Monster Land (English, difficulty hack) --> wbmlh.rom
+Wonder Boy: Monster Land (Japan bootleg) --> wbmljb.rom
+Wonder Boy: Monster Land (Japan Old Ver., MC-8123, 317-0043) --> wbmljo.rom
+Wonder Boy: Monster Land (decrypted bootleg of Japan Old Ver., MC-8123, 317-0043) --> wbmljod.rom
+Wonder Boy: Monster Land (English, Virtual Console) --> wbmlvc.rom
+Wonder Boy: Monster Land (decrypted bootleg of English, Virtual Console release) --> wbmlvcd.rom
+Wonder Boy (set 1, 315-5177) --> wboy.rom
+Wonder Boy (set 2, 315-5178) --> wboy2.rom
+Wonder Boy (set 2, not encrypted) --> wboy2u.rom
+Wonder Boy (set 3, 315-5135) --> wboy3.rom
+Wonder Boy (315-5162, 4-D Warriors Conversion) --> wboy4.rom
+Wonder Boy (set 5, bootleg) --> wboy5.rom
+Wonder Boy (set 6, 315-5179) --> wboy6.rom
+Wonder Boy (Tecfri bootleg) --> wboyblt.rom
+Wonder Boy (set 2, 315-5135) --> wboyo.rom
+Wonder Boy (system 2, set 1, 315-5177) --> wboysys2.rom
+Wonder Boy (system 2, set 2, 315-5176) --> wboysys2a.rom
+Wonder Boy (prototype?) --> wboyu.rom
+Wonder Boy (US bootleg) --> wboyub.rom
+Water Match (315-5064) --> wmatch.rom
+
+
+These files are generated using the mra tool in:
+https://github.com/sebdel/mra-tools-c/tree/master/release
+
+Boogermann's ORCA tool can also be used to generate the files:
+https://github.com/opengateware/tools-orca
+
+Check out the short tutorial in:
+https://github.com/jotego/jtbin/wiki/Analogue-Pocket-Cores
+
+DISCLAIMER: This PocketFPGA core is licensed to be used only
+with legally owned dumps of videogame data. It is also licensed
+to be used with freeware (homebrew) compatible with the platform.

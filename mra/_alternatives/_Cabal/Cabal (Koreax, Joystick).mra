@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttoki</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Korea</region>
     <rom index="0" zip="cabala.zip|cabal.zip" md5="None" asm_md5="13366b66ba641342489832a686429b79">
         <!--     byte 0: 00 = Toki/Juju
             01 = Cabal joystick hardware

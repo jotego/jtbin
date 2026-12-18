@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtrastan</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="rastsagab.zip|rastan.zip|cchip.zip" md5="None" address="0x30000000" asm_md5="7cfeb315789be71bc0cebfd38f917895">
         <!-- 
   3[0]: rastan     Rastan hardware

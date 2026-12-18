@@ -1,0 +1,318 @@
+{
+	"interact":{
+		"magic": "APF_VER_1",
+		"variables": [
+			{
+				"name": "Rotate screen",
+				"id": 0,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfb000000",
+				"defaultval": 4,
+				"value": 4,
+				"mask": "0xFFFFFFFB"
+			},
+			{
+				"name": "Coin A",
+				"id": 1,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 14,
+				"value": 0,
+				"mask": "0xFFFFFFF0",
+				"options": [
+					{
+						"name": "1/1 2/3",
+						"value": "0x1"
+					},
+					{
+						"name": "1/1 4/5",
+						"value": "0x2"
+					},
+					{
+						"name": "1/1 5/6",
+						"value": "0x3"
+					},
+					{
+						"name": "2/1 4/3",
+						"value": "0x4"
+					},
+					{
+						"name": "2/1 5/3 6/4",
+						"value": "0x5"
+					},
+					{
+						"name": "2/3",
+						"value": "0x6"
+					},
+					{
+						"name": "4/1",
+						"value": "0x7"
+					},
+					{
+						"name": "3/1",
+						"value": "0x8"
+					},
+					{
+						"name": "2/1",
+						"value": "0x9"
+					},
+					{
+						"name": "1/6",
+						"value": "0xA"
+					},
+					{
+						"name": "1/5",
+						"value": "0xB"
+					},
+					{
+						"name": "1/4",
+						"value": "0xC"
+					},
+					{
+						"name": "1/3",
+						"value": "0xD"
+					},
+					{
+						"name": "1/2",
+						"value": "0xE"
+					},
+					{
+						"name": "1/1",
+						"value": "0xF"
+					}
+				]
+			},
+			{
+				"name": "Coin B",
+				"id": 2,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 14,
+				"value": 0,
+				"mask": "0xFFFFFF0F",
+				"options": [
+					{
+						"name": "1/1 2/3",
+						"value": "0x10"
+					},
+					{
+						"name": "1/1 4/5",
+						"value": "0x20"
+					},
+					{
+						"name": "1/1 5/6",
+						"value": "0x30"
+					},
+					{
+						"name": "2/1 4/3",
+						"value": "0x40"
+					},
+					{
+						"name": "2/1 5/3 6/4",
+						"value": "0x50"
+					},
+					{
+						"name": "2/3",
+						"value": "0x60"
+					},
+					{
+						"name": "4/1",
+						"value": "0x70"
+					},
+					{
+						"name": "3/1",
+						"value": "0x80"
+					},
+					{
+						"name": "2/1",
+						"value": "0x90"
+					},
+					{
+						"name": "1/6",
+						"value": "0xA0"
+					},
+					{
+						"name": "1/5",
+						"value": "0xB0"
+					},
+					{
+						"name": "1/4",
+						"value": "0xC0"
+					},
+					{
+						"name": "1/3",
+						"value": "0xD0"
+					},
+					{
+						"name": "1/2",
+						"value": "0xE0"
+					},
+					{
+						"name": "1/1",
+						"value": "0xF0"
+					}
+				]
+			},
+			{
+				"name": "Cabinet",
+				"id": 3,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFFFEFF",
+				"options": [
+					{
+						"name": "Upright",
+						"value": "0x0"
+					},
+					{
+						"name": "Cocktail",
+						"value": "0x100"
+					}
+				]
+			},
+			{
+				"name": "Maximum Credits",
+				"id": 4,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFFFDFF",
+				"options": [
+					{
+						"name": "99",
+						"value": "0x0"
+					},
+					{
+						"name": "9",
+						"value": "0x200"
+					}
+				]
+			},
+			{
+				"name": "Lives",
+				"id": 5,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 3,
+				"value": 0,
+				"mask": "0xFFFFF3FF",
+				"options": [
+					{
+						"name": "Infinite",
+						"value": "0x0"
+					},
+					{
+						"name": "5",
+						"value": "0x400"
+					},
+					{
+						"name": "4",
+						"value": "0x800"
+					},
+					{
+						"name": "3",
+						"value": "0xC00"
+					}
+				]
+			},
+			{
+				"name": "Bonus Life",
+				"id": 6,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 3,
+				"value": 0,
+				"mask": "0xFFFFCFFF",
+				"options": [
+					{
+						"name": "40k then every 30k",
+						"value": "0x0"
+					},
+					{
+						"name": "30k then every 30k",
+						"value": "0x1000"
+					},
+					{
+						"name": "20k 40k then every 30k",
+						"value": "0x2000"
+					},
+					{
+						"name": "10k 30k then every 30k",
+						"value": "0x3000"
+					}
+				]
+			},
+			{
+				"name": "Difficulty",
+				"id": 7,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"mask": "0xFFFFBFFF",
+				"options": [
+					{
+						"name": "Hard",
+						"value": "0x0"
+					},
+					{
+						"name": "Easy",
+						"value": "0x4000"
+					}
+				]
+			},
+			{
+				"name": "SW 0 Read From",
+				"id": 8,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"mask": "0xFFFF7FFF",
+				"options": [
+					{
+						"name": "Port $10",
+						"value": "0x0"
+					},
+					{
+						"name": "Port $0D",
+						"value": "0x8000"
+					}
+				]
+			},
+			{
+				"name": "Default",
+				"id": 1015,
+				"type": "number_u32",
+				"enabled": false,
+				"persist": false,
+				"writeonly": true,
+				"address": "0xfa000000",
+				"defaultval": 64767,
+				"value": 0
+			}
+		],
+		"messages": []
+	}
+}

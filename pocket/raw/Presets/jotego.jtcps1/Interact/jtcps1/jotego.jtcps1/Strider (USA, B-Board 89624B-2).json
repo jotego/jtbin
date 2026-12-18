@@ -68,7 +68,7 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "8 (Hardest)",
+						"name": "8",
 						"value": "0x0"
 					},
 					{
@@ -84,7 +84,7 @@
 						"value": "0x300"
 					},
 					{
-						"name": "1 (Easiest)",
+						"name": "1",
 						"value": "0x400"
 					},
 					{
@@ -96,13 +96,13 @@
 						"value": "0x600"
 					},
 					{
-						"name": "4 (Normal)",
+						"name": "4",
 						"value": "0x700"
 					}
 				]
 			},
 			{
-				"name": "Bonus Life",
+				"name": "Bonus",
 				"id": 3,
 				"type": "list",
 				"enabled": true,
@@ -121,17 +121,17 @@
 						"value": "0x1000"
 					},
 					{
-						"name": "30K, 50K then every 70K",
+						"name": "30K 50K then every 70K",
 						"value": "0x2000"
 					},
 					{
-						"name": "20K, 40K then every 60K",
+						"name": "20K 40K then every 60K",
 						"value": "0x3000"
 					}
 				]
 			},
 			{
-				"name": "Internal Diff. on Life Loss",
+				"name": "Life Loss",
 				"id": 4,
 				"type": "list",
 				"enabled": true,

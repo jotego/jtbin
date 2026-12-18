@@ -81,25 +81,25 @@
 				"mask": "0xFFFFFFCF",
 				"options": [
 					{
-						"name": "4 Coins/1 Credit",
+						"name": "4/1",
 						"value": "0x0"
 					},
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x10"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x20"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x30"
 					}
 				]
 			},
 			{
-				"name": "Bonus Life",
+				"name": "Bonus",
 				"id": 6,
 				"type": "list",
 				"enabled": true,

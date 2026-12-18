@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtgng</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="makaimur.zip|gng.zip" md5="None" asm_md5="5ffd8930ace524f5312ae9f003a46d3f">
         <!-- maincpu - starts at 0x0 - length 0x14000 (17 bits) -->
         <part name="8n.rom" crc="9612d66c"/>

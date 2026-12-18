@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="gulunpa.zip" md5="None" address="0x30000000" asm_md5="2a6aba4ca3cd0cd81d9fb2494a706039">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

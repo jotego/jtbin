@@ -14,19 +14,19 @@
 				"mask": "0xFFFFFFFC",
 				"options": [
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x1"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x2"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x3"
 					}
 				]
@@ -54,19 +54,19 @@
 				"mask": "0xFFFFFFE7",
 				"options": [
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x8"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x10"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x18"
 					}
 				]
@@ -159,25 +159,25 @@
 				"mask": "0xFFFFE7FF",
 				"options": [
 					{
-						"name": "D (Very Hard)",
+						"name": "D",
 						"value": "0x0"
 					},
 					{
-						"name": "C (Hard)",
+						"name": "C",
 						"value": "0x800"
 					},
 					{
-						"name": "B (Easy)",
+						"name": "B",
 						"value": "0x1000"
 					},
 					{
-						"name": "A (Average)",
+						"name": "A",
 						"value": "0x1800"
 					}
 				]
 			},
 			{
-				"name": "Bonus Life",
+				"name": "Bonus",
 				"id": 9,
 				"type": "list",
 				"enabled": true,

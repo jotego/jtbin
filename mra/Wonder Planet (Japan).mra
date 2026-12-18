@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkarnov</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="wndrplnt.zip" md5="None" asm_md5="e81ae47504db6a4446676dfb39dfbab0">
         <!-- maincpu - starts at 0x0 - length 0x60000 (19 bits) -->
         <interleave output="16">

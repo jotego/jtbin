@@ -37,6 +37,7 @@
 | 3wondersbi   | jtcps1     |                                  | ff,9a,99     |
 | 3wondersh    | jtcps1     | 9e78eb9c9944cc9ea26c5a83d4980c96 | ff,9a,99     |
 | 3wondersr1   | jtcps1     | ddf11a4fa7a6c4d70c95f2516b86f1fe | ff,9a,99     |
+| 4dwarrio     | jtsys1     | 64360a13bf4e02a28d15e3ea28655706 | ff,fe        |
 | 88games      | jt88game   | 1c860dbdb600a179b6a79ba00afe7590 | ff,7b,ff     |
 | aceattaca    | jts16      | 4e64a33047bf25de947b255977655508 | ff,fe        |
 | afighter     | jts16      | a24497bdc8ffb81cbe2d6c7fbb4819a4 | ff,fc        |
@@ -124,7 +125,7 @@
 | batcird      | jtcps2     | 15b8e75f0ecc085bbfa2fbe8554981cb | ff,ff        |
 | batcirj      | jtcps2     | 7112e6a0576cb4c1d7bee48c8a5d4f10 | ff,ff        |
 | bayroute     | jts16b     | 0c6f4a603f793bf706e2e904f4f23d34 | ff,bd        |
-| bayroute1    | jts16b     | e94df438aa18497bb40221ca866b8a42 | ff,bd        |
+| bayroute1    | jts16b     |                                  | ff,bd        |
 | bayroutej    | jts16b     | 2c03630c997951b067f5bdc89459c2e4 | ff,bd        |
 | bbros        | jtpang     | 9de58b1f2f1bb6b871befa9cfb569ac6 |              |
 | berabohm     | jtshouse   | 433ffd320fef1eeb23d46560ee19b748 | ff           |
@@ -145,6 +146,7 @@
 | blktiger     | jtbtiger   | 2d7440c40e52cb34ad47fbc0820bbcb6 | ff,6f        |
 | blktigera    | jtbtiger   | acadf2e0bc8d647911cb8ea0dfea6d00 | ff,6f        |
 | block        | jtpang     | ade60f22d41f074ea4ff215c16fa0971 |              |
+| blockgal     | jtsys1     | 6ff5ccc48c54f32f95667ed16319ec3e | ff,d6        |
 | blockj       | jtpang     | efce4cc299fe5a5339917bd839bede6e |              |
 | blockout     | jtblkout   | 732b534db4d6d97f2d97bc31940d2703 | ff,ff        |
 | blockout2    | jtblkout   | 987e1c7f51a4ec7ded7bdb34deaa3787 | ff,ff        |
@@ -167,6 +169,7 @@
 | bouldashj    | jtslyspy   | 85af95beecf462c540bc75d74abec09c | 7f,7f        |
 | boxyboy      | jtshouse   | a5c916ffcf1235f54548f0ffc08cc95c | ff           |
 | boxyboya     | jtshouse   | ab314fbda5b4ee3a1ff4443243ae72a7 | ff           |
+| brain        | jtsys1     | 90e414c56797e3f72b74b368bcb9b57f | ff,fc        |
 | bronx        | jtflstory  | 68cc725db932ae5cbd5a8053bad03b62 | ff,fb,ff     |
 | bublbobl     | jtbubl     | fcbcd7500f6a7421e827373cfa8890d3 | ff,ff        |
 | bublbobl1    | jtbubl     | e151ea1dcc1cd20b53ed8dcfbeb944f2 | ff,ff        |
@@ -177,6 +180,7 @@
 | bublcave10   | jtbubl     | 7710467e84e36e4ae808b76569f12f3c | ff,ff        |
 | bublcave11   | jtbubl     | d4a47ffdc71e6c6f147054af03032067 | ff,ff        |
 | bullet       | jts16b     | f90ca9abd612f8446da2f62d90790bbc | ff,fd        |
+| bullfgt      | jtsys1     | 47b2dd874c384a3b4dc3ef329ff47b41 | ff,fc        |
 | buraiken     | jttrojan   | 82102e51187d303113d420e42d443d66 | ff,ff        |
 | buraikenb    | jttrojan   | 693dc7ec6e4541b856627aaa67280198 | ff,ff        |
 | cabal        | jttoki     | 0ed17bf18dcb89cc4e44a45967ad4193 | ff,ef        |
@@ -201,6 +205,9 @@
 | choko        | jtcps2     | bc91535162aec7ace382399ce27f743f | ff,ff        |
 | choko-high-scores | jtcps2     | 81d4f3564ec1793fd13a56b6a7c8538a | ff,ff        |
 | chokop       | jtcps2     |                                  | ff,ff        |
+| choplift     | jtsys1     | 90e1cbce2dafc7b0624de7f080b88dfe | dc,ff        |
+| chopliftbl   | jtsys1     | 3e9b2b140bf607da9faacafa5b247938 | dc,ff        |
+| chopliftu    | jtsys1     | cf14f82f056833274d053b89c6b25f1a | dc,ff        |
 | chukatai     | jtkiwi     | fe0919994480b5d79e5597a022af8773 | fe,ff        |
 | chukataij    | jtkiwi     | e700e2e824609ca917b2434e211fafde | fe,ff        |
 | chukataija   | jtkiwi     | 4306aae8a1533c33a64506421014e416 | fe,ff        |
@@ -256,6 +263,7 @@
 | daimakai     | jtcps1     | 86838f032c65d3d4539aeb3e8ba90a2f | 7f,ff,ff     |
 | daimakair    | jtcps1     | 657537b03050f067686496586e9aee76 | 7f,ff,ff     |
 | daisenpu     | jttaitox   | c852766451d759bcd00e45b5a23ef0c8 | fe,7f        |
+| dakkochn     | jtsys1     | 6cbf31f51396774a0d7dc567506afcc8 | fe,ff        |
 | dangseed     | jtshouse   | 4b11abbde769d6753c21c9f76f01ef07 | ff           |
 | darkadv      | jttwin16   | 9770658c0ce771f5e3f2177cc6f0df20 | ff,5e,ff     |
 | ddcrew       | jts18      | bc371e3f607219f8168af052a9d5340c | ff,f7        |
@@ -398,11 +406,20 @@
 | ffightua     | jtcps1     | c8d9e27331fe8917669dade4341799dc | ff,f4,9f     |
 | ffightub     | jtcps1     | a05a73b792711afe9ffe39c6cc927de1 | ff,f4,9f     |
 | ffightuc     | jtcps1     | 4bba0c070f459d2d7261417c037c8068 | ff,f4,9f     |
+| flicky       | jtsys1     | 2d9420bfabab6093e269dea31db9ed69 | ff,fe        |
+| flickya      | jtsys1     | 2d9420bfabab6093e269dea31db9ed69 | ff,fe        |
+| flickyb      | jtsys1     |                                  | ff,fe        |
+| flickyo      | jtsys1     | 7df1c19be8c6a784852ae10f79a93c2e | ff,fe        |
+| flickys1     | jtsys1     | 80e936cd7b3406ad3506262d76bd807d | ff,f8        |
+| flickys2     | jtsys1     | af167f66fa6ee6a02502c7008e68bab9 | ff,fa        |
+| flickyup     | jtsys1     | 64203727d8124a229d18108aba443eef | ff,fe        |
+| flickyupa    | jtsys1     | 5927a7f395110cad65809b264ad360f0 | ff,fe        |
 | flkatck      | jtmx5k     | 7ca93f929eed63fc55bc6a8522be2574 | ff,51,ff     |
 | flkatcka     | jtmx5k     | 8d143cea36cb3022486b374c8c999be8 | ff,51,ff     |
 | flstory      | jtflstory  | a6532275a98d5fb2bb348aca87402378 | ec,00,f8     |
 | flstoryo     | jtflstory  | 3d1b1851a9a21be57f9cecc00521fd14 | ec,00,f8     |
 | forgottn     | jtcps1     | cf5e965715f2d49a611a428239b2bf39 | ff,fc,ff     |
+| forgottn-right-stick | jtcps1     | cf5e965715f2d49a611a428239b2bf39 | ff,fc,ff     |
 | forgottna    | jtcps1     | 689010e8ba9ea338634d7cba1a356b76 | ff,fc,ff     |
 | forgottnj    | jtcps1     | aedc7e205d5d3ab8e30585f6eb9a32b2 | ff,fc,ff     |
 | forgottnu    | jtcps1     | 0ecd354f4dd47a67eb5d4e32f6b74f2a | ff,fc,ff     |
@@ -423,6 +440,9 @@
 | galpanica    | jtgals     | 08b66101e657411429fe849e3a88e0ba | ff,ff        |
 | galpanicb    | jtgals     | 6cd84fbe9a8005dd0e8d33f828d8a175 | ff,ff        |
 | galpanicc    | jtgals     | ab6dda3c94530d7468f6801a525516d9 | ff,ff        |
+| gardia       | jtsys1     | d446c50634dc16547562a262e4c7f3da | ff,7c        |
+| gardiab      | jtsys1     | ab81f6f510c181f96630bd80935f7621 | ff,7c        |
+| gardiaj      | jtsys1     | 18c95c7a67ed7e3eab88f253c7717363 | ff,7c        |
 | gbusters     | jtaliens   | 69f39be4c77b0e399d273efddacbb7ef | ff,56,ff     |
 | gbustersa    | jtaliens   | f7bfbd3eb253a98777797a40dfbffd4b | ff,56,ff     |
 | genpeitd     | jtthundr   | 47927f87590c91bb40c83524de670e14 | ff,fc        |
@@ -443,12 +463,13 @@
 | gmahou       | jtcps2     | 98f771fcbada91395b2042c9a7ad630f | ff,ff        |
 | gng          | jtgng      | a40e8866dd9cd4cbc0bcce7480a4c119 | df,fb        |
 | gnga         | jtgng      | 17cff2285f5c0c45100aac91c3117fc8 | df,fb        |
-| gngbla       | jtgng      | cf73c221f16fadec8d76338733680f62 | df,fb        |
+| gngbla       | jtgng      |                                  | df,fb        |
 | gngblita     | jtgng      | dc98de5a3b3432e8ba4534d1ec2a49ae | df,fb        |
 | gngc         | jtgng      | 1c0182856da5f407f2b3531c19de0731 | df,fb        |
 | gngprot      | jtgng      | 794ff61145d6627d633bf3ff7d724a1e | df,fb        |
 | gngt         | jtgng      | f7841af4a6e802c78d305425536b8531 | df,fb        |
 | goldnaxe     | jts16b     | ccc80682e6dc090585aa70f383665909 | ff,fd        |
+| goldnaxe-enhanced | jts16b     | ccc80682e6dc090585aa70f383665909 | ff,fd        |
 | goldnaxe1    | jts16b     | abd9d5b3d93655dd627ea565163825f0 | ff,fd        |
 | goldnaxe2    | jts16b     | 9b49d0be22ca087cbe54501e998a9348 | ff,fd        |
 | goldnaxe3    | jts16b     | 3bd9b9b2d3ecdfee18f25283d232f395 | ff,fd        |
@@ -477,6 +498,8 @@
 | hangon1      | jtharier   | 7c4fe3c2016c0f441b902470f165ef11 | ff,fe,ff     |
 | hangon2      | jtharier   | dd4faaf360506575f8b7bc04c53d8dd5 | ff,fe,ff     |
 | hbarrel      | jtninja    | c064f3fc2e628fa68953a5a81700539b | ff,bf        |
+| hbarrel-adaptive-rate-test | jtninja    | c064f3fc2e628fa68953a5a81700539b | ff,bf        |
+| hbarrel-half-rate | jtninja    | c064f3fc2e628fa68953a5a81700539b | ff,bf        |
 | hbarrelu     | jtninja    |                                  | ff,bf        |
 | hbarrelua    | jtninja    | 2b1e251a9a99f04b47169625acb208ef | ff,bf        |
 | hcastle      | jtcastle   | fa57e3e98d64b6ec7ae38c38eec37dba | ff,53,ff     |
@@ -492,11 +515,14 @@
 | hsf2a        | jtcps2     | 9a310f607d1eaf7dce5e9c368f3f802f | ff,ff        |
 | hsf2d        | jtcps2     | 9426b2dde3fa5070e804b483f2dba6fe | ff,ff        |
 | hsf2j        | jtcps2     | 4bb28ba5a233b40d77f80b5c225a7d4b | ff,ff        |
-| hsf2j1       | jtcps2     | 3bd5e8443eebc736cd9b3f59cdcc1ad1 | ff,ff        |
+| hsf2j1       | jtcps2     |                                  | ff,ff        |
 | hsf2j2       | jtcps2     | fec2847af55a44b7f0cee149590652cb | ff,ff        |
+| hvymetal     | jtsys1     | fe234435458a93f6e302e6e9949406fb | ff,7c        |
 | hyperspt     | jtroadf    | 5964cd567bdc916f1f80c348ff922f43 | ff,49,ff     |
 | hyprolym     | jttrack    | 04fc8923e60a5b5aff5ac48f2371b903 | ff,59        |
 | hypsptsp     | jt88game   | ea8b7024ca61b00c0b4e4d7f62797659 | ff,7b,ff     |
+| imsorry      | jtsys1     | 5ba9f61b32f0f0ab848c7fa8a9a3c45a | ff,fc        |
+| imsorryj     | jtsys1     | c586a20e66146d4d299f8b65d54fa236 | ff,fc        |
 | insectx      | jtkiwi     | 70716a1310f259feb93021b69248cfe8 | fe,ff        |
 | insectxbl    | jtkiwi     | 0f1fa4881ac2194d848bb02140bf8b32 | fe,ff        |
 | insectxj     | jtkiwi     | 382d7b3a550c7a5391cbc88e5f74033e | fe,ff        |
@@ -621,6 +647,8 @@
 | mpangr1      | jtcps2     | 04d3274cc95cc80caaaec50065aa1dfc | ff,ff        |
 | mpangu       | jtcps2     | da6f4dc4ff1f0885af41ab0e6771ba96 | ff,ff        |
 | mpumpkin     | jtcps1     | bce61e3b5079a60c89eb310ec5947167 | be,fb,ff,ff  |
+| mrviking     | jtsys1     | 293244775ebf0d26e4c35a40338dab8f | ff,fc        |
+| mrvikingj    | jtsys1     | 8f5ed61adc21d85184a6d2f930ccc37c | ff,fe        |
 | msh          | jtcps2     | 2b31de299bb342a9e959e6c1f8e82e8f | ff,ff        |
 | msh-high-scores | jtcps2     | db610bb6f2aef79c8c2c7ef0ce1efec4 | ff,ff        |
 | msha         | jtcps2     | 75fc18e53ae3d1062b096a62c94e89aa | ff,ff        |
@@ -668,6 +696,9 @@
 | mwalkj       | jts18      | e1c3906f55235736c4d92e7e87d5ac8a | ff,fd        |
 | mwalku       | jts18      | bd7eafc124dcfa000a76b911a3857dd9 | ff,fd        |
 | mx5000       | jtmx5k     | 51dfe5deef23094f7b7a4d85e983ac5e | ff,51,ff     |
+| myhero       | jtsys1     | 22967be74c1bc2205796e35a94ebdcb6 | ff,fc        |
+| myherobl     | jtsys1     | 69e477297961a6c6a8d0dd0a04349605 | ff,fc        |
+| myherok      | jtsys1     | 7ed5fd49b8d8664e5ac42aa5b67946ca | ff,fc        |
 | narc         | jtnarc     | aeb51d5e01865b659596b7e61efe66f2 |              |
 | narc         | jtnarc     | aeb51d5e01865b659596b7e61efe66f2 |              |
 | narc1        | jtnarc     | 2f8455fb549dc9a6c1bfebd9ec5e8255 |              |
@@ -688,6 +719,11 @@
 | nemor1       | jtcps1     | dbbe6ea639ceb5150d0ee1574500e48e | ff,fc,9f     |
 | ngp          | jtngp      | d87d876c4391935c9d48ef352a3ff02d |              |
 | ngpc         | jtngpc     | 3655aacebb43a963607d4cf821fc1301 |              |
+| ninja        | jtsys1     | 854023f0ab145fc6161d7fd0c959899d | ff,dc        |
+| nprinces     | jtsys1     | ede83416c9e7236a98c9d6efabee02eb | ff,dc        |
+| nprincesb    | jtsys1     | de762944de673d33d43c32d68d81f8f0 | ff,dc        |
+| nprinceso    | jtsys1     | 59bd07d571509cb346d8f1499abd0ac0 | ff,dc        |
+| nprincesu    | jtsys1     | f556be543bd393357ddabb8c83daaa9b | ff,dc        |
 | nwarr        | jtcps2     | be4b08c7df796cf7824c67089990297d | ff,ff        |
 | nwarr-high-scores | jtcps2     | d58fec2d4f4cc985aef2bfbc629eaed9 | ff,ff        |
 | nwarra       | jtcps2     | b9682e626597fa98cccfcf687f1bc4ba | ff,ff        |
@@ -746,6 +782,9 @@
 | pgearr1      | jtcps2     | 269934b3f72dba70124f4c1d3dd8a05e | ff,ff        |
 | pingpong     | jtpinpon   | 3c6eaf0db6cb96ab18e8c5ca63aed2a9 | ff,fa,ff     |
 | pistoldm     | jtshouse   | f2cbddfb4450b46563b02de50d227f2e | ff,ff        |
+| pitfall2     | jtsys1     | 475bf6eb59f982693dc2bc2f483d7d58 | ff,dc        |
+| pitfall2a    | jtsys1     | 6bfcc5d1e3210ff6684d5dc6421da18c | ff,dc        |
+| pitfall2u    | jtsys1     | 362c886bbcabcec9f5b4c67ba458625e | ff,de        |
 | plumppop     | jtkiwi     | cefdaefea3e6a9dee5dce8e0e9680b09 | ff,ff        |
 | pnickj       | jtcps1     | 39d46d81dfc6c10c94b02cf812bfd817 | ff,fc,ff     |
 | pokonyan     | jtcps1     | 0c22b6a35a4c7dcf7ee3d42b04a1f1df | be,fb,ff,ff  |
@@ -795,6 +834,8 @@
 | quarteta     | jts16      | 5f1a0fbbfd7bc9929ef3f8c79e31cdcd | ff,fe        |
 | quester      | jtshouse   | 7dd4fb7aacd8d661a9727439327bce5f | df           |
 | questers     | jtshouse   | 2b90d3e72360710c80d1af4f87afa20b | df           |
+| raflesia     | jtsys1     | 085df1a7a2da902bbaaed502873e8dfa | ff,fc        |
+| raflesiau    | jtsys1     | 7783df04d84ca0949562626405becba4 | ff,fc        |
 | raiga        | jtgaiden   | 5706ffc84d73d5551874dd667dc21bdb | ff,5f        |
 | rastan       | jtrastan   | b0dc0218d248b8d7d7868b735b3ce761 | fe,ff        |
 | rastana      | jtrastan   | 5876255510b8d1a193234d6026eb135d | fe,ff        |
@@ -811,6 +852,9 @@
 | rbislando    | jtrastan   | 022190e9689b2f38c23c6a2af77802a5 | fe,bf        |
 | redearthn    | jtcps3     | 715818aff29cacab99e4a9d9629046bc | ff,ff        |
 | redearthnr1  | jtcps3     | e06b9f753afe440a0703f8374ae31387 | ff,ff        |
+| regulus      | jtsys1     | f91266d3ba9311a31ce016246a97625e | ff,7e        |
+| reguluso     | jtsys1     | aee068642034c86799ef0fe72be0de98 | ff,fe        |
+| regulusu     | jtsys1     | 6c1e748e72f95ded882635cfabd493be | ff,7e        |
 | renegade     | jtkunio    | 2129de6d1efcbc2e10912dbcd3814279 | bf,ff        |
 | renegadeb    | jtkunio    | 9a8390b8c1ce1b3ab5b50383140c67af | bf,ff        |
 | ringdest     | jtcps2     | 196a6c30b711d413fd94cb01208e918d | ff,ff        |
@@ -825,6 +869,7 @@
 | roadf2       | jtroadf    | 6c292e9a66128e2de629be87dd0e4893 | ff,2d,ff     |
 | roadfu       | jtroadf    | 29e9bd1ed505d6ff3c7eac3a7d3dece9 | ff,2d,ff     |
 | robocop      | jtcop      | dbaa20472e6bb40dfceb08ba5103d17d | 7f,ff        |
+| robocop-adaptive-rate | jtcop      | dbaa20472e6bb40dfceb08ba5103d17d | 7f,ff        |
 | robocopj     | jtcop      | e1921230fca6df473ee00890fbe166d1 | 7f,ff        |
 | robocopu     | jtcop      | 753cdab2b0c71016b4b7b597d70b0edb | 7f,ff        |
 | robocopu0    | jtcop      | 07606e2886061ac90a52d616c346a104 | 7f,ff        |
@@ -835,7 +880,7 @@
 | rocnropek    | jtroc      | 9a7b2a4292da9248e666abe317edf768 | ff,5b,96     |
 | roishtar     | jtthundr   | c16a0cae381034b5aa6aa6bf810daf3c | ff,bf        |
 | rollerg      | jtroller   | 567a114e83b6f5bbf0927a2f44c06a0e | ff,55,ff     |
-| rollerga     | jtroller   | bfa7675d440907f3fde51c15d9bbc023 | ff,55,ff     |
+| rollerga     | jtroller   |                                  | ff,55,ff     |
 | rollergj     | jtroller   | 35ea7ef9e15c92eac5ed3f5597d24fad | ff,55,ff     |
 | rompers      | jtshouse   | 08ff77ec86c6b0087b1c6398be1c31ac | ff,fe        |
 | romperso     | jtshouse   | 7b5145a14d162ee34c9e6acc8bc84184 | ff,fe        |
@@ -873,6 +918,9 @@
 | secretagj    | jtslyspy   | 730e7a6151751257d98935cca45c9dd5 | 7f,ff        |
 | sectionz     | jtsectnz   | e262ac35a64ea39a0defdba0ce46489e | ff,3f        |
 | sectionza    | jtsectnz   | 3e050cf113222e88f0bcfdc90c8cb0a0 | ff,3f        |
+| seganinj     | jtsys1     | fb52b4d7bc718d43ff8bd0b3f7334df5 | ff,dc        |
+| seganinja    | jtsys1     | dc9bdaa60925b0e0b2fc62da4b2ef8ff | ff,dc        |
+| seganinju    | jtsys1     | c60ba0bce09dca53d5ff595db694d7e7 | ff,dc        |
 | sf           | jtsf       | ebfb17490a6326ed7c0b57135ce80dca | ff,df,ff,ff  |
 | sf2          | jtcps1     | 616854344835ba6e5d2b121a732fe007 | ff,fc,9f     |
 | sf2acc       | jtcps1     | 73b0113f74ede17f04a33f60503b62a4 | ff,fc,9f     |
@@ -946,8 +994,8 @@
 | sfau         | jtcps2     | fc56613e22bfdd911f1d4e6ca8547845 | ff,ff        |
 | sfiii2n      | jtcps3     | 5df07e2a318bd41ba5f00374d7a21fac | ff,ff        |
 | sfiii3n      | jtcps3     | ec04b2743ca465fce0cb80cc0c08a013 | ff,ff        |
-| sfiii3na     | jtcps3     | bd7db8d31073308ca1692ab90ecf4c38 | ff,ff        |
-| sfiii3nar1   | jtcps3     | e9cdc282f82d2aa87ccab7631d97d824 | ff,ff        |
+| sfiii3na     | jtcps3     |                                  | ff,ff        |
+| sfiii3nar1   | jtcps3     |                                  | ff,ff        |
 | sfiii3nr1    | jtcps3     | 6c7e06a6de0419816931ef6398a010d0 | ff,ff        |
 | sfiiin       | jtcps3     | 5499875d4e3457c28d9eeebe2779af02 | ff,ff        |
 | sfiiina      | jtcps3     | 58158a7a8ed5490f90672b792b7fa88a | ff,ff        |
@@ -1014,6 +1062,7 @@
 | shinobi4     | jts16b     | 45a7fc1c237eea3c156faad42b48e085 | ff,fc        |
 | shinobi5     | jts16b     | b22790fead022eecee795c8bb9c90413 | ff,fc        |
 | shinobi6     | jts16b     | 437ca6454594366e3f36215bb48a5656 | ff,fc        |
+| shtngmst     | jtsys1     | 57a803e5bbc90c5dfa001ba657a09fa9 | fd,ff        |
 | sidearms     | jtsarms    | 63397ac253012aa87bf59cab0c9b3608 | fc,ff,ff     |
 | sidearmsj    | jtsarms    | 4a7b0e5f6c9887e1752263fa22eff527 | fc,ff,ff     |
 | sidearmsu    | jtsarms    | 2e6fe5c5581d5bceab5b62ec3f7f92ed | fc,ff,ff     |
@@ -1052,6 +1101,8 @@
 | soukobdx     | jtshouse   | c893fb2e7659a7b54f68c0893a547035 | ff           |
 | spang        | jtpang     | 9b179e173e743778be0ce2fa31c28aa9 |              |
 | spangj       | jtpang     | 5823bbd86a21da56f948655b6ab31dd4 |              |
+| spatter      | jtsys1     | b64566b8bfdc7cc3ecfc945d3680d2ad | ff,fc        |
+| spattera     | jtsys1     | a251c8ea64daa9657cca58568682a2bc | ff,fc        |
 | spf2t        | jtcps2     | 112bc61ab2dda23447a301235afb7958 | ff,ff        |
 | spf2t-high-scores | jtcps2     | e9977b1323a5cb168ee5ba124a9db20c | ff,ff        |
 | spf2ta       | jtcps2     | 3d6b44f0acc945faf8b284ea2d989763 | ff,ff        |
@@ -1069,6 +1120,8 @@
 | srumbler     | jtrumble   | ca8dfc45b6c2bc43818e26c2a73614de | ff,73        |
 | srumbler2    | jtrumble   | 690ff40aeb3164bc29045fa8dd3eda6b | ff,73        |
 | srumbler3    | jtrumble   | 107617e23ae1fe6d8b581b64c267adad | ff,73        |
+| ssanchan     | jtsys1     | 34fdf4c1097b1d921ba99fba1726c6d9 | ff,fc        |
+| sscandal     | jtsys1     | 63f43a784a18ded9d270feff876361b4 | ff,fc        |
 | ssf2         | jtcps2     | 6850f70e589931f158c2db0fce0f6116 | ff,ff        |
 | ssf2-high-scores | jtcps2     | aeeb71aef2139f2bffa95474d0ee5b37 | ff,ff        |
 | ssf2a        | jtcps2     | 5219941ba04bfe10ba99d97b87e56809 | ff,ff        |
@@ -1112,6 +1165,8 @@
 | ssridersuac  | jtriders   | 4ea915913f3787228aa21ba81c8fa200 |              |
 | ssridersubc  | jtriders   | 9fec54ffa9b272eca7198c14b95e88c1 |              |
 | ssridersuda  | jtriders   | 5decaa4ae76feeeb70d96c81d043b6e3 |              |
+| starjack     | jtsys1     | ca024f465e91a96f23185d1befb01122 | ff,f6        |
+| starjacks    | jtsys1     | 0a561c9a6e1175ba5399ff9f7df470ac | ff,fe        |
 | stratof      | jtgaiden   | 27a9ca76157b5dd88ca06fcf33b2e068 | ff,5f        |
 | strider      | jtcps1     | 0de57eaedbb520fcb4c938b667808061 | ff,fd,ff     |
 | striderj     | jtcps1     | 49e0f70b14c4aae1bf3dc66b2fdc5e75 | 7f,ff,ff     |
@@ -1125,9 +1180,14 @@
 | suratk       | jtparoda   | 419d2d5789cbb026af0e9479a45db972 | ff,5a,ff     |
 | suratka      | jtparoda   | 8a07490ca45722dee0fc2dcc894c2058 | ff,5a,ff     |
 | suratkj      | jtparoda   | 68bffa11c72a2e78d0090e296cee6fc5 | ff,5a,ff     |
+| swat         | jtsys1     | 6c1a9f1cde469c8a01ca0e343d05d366 | ff,fe        |
 | tankfrce     | jtshouse   | f8abd206a5b82f1c759f302ba16c6cd7 | ff,ff        |
 | tankfrce4    | jtshouse   | e9c9dfa2bcfa1d800dc3a8cf4229ec34 | ff,ff        |
 | tankfrcej    | jtshouse   | 55239f02c6fac6f70eb00fa584663923 | ff,ff        |
+| teddybb      | jtsys1     | 8bd8a94276f7b19a5b4ebe37a35a7a4f | ff,fe        |
+| teddybbo     | jtsys1     | ddb00df0402eb973274d55ee6f9f70fb | ff,fe        |
+| teddybboa    | jtsys1     | f1219484f2d2aa01cb2b8b45522f6a81 | ff,fe        |
+| teddybbobl   | jtsys1     | b14ad516d67b658809cedc167fbbe195 | ff,fe        |
 | tehkanwc     | jtwc       | 55fb5ac5d6a2f50dbef1e4bb59d2b6b2 | ff,ff,ff     |
 | tehkanwcb    | jtwc       | a499a9b46c8cc58ed0ee8dce1f5c1efe | ff,ff,ff     |
 | tehkanwcc    | jtwc       | 0deb41b5ac41cb4416e14ad54a6982ca | ff,ff,ff     |
@@ -1137,6 +1197,7 @@
 | tetris1      | jts16b     | e9cca35f63ff528a07057065e30c5d0d | ff,fd        |
 | tetris2      | jts16b     | 91eeb6e782d0812f8c9fa0ea9e993ff9 | ff,fd        |
 | tetris3      | jts16      | 087b6c2e4d938e9d703895c6665a6f92 | ff,fd        |
+| thetogyu     | jtsys1     | b9e8b9bef0edf649e2847a87781d955c | ff,fc        |
 | thndrx2      | jttmnt     | 5ac02867a823cf547cc2a94135bb39c8 | ff,ff        |
 | thndrx2a     | jttmnt     | a4d4029539d91d26b0f2154b1bce61da | ff,ff        |
 | thndrx2j     | jttmnt     | 7fc33e3534b9f21f3a7a6e64e40d4d3f | ff,ff        |
@@ -1187,6 +1248,8 @@
 | tokiob       | jtbubl     | fd37a47f72184caf3c60c6187db54788 | ff,ff        |
 | tokioo       | jtbubl     | 57a5c7a2954cbf851962aa960878433a | ff,ff        |
 | tokiou       | jtbubl     | 53510e372905aaa68e23552e2885d324 | ff,ff        |
+| tokisens     | jtsys1     | c78af72c37d4c288cb73e9ccbc84d688 | fc,ff        |
+| tokisensa    | jtsys1     | 1de8ab704124c7ecb275f3143a1dc97b | fe,ff        |
 | tokiu        | jttoki     | e3381f82cb59e93f761e24d752054ab0 | df,ff        |
 | tokiua       | jttoki     | de3c915d3516d035d4bb619fefd708f1 | df,ff        |
 | topracer     | jtpole     | bfda698f8d2c947d5783a9a488bdf292 | ff,6b,ff     |
@@ -1211,7 +1274,7 @@
 | trojanj      | jttrojan   | c5728879326fc6946f1b025f937fb930 | fc,ff        |
 | trojanjo     | jttrojan   | e36e7b44bc27eac8b914b694ca12e457 | fc,ff        |
 | trojanr      | jttrojan   | a8a3274396b3394c55d8e25ed83218f2 | fc,ff        |
-| trojanra     | jttrojan   | f3d0dadfe4b57e1251771272f1f9a509 | fc,ff        |
+| trojanra     | jttrojan   |                                  | fc,ff        |
 | tturfu       | jts16b     | 56ff0f22b78e17f55709141a47654c27 | ff,2c        |
 | twincobr     | jtktiger   | 36bfbd1bfeb6e17eccfe4ec27893f5b6 | 00,00        |
 | twincobru    | jtktiger   | 33ddfbdbe760b4ceabf9f6e43ba57772 | 00,00        |
@@ -1219,7 +1282,11 @@
 | twinhawku    | jttaitox   | 9bccbd55ef76882a18c04a17b0627a56 | ff,7f        |
 | typhoon      | jtajax     | 3dec72fa56206b9c590cffd4590f770b | ff,5a,ff     |
 | uecology     | jtcps2     | fbb8d12f2f1e9ade019bb7e8c418ac03 | ff,ff        |
+| ufosensi     | jtsys1     | d6b93b772cdb1d328dcf1ee2219446e9 | 8d,ff        |
+| ufosensib    | jtsys1     | 7d2bdc2cc9efae39211e682202a4a87d | 8d,ff        |
 | unsquad      | jtcps1     | d0a58d408b392b4f2051a9a7db890bda | ff,fc,9f     |
+| upndown      | jtsys1     | f413c233841b47aaf9d0c65e9abda9df | ff,fe        |
+| upndownu     | jtsys1     | 1addb3cdddb036195e8f6fd3b34d6956 | ff,fe        |
 | vampj        | jtcps2     | 236d7f7267827e601ba8990609d64a3b | ff,ff        |
 | vampja       | jtcps2     | b02fa4eb0e7c9c3e211391a2cb125998 | ff,ff        |
 | vampjr1      | jtcps2     | 7bf936a0b9c3d6cb58594108ce09e62e | ff,ff        |
@@ -1286,6 +1353,32 @@
 | wb33         | jts16b     | 8420153c9895cb561e1d2e82f5b16537 | ff,fd        |
 | wb34         | jts16b     | 9fe77005736d05ccacf65338bec993ca | ff,fd        |
 | wb35         | jts16      | 94712db4f9ad4b34282ec310796c314b | ff,fd        |
+| wbdeluxe     | jtsys1     | 425a2e10adc6832d6e6dc6959c9a520f | ff,6c        |
+| wbml         | jtsys1     | c12a45db2decf1be6b873dc5c8267437 | fe,ff        |
+| wbmlb        | jtsys1     | 560a1403720b36e07e44a352f7fe50ce | fe,ff        |
+| wbmlb2       | jtsys1     |                                  | fe,ff        |
+| wbmlbg       | jtsys1     | 799f506c4113dbcfb9c7ac5397ef2bfb | fe,ff        |
+| wbmlbge      | jtsys1     | 14920af92a27daf96b9d302b816f1c61 | fe,ff        |
+| wbmld        | jtsys1     | 9eec6f1ea72443b01c21b329c3d45ffd | fe,ff        |
+| wbmlh        | jtsys1     | 9db3ee18a01d4314194ab5883e31f24e | fe,ff        |
+| wbmljb       | jtsys1     | 3298943a303508d3dbc24e45cb9be6c5 | fe,ff        |
+| wbmljo       | jtsys1     | 6f420acb0d09d5ae23febfec9089db49 | fe,ff        |
+| wbmljod      | jtsys1     | 0ccc1fec935067728f0a0b34d8fee975 | fe,ff        |
+| wbmlvc       | jtsys1     | ffa26db504a8d40a4a9bd9ff993983e1 | fe,ff        |
+| wbmlvcd      | jtsys1     | a0f8df7bf4ba7ca547b238135827fb9b | fe,ff        |
+| wboy         | jtsys1     | c8246c1a0bbc83d4d8ac80a067c59f7f | ff,ec        |
+| wboy2        | jtsys1     | b77ee04f5da8bf9f20b9f29cb57de947 | ff,ec        |
+| wboy2u       | jtsys1     | 0a670fcd08271a0bd0c456803551d97c | ff,ec        |
+| wboy3        | jtsys1     | f569a443bb96d3867064e03acbfd2d91 | ff,ec        |
+| wboy4        | jtsys1     | 1b6d0052c7b109a93ccd62f1ba8f9770 | ff,ec        |
+| wboy5        | jtsys1     | 6e3fe10a0edad76aa790fcf386d57979 | ff,ec        |
+| wboy6        | jtsys1     | d3e618274c353f7ee0323228526ff1c4 | ff,ec        |
+| wboyblt      | jtsys1     | 9d79ae68f78c8ca9c764a80484e2c9e4 | ff,ec        |
+| wboyo        | jtsys1     | f8a93485626fe93031f2b5e02bd4a81b | ff,ec        |
+| wboysys2     | jtsys1     | ae388b78a13ff15f095be3fc8cc5e5bf | ec,ff        |
+| wboysys2a    | jtsys1     | a2414131804d975dc1aa31e510685d41 | ec,ff        |
+| wboyu        | jtsys1     | ff5a9c9cb8b9ef8f7a20875247dc4707 | be,ff        |
+| wboyub       | jtsys1     | 4965aa090977df75d36d8c798c438c5c | ff,ec        |
 | wildfang     | jtgaiden   | 1e22099ec60f779d627aa82adfbb7b30 | ff,ff        |
 | wildfangs    | jtgaiden   | 48213331d47b595f5e97ebbbd3e8e337 | ff,ff        |
 | willow       | jtcps1     | 5e3e5c94006cb16866627a4554c14598 | ff,ff,fa     |
@@ -1293,6 +1386,7 @@
 | willowu      | jtcps1     | b692e6ca608e1704249ec551f4d1242d | ff,ff,fa     |
 | willowuo     | jtcps1     | f44bb34ad35e743c894a070f2ecbc3f3 | ff,ff,fa     |
 | wldcourt     | jtshouse   | 73a8feb291eed11fa7e10b127d7542fc | ff           |
+| wmatch       | jtsys1     | f398f9d6a6f37688c8e66bba40920a21 | ff,fc        |
 | wndrmomo     | jtthundr   | 3582847800970c18fc80da6755a0db48 | f7,fb        |
 | wndrplnt     | jtkarnov   | e81ae47504db6a4446676dfb39dfbab0 | 7f,ff        |
 | wof          | jtcps15    | d3d2184e3c19e122e599cbb1266d5d15 | ff           |
@@ -1352,7 +1446,7 @@
 | xmvsfar3     | jtcps2     | bc251067872f61e899b64c098bc2a722 | ff,ff        |
 | xmvsfb       | jtcps2     | 002761ac72e4fa982aaa3eb479dc97f8 | ff,ff        |
 | xmvsfh       | jtcps2     | 5bf825c8a55d835538640038df5c1679 | ff,ff        |
-| xmvsfj       | jtcps2     | dbe5bb56d2f694d7885e14b8ef5363bd | ff,ff        |
+| xmvsfj       | jtcps2     |                                  | ff,ff        |
 | xmvsfjr1     | jtcps2     | 1310ed5ebbdfe0d2788946dec7c28001 | ff,ff        |
 | xmvsfjr2     | jtcps2     | 3326e18388bd468ab3d78fa78a1b6757 | ff,ff        |
 | xmvsfjr3     | jtcps2     | de45f9706ab14dc7747346cc9e6dc1a2 | ff,ff        |

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttrojan</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="buraikenb.zip|avengers.zip" md5="None" asm_md5="693dc7ec6e4541b856627aaa67280198">
         <!-- Header byte 8:
              bit 0 - Trojan

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtslap</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="tigerhj.zip|tigerh.zip" md5="None" asm_md5="1830fa1ee55b6ef6330fdf17a30a8295">
         <!-- Byte 12: bit 0 A76 main-latch screen flip; bit 1 Tiger-Heli fixed ROM, MCU status polarity, main-latch flip and sound divider. -->
         <part>

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtninja</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="drgninja.zip|baddudes.zip" md5="None" asm_md5="7f8184d0612bdffb26c41b399e6f2428">
         <!-- maincpu - starts at 0x0 - length 0x80000 (19 bits) -->
         <interleave output="16">

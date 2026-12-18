@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtsectnz</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="lwingsj.zip|lwings.zip" md5="None" asm_md5="49292b2e4810e74e52dfaa099c1f33d2">
         <!--  -->
         <part>

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jts18</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="ddcrewj2.zip|ddcrew.zip" md5="None" address="0x30000000" asm_md5="6ee32091582b20a8ec76c5f6151b0be2">
         <!--  -->
         <part>

@@ -30,7 +30,7 @@
     <players>1</players>
     <rbf>jtrastan</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="opwolfjsc.zip|opwolf.zip|cchip.zip" md5="None" address="0x30000000" asm_md5="b4ba32ca53e6cc5574e37fd8e1176bd4">
         <!-- 
   3[0]: rastan     Rastan hardware
@@ -73,9 +73,9 @@
         <!-- Total 0x283000 bytes - 2572 kBytes -->
     </rom>
     <nvram index="2" size="77857"/>
-    <!-- Light gun -->
+    <!-- Light gun for one player. -->
     <rom index="1">
-        <part>02 80</part>
+        <part>82 80</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="fd,3e">
         <DSWA/>

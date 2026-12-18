@@ -26,151 +26,85 @@
 				"mask": "0xFFFFFFFE"
 			},
 			{
-				"name": "Open 3rd Life (step1of7)",
+				"name": "3rd life 1/7",
 				"id": 2,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 1,
+				"defaultval": 0,
 				"value": 0,
-				"mask": "0xFFFFFFFD",
-				"options": [
-					{
-						"name": "Yes (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "No (off)",
-						"value": "0x2"
-					}
-				]
+				"value_off": 2,
+				"mask": "0xFFFFFFFD"
 			},
 			{
-				"name": "Open 3rd Life (step2of7)",
+				"name": "3rd life 2/7",
 				"id": 3,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 1,
+				"defaultval": 0,
 				"value": 0,
-				"mask": "0xFFFFFFFB",
-				"options": [
-					{
-						"name": "Yes (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "No (off)",
-						"value": "0x4"
-					}
-				]
+				"value_off": 4,
+				"mask": "0xFFFFFFFB"
 			},
 			{
-				"name": "Open 3rd Life (step3of7)",
+				"name": "3rd life 3/7",
 				"id": 4,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
 				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFFFFF7",
-				"options": [
-					{
-						"name": "No (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "Yes (off)",
-						"value": "0x8"
-					}
-				]
+				"value": 8,
+				"mask": "0xFFFFFFF7"
 			},
 			{
-				"name": "Open 3rd Life (step4of7)",
+				"name": "3rd life 4/7",
 				"id": 5,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 1,
+				"defaultval": 0,
 				"value": 0,
-				"mask": "0xFFFFFFEF",
-				"options": [
-					{
-						"name": "Yes (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "No (off)",
-						"value": "0x10"
-					}
-				]
+				"value_off": 16,
+				"mask": "0xFFFFFFEF"
 			},
 			{
-				"name": "Open 3rd Life (step5of7)",
+				"name": "3rd life 5/7",
 				"id": 6,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
 				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFFFFDF",
-				"options": [
-					{
-						"name": "No (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "Yes (off)",
-						"value": "0x20"
-					}
-				]
+				"value": 32,
+				"mask": "0xFFFFFFDF"
 			},
 			{
-				"name": "Open 3rd Life (step6of7)",
+				"name": "3rd life 6/7",
 				"id": 7,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
 				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFFFFBF",
-				"options": [
-					{
-						"name": "No (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "Yes (off)",
-						"value": "0x40"
-					}
-				]
+				"value": 64,
+				"mask": "0xFFFFFFBF"
 			},
 			{
-				"name": "Open 3rd Life (step7of7)",
+				"name": "3rd life 7/7",
 				"id": 8,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 1,
+				"defaultval": 0,
 				"value": 0,
-				"mask": "0xFFFFFF7F",
-				"options": [
-					{
-						"name": "Yes (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "No (off)",
-						"value": "0x80"
-					}
-				]
+				"value_off": 128,
+				"mask": "0xFFFFFF7F"
 			},
 			{
 				"name": "*Sound fix",

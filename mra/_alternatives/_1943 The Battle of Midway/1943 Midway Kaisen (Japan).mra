@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jt1943</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="1943ja.zip|1943.zip" md5="None" asm_md5="14962303b69181934b38eefcaf4bc889">
         <!-- maincpu - starts at 0x0 - length 0x28000 (18 bits) -->
         <part name="bm01.12d" crc="232df705"/>
@@ -53,8 +53,8 @@
         <interleave output="16">
             <part name="bm23.8k" crc="a52aecbd" map="12"/>
         </interleave>
-        <!-- SCR1_START -->
         <!-- JTFRAME_BA2_START -->
+        <!-- SCR1_START -->
         <!-- gfx2 - starts at 0x48000 - length 0x40000 (18 bits) -->
         <interleave output="16">
             <part name="bm19.10j" crc="868ababc" map="01"/>

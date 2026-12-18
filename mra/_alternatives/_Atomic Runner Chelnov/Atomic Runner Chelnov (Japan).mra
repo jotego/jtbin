@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkarnov</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="chelnovj.zip|chelnov.zip" md5="None" asm_md5="61104ecba2f52f57183ef45d12226ae6">
         <!-- maincpu - starts at 0x0 - length 0x60000 (19 bits) -->
         <interleave output="16">

@@ -68,7 +68,7 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "8 (Hardest)",
+						"name": "8",
 						"value": "0x0"
 					},
 					{
@@ -84,7 +84,7 @@
 						"value": "0x300"
 					},
 					{
-						"name": "1 (Easiest)",
+						"name": "1",
 						"value": "0x400"
 					},
 					{
@@ -96,13 +96,13 @@
 						"value": "0x600"
 					},
 					{
-						"name": "4 (Normal)",
+						"name": "4",
 						"value": "0x700"
 					}
 				]
 			},
 			{
-				"name": "Bonus Life",
+				"name": "Bonus",
 				"id": 3,
 				"type": "list",
 				"enabled": true,
@@ -113,19 +113,19 @@
 				"mask": "0xFFFFCFFF",
 				"options": [
 					{
-						"name": "40K, 70K and every 80K",
+						"name": "40K 70K \u0026 *80K",
 						"value": "0x0"
 					},
 					{
-						"name": "20K, 50K and every 70K",
+						"name": "20K 50K \u0026 *70K",
 						"value": "0x1000"
 					},
 					{
-						"name": "10K, 30K and every 30K",
+						"name": "10K 30K \u0026 *30K",
 						"value": "0x2000"
 					},
 					{
-						"name": "30K, 60K and every 70K",
+						"name": "30K 60K \u0026 *70K",
 						"value": "0x3000"
 					}
 				]
@@ -154,51 +154,51 @@
 				"mask": "0xFFF0FFFF",
 				"options": [
 					{
-						"name": "Level 6 (6 lives)",
+						"name": "Level 6",
 						"value": "0x40000"
 					},
 					{
-						"name": "Level 6 (5 lives)",
+						"name": "Level 6",
 						"value": "0x50000"
 					},
 					{
-						"name": "Level 5-2 (4 lives)",
+						"name": "Level 5-2",
 						"value": "0x60000"
 					},
 					{
-						"name": "Level 5-1 (3 lives)",
+						"name": "Level 5-1",
 						"value": "0x70000"
 					},
 					{
-						"name": "Level 4-2 (6 lives)",
+						"name": "Level 4-2",
 						"value": "0x80000"
 					},
 					{
-						"name": "Level 4-1 (5 lives)",
+						"name": "Level 4-1",
 						"value": "0x90000"
 					},
 					{
-						"name": "Level 3-2 (4 lives)",
+						"name": "Level 3-2",
 						"value": "0xA0000"
 					},
 					{
-						"name": "Level 3-1 (3 lives)",
+						"name": "Level 3-1",
 						"value": "0xB0000"
 					},
 					{
-						"name": "Level 2-2 (6 lives)",
+						"name": "Level 2-2",
 						"value": "0xC0000"
 					},
 					{
-						"name": "Level 2-1 (5 lives)",
+						"name": "Level 2-1",
 						"value": "0xD0000"
 					},
 					{
-						"name": "Level 1-2 (4 lives)",
+						"name": "Level 1-2",
 						"value": "0xE0000"
 					},
 					{
-						"name": "Level 1-1 (3 lives)",
+						"name": "Level 1-1",
 						"value": "0xF0000"
 					}
 				]

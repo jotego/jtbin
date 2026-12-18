@@ -65,7 +65,7 @@
 				]
 			},
 			{
-				"name": "Wisdom (questions to win game)",
+				"name": "Questions",
 				"id": 2,
 				"type": "list",
 				"enabled": true,

@@ -10,6 +10,7 @@ Fighting Fantasy (Japan) --> ffantasya.rom
 Fighting Fantasy (Japan revision ?) --> ffantasyb.rom
 Fighting Fantasy (Japan, revision 2) --> ffantasyj.rom
 Hippodrome (US) --> hippodrm.rom
+Robocop (World, revision 4) (Adaptive Rate) --> robocop-adaptive-rate.rom
 Robocop (World, revision 4) --> robocop.rom
 Robocop (Japan) --> robocopj.rom
 Robocop (US, revision 1) --> robocopu.rom

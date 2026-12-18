@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtpaclan</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="paclandjo2.zip|pacland.zip" md5="None" asm_md5="d8be73db708eeaac158b175a33f7595d">
         <!--  -->
         <part>

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jt1942</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="vulgusj.zip|vulgus.zip" md5="None" asm_md5="1f120b8857f5df3543d2f7ebc9a385d0">
         <!--  Header to identify the PCB type
         Byte 0 = 0 for 1942, 1 for Vulgus, 2 for Higemaru

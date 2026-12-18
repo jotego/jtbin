@@ -30,7 +30,7 @@
     <players>4</players>
     <rbf>jts16</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="passsht16a.zip|passsht.zip" md5="None" address="0x30000000" asm_md5="d05f1d8fcc42dc8c87bb6b4467e6adf5">
         <!--         byte 0x10[0]: FD1089A
         byte 0x10[1]: FD1089B

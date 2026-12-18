@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttrojan</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="buraiken.zip|avengers.zip" md5="None" asm_md5="82102e51187d303113d420e42d443d66">
         <!-- Header byte 8:
              bit 0 - Trojan
@@ -61,8 +61,8 @@
             <part name="av_25.15n" crc="88a505a7" map="01"/>
             <part name="av_24.13n" crc="1f4463c8" map="10"/>
         </interleave>
-        <!-- JTFRAME_BA3_START -->
         <!-- CHAR_START -->
+        <!-- JTFRAME_BA3_START -->
         <!-- gfx1 - starts at 0x40000 - length 0x8000 (15 bits) -->
         <interleave output="16">
             <part name="av_03.8k" crc="efb5883e" map="12"/>

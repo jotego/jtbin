@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps3</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Asia</region>
     <rom index="0" zip="jojonr2.zip|jojo.zip" md5="None" address="0x30000000" asm_md5="3fdd95cd13b37673fafbcd191a5a3706">
         <!--  -->
         <part>

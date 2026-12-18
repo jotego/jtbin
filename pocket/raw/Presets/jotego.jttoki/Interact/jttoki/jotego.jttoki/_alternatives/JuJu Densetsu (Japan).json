@@ -68,7 +68,7 @@
 				"mask": "0xFFFFFCFF",
 				"options": [
 					{
-						"name": "Infinite (Cheat)",
+						"name": "Infinite",
 						"value": "0x0"
 					},
 					{
@@ -97,19 +97,19 @@
 				"mask": "0xFFFFF3FF",
 				"options": [
 					{
-						"name": "70000 140000 210000",
+						"name": "70k 140k 210k",
 						"value": "0x0"
 					},
 					{
-						"name": "100000 200000",
+						"name": "100k 200k",
 						"value": "0x400"
 					},
 					{
-						"name": "50000 150000",
+						"name": "50k 150k",
 						"value": "0x800"
 					},
 					{
-						"name": "70000",
+						"name": "70k",
 						"value": "0xC00"
 					}
 				]

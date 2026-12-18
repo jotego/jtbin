@@ -30,7 +30,7 @@
     <players>4</players>
     <rbf>jtsimson</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Asia</region>
     <rom index="0" zip="esckids.zip" md5="None" address="0x30000000" asm_md5="99a85d4efac1abee80481ef8360ccb89">
         <!--  Header to identify the PCB type
         Byte 0 = 0 - The Simpsons

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jts16b</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="riotcity.zip" md5="None" address="0x30000000" asm_md5="08bfc797d5cba7541167df3e38a2a33f">
         <!--  -->
         <part>

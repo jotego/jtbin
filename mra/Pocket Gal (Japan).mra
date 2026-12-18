@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtpktgal</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="pcktgal.zip" md5="None" asm_md5="7ad26a38b15f4c18f2a4c3df6fb458ea">
         <!--     byte 0: runtime variant flags
         bit 0 = original Data East char ROM transform

@@ -14,7 +14,7 @@
 				"mask": "0xFFFFFFF8",
 				"options": [
 					{
-						"name": "7 (Hardest)",
+						"name": "7",
 						"value": "0x0"
 					},
 					{
@@ -30,7 +30,7 @@
 						"value": "0x3"
 					},
 					{
-						"name": "3 (Normal)",
+						"name": "3",
 						"value": "0x4"
 					},
 					{
@@ -42,7 +42,7 @@
 						"value": "0x6"
 					},
 					{
-						"name": "0 (Easiest)",
+						"name": "0",
 						"value": "0x7"
 					}
 				]
@@ -80,19 +80,19 @@
 				"mask": "0xFFFFFFCF",
 				"options": [
 					{
-						"name": "200000 200000",
+						"name": "200k 200k",
 						"value": "0x0"
 					},
 					{
-						"name": "150000 150000",
+						"name": "150k 150k",
 						"value": "0x10"
 					},
 					{
-						"name": "100000 100000",
+						"name": "100k 100k",
 						"value": "0x20"
 					},
 					{
-						"name": "100000",
+						"name": "100k",
 						"value": "0x30"
 					}
 				]
@@ -133,35 +133,35 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "4 Coins/1 Credit",
+						"name": "4/1",
 						"value": "0x0"
 					},
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x100"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x200"
 					},
 					{
-						"name": "1 Coin/6 Credits",
+						"name": "1/6",
 						"value": "0x300"
 					},
 					{
-						"name": "1 Coin/4 Credits",
+						"name": "1/4",
 						"value": "0x400"
 					},
 					{
-						"name": "1 Coin/3 Credits",
+						"name": "1/3",
 						"value": "0x500"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x600"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x700"
 					}
 				]
@@ -178,35 +178,35 @@
 				"mask": "0xFFFFC7FF",
 				"options": [
 					{
-						"name": "4 Coins/1 Credit",
+						"name": "4/1",
 						"value": "0x0"
 					},
 					{
-						"name": "3 Coins/1 Credit",
+						"name": "3/1",
 						"value": "0x800"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x1000"
 					},
 					{
-						"name": "1 Coin/6 Credits",
+						"name": "1/6",
 						"value": "0x1800"
 					},
 					{
-						"name": "1 Coin/4 Credits",
+						"name": "1/4",
 						"value": "0x2000"
 					},
 					{
-						"name": "1 Coin/3 Credits",
+						"name": "1/3",
 						"value": "0x2800"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x3000"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x3800"
 					}
 				]

@@ -30,8 +30,8 @@
     <players>2</players>
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
-    <region>World</region>
-    <rom index="0" zip="xmvsfj.zip|xmvsf.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="dbe5bb56d2f694d7885e14b8ef5363bd">
+    <region>Japan</region>
+    <rom index="0" zip="xmvsfj.zip|xmvsf.zip|qsound.zip" md5="None" address="0x30000000">
         <!-- 
 40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->
         <part>

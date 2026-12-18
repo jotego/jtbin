@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="sf2jh.zip|sf2.zip" md5="None" address="0x30000000" asm_md5="7f92e030291f4aa2dcf2bbe8df919771">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

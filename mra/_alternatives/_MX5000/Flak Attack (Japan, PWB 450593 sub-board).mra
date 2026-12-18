@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtmx5k</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="flkatcka.zip|mx5000.zip" md5="None" asm_md5="8d143cea36cb3022486b374c8c999be8">
         <!-- maincpu - starts at 0x0 - length 0x10000 (16 bits) -->
         <part name="669_p01.16c" crc="c5cd2807"/>

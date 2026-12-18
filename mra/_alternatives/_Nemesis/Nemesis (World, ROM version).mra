@@ -65,7 +65,7 @@
         <part name="beta.bin" crc="3df60dfd"/>
     </rom>
     <rom index="1">
-        <part>00 80</part>
+        <part>00 3E</part>
     </rom>
     <switches page_id="1" page_name="Switches" base="16" default="ff,5a,ff">
         <DSW0/>

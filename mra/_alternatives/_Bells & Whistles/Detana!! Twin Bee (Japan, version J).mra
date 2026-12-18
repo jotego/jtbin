@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtriders</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="detatwin.zip|blswhstl.zip" md5="None" address="0x30000000" asm_md5="73903743ebb9929fb9b166a48dcd19d5">
         <!-- Offsets for each ROM region. Byte 15 = game selection. -->
         <part>

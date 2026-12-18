@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtgaiden</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="raiga.zip|stratof.zip" md5="None" asm_md5="5706ffc84d73d5551874dd667dc21bdb">
         <!-- byte 0: 0 = no frame buffer for sprites
                      1 =    frame buffer enabled (1x)

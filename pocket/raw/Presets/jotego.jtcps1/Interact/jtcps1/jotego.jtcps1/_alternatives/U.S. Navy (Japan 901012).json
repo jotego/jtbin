@@ -32,7 +32,7 @@
 				]
 			},
 			{
-				"name": "Difficulty Level (Enemy's Strength)",
+				"name": "Enemy's Strength",
 				"id": 1,
 				"type": "list",
 				"enabled": true,
@@ -43,7 +43,7 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "8 (Hardest)",
+						"name": "8",
 						"value": "0x0"
 					},
 					{
@@ -59,7 +59,7 @@
 						"value": "0x300"
 					},
 					{
-						"name": "4 (Normal)",
+						"name": "4",
 						"value": "0x400"
 					},
 					{
@@ -71,13 +71,13 @@
 						"value": "0x600"
 					},
 					{
-						"name": "1 (Easiest)",
+						"name": "1",
 						"value": "0x700"
 					}
 				]
 			},
 			{
-				"name": "Difficulty Level (Player's Strength)",
+				"name": "Gameplay",
 				"id": 2,
 				"type": "list",
 				"enabled": true,

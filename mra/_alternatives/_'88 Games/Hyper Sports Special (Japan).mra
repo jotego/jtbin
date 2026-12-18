@@ -30,7 +30,7 @@
     <players>4</players>
     <rbf>jt88game</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="hypsptsp.zip|88games.zip" md5="None" address="0x30000000" asm_md5="ea8b7024ca61b00c0b4e4d7f62797659">
         <!--  -->
         <part>

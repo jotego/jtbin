@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkiwi</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="chukataija.zip|chukatai.zip" md5="None" asm_md5="4306aae8a1533c33a64506421014e416">
         <!-- bit 0 = MCU
              bit 1 = color PROM

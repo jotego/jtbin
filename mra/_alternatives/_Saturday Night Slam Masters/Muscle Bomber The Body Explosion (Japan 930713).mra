@@ -30,7 +30,7 @@
     <players>4</players>
     <rbf>jtcps15</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="mbomberj.zip|slammast.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="7d464e9fc03814a7c0a9c0115ff24fd2">
         <!--  -->
         <part>

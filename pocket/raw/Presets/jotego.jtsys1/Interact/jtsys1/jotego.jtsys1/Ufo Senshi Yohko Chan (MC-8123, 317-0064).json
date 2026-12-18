@@ -1,0 +1,276 @@
+{
+	"interact":{
+		"magic": "APF_VER_1",
+		"variables": [
+			{
+				"name": "Difficulty",
+				"id": 0,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"mask": "0xFFFFFFFC",
+				"options": [
+					{
+						"name": "Easy",
+						"value": "0x0"
+					},
+					{
+						"name": "Normal",
+						"value": "0x1"
+					},
+					{
+						"name": "Hard",
+						"value": "0x2"
+					},
+					{
+						"name": "Hardest",
+						"value": "0x3"
+					}
+				]
+			},
+			{
+				"name": "Lives",
+				"id": 1,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 2,
+				"value": 0,
+				"mask": "0xFFFFFFF3",
+				"options": [
+					{
+						"name": "5",
+						"value": "0x0"
+					},
+					{
+						"name": "4",
+						"value": "0x4"
+					},
+					{
+						"name": "3",
+						"value": "0xC"
+					}
+				]
+			},
+			{
+				"name": "Cabinet",
+				"id": 2,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"mask": "0xFFFFFFEF",
+				"options": [
+					{
+						"name": "Upright",
+						"value": "0x0"
+					},
+					{
+						"name": "Cocktail",
+						"value": "0x10"
+					}
+				]
+			},
+			{
+				"name": "Allow Continue",
+				"id": 3,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"value_off": 32,
+				"mask": "0xFFFFFFDF"
+			},
+			{
+				"name": "Demo Sounds",
+				"id": 4,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 1,
+				"value": 0,
+				"value_off": 64,
+				"mask": "0xFFFFFFBF"
+			},
+			{
+				"name": "Invulnerability",
+				"id": 5,
+				"type": "check",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 0,
+				"value": 0,
+				"value_off": 128,
+				"mask": "0xFFFFFF7F"
+			},
+			{
+				"name": "Coin A",
+				"id": 6,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 14,
+				"value": 0,
+				"mask": "0xFFFFF0FF",
+				"options": [
+					{
+						"name": "1/1 2/3",
+						"value": "0x100"
+					},
+					{
+						"name": "1/1 4/5",
+						"value": "0x200"
+					},
+					{
+						"name": "1/1 5/6",
+						"value": "0x300"
+					},
+					{
+						"name": "2/1 4/3",
+						"value": "0x400"
+					},
+					{
+						"name": "2/1 5/3 6/4",
+						"value": "0x500"
+					},
+					{
+						"name": "2/3",
+						"value": "0x600"
+					},
+					{
+						"name": "4/1",
+						"value": "0x700"
+					},
+					{
+						"name": "3/1",
+						"value": "0x800"
+					},
+					{
+						"name": "2/1",
+						"value": "0x900"
+					},
+					{
+						"name": "1/6",
+						"value": "0xA00"
+					},
+					{
+						"name": "1/5",
+						"value": "0xB00"
+					},
+					{
+						"name": "1/4",
+						"value": "0xC00"
+					},
+					{
+						"name": "1/3",
+						"value": "0xD00"
+					},
+					{
+						"name": "1/2",
+						"value": "0xE00"
+					},
+					{
+						"name": "1/1",
+						"value": "0xF00"
+					}
+				]
+			},
+			{
+				"name": "Coin B",
+				"id": 7,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 14,
+				"value": 0,
+				"mask": "0xFFFF0FFF",
+				"options": [
+					{
+						"name": "1/1 2/3",
+						"value": "0x1000"
+					},
+					{
+						"name": "1/1 4/5",
+						"value": "0x2000"
+					},
+					{
+						"name": "1/1 5/6",
+						"value": "0x3000"
+					},
+					{
+						"name": "2/1 4/3",
+						"value": "0x4000"
+					},
+					{
+						"name": "2/1 5/3 6/4",
+						"value": "0x5000"
+					},
+					{
+						"name": "2/3",
+						"value": "0x6000"
+					},
+					{
+						"name": "4/1",
+						"value": "0x7000"
+					},
+					{
+						"name": "3/1",
+						"value": "0x8000"
+					},
+					{
+						"name": "2/1",
+						"value": "0x9000"
+					},
+					{
+						"name": "1/6",
+						"value": "0xA000"
+					},
+					{
+						"name": "1/5",
+						"value": "0xB000"
+					},
+					{
+						"name": "1/4",
+						"value": "0xC000"
+					},
+					{
+						"name": "1/3",
+						"value": "0xD000"
+					},
+					{
+						"name": "1/2",
+						"value": "0xE000"
+					},
+					{
+						"name": "1/1",
+						"value": "0xF000"
+					}
+				]
+			},
+			{
+				"name": "Default",
+				"id": 1015,
+				"type": "number_u32",
+				"enabled": false,
+				"persist": false,
+				"writeonly": true,
+				"address": "0xfa000000",
+				"defaultval": 65421,
+				"value": 0
+			}
+		],
+		"messages": []
+	}
+}

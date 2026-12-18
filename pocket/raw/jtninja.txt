@@ -7,6 +7,8 @@ Place the *.rom files in Assets/jtninja/common
 
 Bad Dudes vs. Dragonninja (US, revision 1) --> baddudes.rom
 Dragonninja (Japan, revision 1) --> drgninja.rom
+Heavy Barrel (World) (Half Rate) --> hbarrel-half-rate.rom
+Heavy Barrel (World) (Adaptive Rate Test) --> hbarrel-adaptive-rate-test.rom
 Heavy Barrel (World) --> hbarrel.rom
 Heavy Barrel (US, revision 3) --> hbarrelu.rom
 Heavy Barrel (US, revision 1) --> hbarrelua.rom

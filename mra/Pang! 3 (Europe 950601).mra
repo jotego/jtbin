@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Europe</region>
     <rom index="0" zip="pang3.zip" md5="None" address="0x30000000" asm_md5="e53b10d4f19c2deec4d94c28fcedf066">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

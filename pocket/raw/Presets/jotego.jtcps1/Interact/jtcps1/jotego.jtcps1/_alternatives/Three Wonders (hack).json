@@ -44,7 +44,7 @@
 				"mask": "0xFFFFFF7F"
 			},
 			{
-				"name": "Lives (Midnight Wanderers)",
+				"name": "Lives (Mid.W.)",
 				"id": 2,
 				"type": "list",
 				"enabled": true,
@@ -73,7 +73,7 @@
 				]
 			},
 			{
-				"name": "Difficulty (Midnight Wanderers)",
+				"name": "Gameplay (Mid.W.)",
 				"id": 3,
 				"type": "list",
 				"enabled": true,
@@ -131,7 +131,7 @@
 				]
 			},
 			{
-				"name": "Difficulty (Chariot)",
+				"name": "Gameplay (Chariot)",
 				"id": 5,
 				"type": "list",
 				"enabled": true,
@@ -189,7 +189,7 @@
 				]
 			},
 			{
-				"name": "Difficulty (Don't Pull)",
+				"name": "Gameplay (Don't P.)",
 				"id": 7,
 				"type": "list",
 				"enabled": true,

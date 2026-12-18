@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkiwi</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="tnzsj.zip|tnzs.zip" md5="None" asm_md5="6ba7b1af3b489d754dc05e9ba2d3ec78">
         <!-- bit 0 = MCU
              bit 1 = color PROM

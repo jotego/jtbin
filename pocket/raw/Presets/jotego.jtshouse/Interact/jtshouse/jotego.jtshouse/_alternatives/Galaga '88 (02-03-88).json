@@ -26,7 +26,7 @@
 				"mask": "0xFFFFFFFE"
 			},
 			{
-				"name": "Auto Data Sampling (step1of2)",
+				"name": "Data 1/2",
 				"id": 2,
 				"type": "check",
 				"enabled": true,
@@ -38,7 +38,7 @@
 				"mask": "0xFFFFFFFB"
 			},
 			{
-				"name": "Auto Data Sampling (step2of2)",
+				"name": "Data 2/2",
 				"id": 3,
 				"type": "check",
 				"enabled": true,

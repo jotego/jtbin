@@ -1,0 +1,48 @@
+{
+	"interact":{
+		"magic": "APF_VER_1",
+		"variables": [
+			{
+				"name": "Coinage",
+				"id": 0,
+				"type": "list",
+				"enabled": true,
+				"persist": true,
+				"address": "0xfa000000",
+				"defaultval": 2,
+				"value": 0,
+				"mask": "0xFFFFFFFC",
+				"options": [
+					{
+						"name": "1/4",
+						"value": "0x0"
+					},
+					{
+						"name": "1/3",
+						"value": "0x1"
+					},
+					{
+						"name": "1/2",
+						"value": "0x2"
+					},
+					{
+						"name": "1/1",
+						"value": "0x3"
+					}
+				]
+			},
+			{
+				"name": "Default",
+				"id": 1015,
+				"type": "number_u32",
+				"enabled": false,
+				"persist": false,
+				"writeonly": true,
+				"address": "0xfa000000",
+				"defaultval": 65534,
+				"value": 0
+			}
+		],
+		"messages": []
+	}
+}

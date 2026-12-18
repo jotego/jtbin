@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttora</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="toramich.zip|tigeroad.zip" md5="None" asm_md5="32cb4c4bd6913f32104362e761847490">
         <!--  Header to identify the PCB type
         Byte 0 = 0 for Tiger Road, 1 for F1-Dream, 2 for Tora e no michi

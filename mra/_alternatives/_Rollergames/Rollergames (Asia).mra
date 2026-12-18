@@ -30,8 +30,8 @@
     <players>2</players>
     <rbf>jtroller</rbf>
     <joystick>8</joystick>
-    <region>World</region>
-    <rom index="0" zip="rollerga.zip|rollerg.zip" md5="None" asm_md5="bfa7675d440907f3fde51c15d9bbc023">
+    <region>Asia</region>
+    <rom index="0" zip="rollerga.zip|rollerg.zip" md5="None">
         <!--  -->
         <part>
             00 00 00 00 00 00 00 00

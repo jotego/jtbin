@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps15</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Hispanic</region>
     <rom index="0" zip="punisherh.zip|punisher.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="b3fa0a1d3328e2c55b9fd859ffa62e08">
         <!--  -->
         <part>

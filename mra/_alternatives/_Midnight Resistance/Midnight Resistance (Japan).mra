@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtmidres</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="midresj.zip|midres.zip" md5="None" asm_md5="b3d84c17a0bb2aa91a168a1bb427baec">
         <!-- maincpu - starts at 0x0 - length 0x80000 (19 bits) -->
         <interleave output="16">
@@ -78,8 +78,8 @@
             <part name="fl-02.6a" crc="54d2c120" map="1000"/>
         </interleave>
         <part repeat="0x18000"> FF</part>
-        <!-- PROM_START -->
         <!-- JTFRAME_PROM_START -->
+        <!-- PROM_START -->
         <!-- proms - starts at 0x228000 - length 0x100 (8 bits) -->
         <part name="tb-7.22f" crc="eb539ffb"/>
         <!-- Total 0x228100 bytes - 2208 kBytes -->

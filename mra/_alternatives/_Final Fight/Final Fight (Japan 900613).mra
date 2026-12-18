@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="ffightj4.zip|ffight.zip" md5="None" address="0x30000000" asm_md5="ea53a3a208e26abefe64b8c5cec13f2f">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtgrad3</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="gradius3j.zip|gradius3.zip" md5="None" address="0x30000000">
         <!--  -->
         <part>

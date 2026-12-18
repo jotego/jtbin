@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkiwi</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="arknoid2b.zip|arknoid2.zip" md5="None" asm_md5="abc8b0413cfba8681f0915e3ad244f55">
         <!-- bit 0 = MCU
              bit 1 = color PROM

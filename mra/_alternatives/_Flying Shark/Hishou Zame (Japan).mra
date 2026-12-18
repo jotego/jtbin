@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtktiger</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="hishouza.zip|fshark.zip" md5="None" asm_md5="297e66888184a407736b463f5ca1bb93">
         <!-- 
   0[0]: tcobr      Twin Cobra board

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="lostwrld.zip|forgottn.zip" md5="None" address="0x30000000" asm_md5="4f822f40f9abcec0592ace9f41079bf4">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

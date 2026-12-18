@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtpang</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="blockj.zip|block.zip" md5="None" asm_md5="efce4cc299fe5a5339917bd839bede6e">
         <!--  -->
         <part>

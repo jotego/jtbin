@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jts18</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="bloxeeda.zip|bloxeed.zip" md5="None" address="0x30000000" asm_md5="961cc4b10b07285f7a06c3d6b9853025">
         <!--  -->
         <part>

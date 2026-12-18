@@ -52,7 +52,6 @@
             <part name="061d14.12l" crc="b9440924" map="0021" length="0x80000"/>
             <part name="061d13.12k" crc="9f999f0b" map="2100" length="0x80000"/>
         </interleave>
-        <!-- GLFGREAT_BANK3 -->
         <!-- obj - starts at 0x250000 - length 0x200000 (21 bits) -->
         <interleave output="16">
             <part name="061d11.3k" crc="c45b66a3" map="01"/>

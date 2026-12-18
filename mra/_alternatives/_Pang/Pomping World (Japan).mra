@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtpang</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="pompingw.zip|pang.zip" md5="None" asm_md5="6be48a4c0844f8c6737f13d6e239a358">
         <!--  -->
         <part>

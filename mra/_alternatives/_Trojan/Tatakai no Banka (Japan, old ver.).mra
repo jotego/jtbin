@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttrojan</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="trojanjo.zip|trojan.zip" md5="None" asm_md5="e36e7b44bc27eac8b914b694ca12e457">
         <!-- Header byte 8:
              bit 0 - Trojan
@@ -61,8 +61,8 @@
             <part name="tb_25.15n" crc="6e38c6fa" map="01"/>
             <part name="tb_24.13n" crc="14fc6cf2" map="10"/>
         </interleave>
-        <!-- JTFRAME_BA3_START -->
         <!-- CHAR_START -->
+        <!-- JTFRAME_BA3_START -->
         <!-- gfx1 - starts at 0x40000 - length 0x8000 (15 bits) -->
         <interleave output="16">
             <part name="tb_03.8k" crc="581a2b4c" map="12"/>

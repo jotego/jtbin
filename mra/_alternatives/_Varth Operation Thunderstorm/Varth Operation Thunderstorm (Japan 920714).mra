@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="varthj.zip|varth.zip" md5="None" address="0x30000000" asm_md5="81e438fea2b897e543aee29b38c0e7b2">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

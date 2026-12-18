@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkiwi</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="plumppop.zip" md5="None" asm_md5="cefdaefea3e6a9dee5dce8e0e9680b09">
         <!-- bit 0 = MCU
              bit 1 = color PROM

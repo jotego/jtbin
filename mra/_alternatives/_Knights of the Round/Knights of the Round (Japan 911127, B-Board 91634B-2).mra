@@ -30,7 +30,7 @@
     <players>3</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="knightsj.zip|knights.zip" md5="None" address="0x30000000" asm_md5="7fb330ad2b2cd8359fe5bddb40728960">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

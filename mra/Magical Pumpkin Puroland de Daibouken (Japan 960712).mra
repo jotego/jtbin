@@ -30,7 +30,7 @@
     <players>1</players>
     <rbf>jtcps1</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="mpumpkin.zip" md5="None" address="0x30000000" asm_md5="bce61e3b5079a60c89eb310ec5947167">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

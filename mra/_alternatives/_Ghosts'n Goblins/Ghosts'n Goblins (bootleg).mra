@@ -31,7 +31,7 @@
     <rbf>jtgng</rbf>
     <joystick>4</joystick>
     <region>World</region>
-    <rom index="0" zip="gngbla.zip|gng.zip" md5="None" asm_md5="cf73c221f16fadec8d76338733680f62">
+    <rom index="0" zip="gngbla.zip|gng.zip" md5="None">
         <!-- maincpu - starts at 0x0 - length 0x14000 (17 bits) -->
         <part name="4.9n" crc="08322bef"/>
         <part name="3.10n" crc="4f94130f"/>

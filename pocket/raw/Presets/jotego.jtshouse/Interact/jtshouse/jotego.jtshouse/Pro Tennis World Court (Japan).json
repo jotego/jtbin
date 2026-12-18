@@ -26,130 +26,72 @@
 				"mask": "0xFFFFFFFE"
 			},
 			{
-				"name": "Draw Debug Lines (step1of6)",
+				"name": "Debug lines 1/6",
 				"id": 2,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
 				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFFFFFD",
-				"options": [
-					{
-						"name": "No (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "Yes (off)",
-						"value": "0x2"
-					}
-				]
+				"value": 2,
+				"mask": "0xFFFFFFFD"
 			},
 			{
-				"name": "Draw Debug Lines (step2of6)",
+				"name": "Debug lines 2/6",
 				"id": 3,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 1,
+				"defaultval": 0,
 				"value": 0,
-				"mask": "0xFFFFFFFB",
-				"options": [
-					{
-						"name": "Yes (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "No (off)",
-						"value": "0x4"
-					}
-				]
+				"value_off": 4,
+				"mask": "0xFFFFFFFB"
 			},
 			{
-				"name": "Draw Debug Lines (step3of6)",
+				"name": "Debug lines 3/6",
 				"id": 4,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
 				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFFFFF7",
-				"options": [
-					{
-						"name": "No (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "Yes (off)",
-						"value": "0x8"
-					}
-				]
+				"value": 8,
+				"mask": "0xFFFFFFF7"
 			},
 			{
-				"name": "Draw Debug Lines (step4of6)",
+				"name": "Debug lines 4/6",
 				"id": 5,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
 				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFFFFEF",
-				"options": [
-					{
-						"name": "No (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "Yes (off)",
-						"value": "0x10"
-					}
-				]
+				"value": 16,
+				"mask": "0xFFFFFFEF"
 			},
 			{
-				"name": "Draw Debug Lines (step5of6)",
+				"name": "Debug lines 5/6",
 				"id": 6,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
 				"defaultval": 1,
-				"value": 0,
-				"mask": "0xFFFFFFDF",
-				"options": [
-					{
-						"name": "No (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "Yes (off)",
-						"value": "0x20"
-					}
-				]
+				"value": 32,
+				"mask": "0xFFFFFFDF"
 			},
 			{
-				"name": "Draw Debug Lines (step6of6)",
+				"name": "Debug lines 6/6",
 				"id": 7,
-				"type": "list",
+				"type": "check",
 				"enabled": true,
 				"persist": true,
 				"address": "0xfa000000",
-				"defaultval": 1,
+				"defaultval": 0,
 				"value": 0,
-				"mask": "0xFFFFFFBF",
-				"options": [
-					{
-						"name": "Yes (on)",
-						"value": "0x0"
-					},
-					{
-						"name": "No (off)",
-						"value": "0x40"
-					}
-				]
+				"value_off": 64,
+				"mask": "0xFFFFFFBF"
 			},
 			{
 				"name": "Freeze",

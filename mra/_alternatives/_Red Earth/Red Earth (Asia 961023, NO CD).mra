@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps3</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Asia</region>
     <rom index="0" zip="redearthnr1.zip|redearth.zip" md5="None" address="0x30000000" asm_md5="e06b9f753afe440a0703f8374ae31387">
         <!--  -->
         <part>

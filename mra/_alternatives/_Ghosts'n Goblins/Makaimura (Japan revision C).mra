@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtgng</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="makaimurc.zip|gng.zip" md5="None" asm_md5="0b667c3f220f39fe97bcf4fd8b353f1e">
         <!-- maincpu - starts at 0x0 - length 0x14000 (17 bits) -->
         <part name="mj03c.bin" crc="d343332d"/>

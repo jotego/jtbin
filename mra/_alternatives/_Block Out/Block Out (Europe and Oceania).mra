@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtblkout</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Europe</region>
     <rom index="0" zip="blockout3.zip|blockout.zip" md5="None" asm_md5="7e873a8f65a0b30e97dc42cad122f955">
         <!--  Header to identify the PCB type
         Byte 0 = 0 for blockout, 1 for blockoutj

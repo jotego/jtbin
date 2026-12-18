@@ -30,7 +30,7 @@
     <players>4</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="captcommjr1.zip|captcomm.zip" md5="None" address="0x30000000" asm_md5="e3e8559da07ed54e230726c261c9b3ce">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

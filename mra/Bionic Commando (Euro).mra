@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtbiocom</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Europe</region>
     <rom index="0" zip="bionicc.zip" md5="None" asm_md5="3fa0938c679e107f6029456a46faed4b">
         <!-- maincpu - starts at 0x0 - length 0x40000 (18 bits) -->
         <interleave output="16">

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttmnt</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="punkshotj.zip|punkshot.zip" md5="None" asm_md5="1fc97d8432a389d2b9929c04a215874d">
         <!--     byte 0: 00 = TMNT
             01 = MIA

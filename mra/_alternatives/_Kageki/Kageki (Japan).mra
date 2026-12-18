@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkiwi</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="kagekij.zip|kageki.zip" md5="None" asm_md5="d3db18bddd0aac50e8616370da945975">
         <!-- bit 0 = MCU
              bit 1 = color PROM

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttwin16</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="cuebrickj.zip|cuebrick.zip" md5="None" asm_md5="04bfe247a53fb88b66a330dafb73ad3b">
         <!--  -->
         <part>

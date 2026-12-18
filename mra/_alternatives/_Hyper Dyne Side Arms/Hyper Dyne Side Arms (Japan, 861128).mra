@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtsarms</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="sidearmsj.zip|sidearms.zip" md5="None" asm_md5="4a7b0e5f6c9887e1752263fa22eff527">
         <!-- maincpu - starts at 0x0 - length 0x18000 (17 bits) -->
         <part name="a_15e.rom" crc="61ceb0cc"/>

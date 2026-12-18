@@ -81,19 +81,19 @@
 				"mask": "0xFFFFFFCF",
 				"options": [
 					{
-						"name": "2 Coins/3 Credits",
+						"name": "2/3",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x10"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x20"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x30"
 					}
 				]
@@ -110,19 +110,19 @@
 				"mask": "0xFFFFFF3F",
 				"options": [
 					{
-						"name": "2 Coins/3 Credits",
+						"name": "2/3",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x40"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x80"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0xC0"
 					}
 				]
@@ -139,11 +139,11 @@
 				"mask": "0xFFFFFEFF",
 				"options": [
 					{
-						"name": "Many (Hard)",
+						"name": "Many",
 						"value": "0x0"
 					},
 					{
-						"name": "Few (Easy)",
+						"name": "Few",
 						"value": "0x100"
 					}
 				]
@@ -160,11 +160,11 @@
 				"mask": "0xFFFFFDFF",
 				"options": [
 					{
-						"name": "Many (Hard)",
+						"name": "Many",
 						"value": "0x0"
 					},
 					{
-						"name": "Few (Easy)",
+						"name": "Few",
 						"value": "0x200"
 					}
 				]
@@ -210,7 +210,7 @@
 				"mask": "0xFFFFCFFF",
 				"options": [
 					{
-						"name": "99 (Cheat)",
+						"name": "99",
 						"value": "0x0"
 					},
 					{

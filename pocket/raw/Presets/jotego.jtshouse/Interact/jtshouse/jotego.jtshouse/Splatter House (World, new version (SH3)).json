@@ -38,7 +38,7 @@
 				"mask": "0xFFFFFFFB"
 			},
 			{
-				"name": "CPU #0 Kick Watchdog in IRQ (step1of2)",
+				"name": "Debug IRQ 1/2",
 				"id": 3,
 				"type": "check",
 				"enabled": true,
@@ -50,7 +50,7 @@
 				"mask": "0xFFFFFFF7"
 			},
 			{
-				"name": "CPU #0\u00261 Kick Watchdog in IRQ (step1of2)",
+				"name": "Debug IRQ 1/2",
 				"id": 4,
 				"type": "check",
 				"enabled": true,
@@ -62,7 +62,7 @@
 				"mask": "0xFFFFFFDF"
 			},
 			{
-				"name": "CPU #0\u00261 Kick Watchdog in IRQ (step2of2)",
+				"name": "Debug IRQ 2/2",
 				"id": 5,
 				"type": "check",
 				"enabled": true,
@@ -74,7 +74,7 @@
 				"mask": "0xFFFFFFBF"
 			},
 			{
-				"name": "CPU #0 Kick Watchdog in IRQ (step2of2)",
+				"name": "Debug IRQ 2/2",
 				"id": 6,
 				"type": "check",
 				"enabled": true,

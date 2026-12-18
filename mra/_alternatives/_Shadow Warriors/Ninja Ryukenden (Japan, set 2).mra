@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtgaiden</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="ryukendna.zip|shadoww.zip" md5="None" asm_md5="bab876b02899e98be413632982f6f63a">
         <!-- byte 0: 0 = no frame buffer for sprites
                      1 =    frame buffer enabled (1x)

@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtroller</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="rollergj.zip|rollerg.zip" md5="None" asm_md5="35ea7ef9e15c92eac5ed3f5597d24fad">
         <!--  -->
         <part>

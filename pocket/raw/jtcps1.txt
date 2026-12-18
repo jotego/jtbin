@@ -47,6 +47,7 @@ Final Fight (USA, set 2) --> ffightu1.rom
 Final Fight (USA 900112) --> ffightua.rom
 Final Fight (USA 900424) --> ffightub.rom
 Final Fight (USA 900613) --> ffightuc.rom
+Forgotten Worlds (World, newer) (Right stick) --> forgottn-right-stick.rom
 Forgotten Worlds (World, newer) --> forgottn.rom
 Forgotten Worlds (World) --> forgottna.rom
 Forgotten Worlds (Japan) (English prototype) --> forgottnj.rom

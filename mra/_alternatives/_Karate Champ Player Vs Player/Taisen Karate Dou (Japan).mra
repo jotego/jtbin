@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkchamp</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="karatevs.zip|kchampvs.zip" md5="None">
         <!-- maincpu - starts at 0x0 - length 0x10000 (16 bits) -->
         <part name="br24.d13" crc="ea9cda49"/>

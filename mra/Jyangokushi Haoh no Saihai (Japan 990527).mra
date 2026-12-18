@@ -30,7 +30,7 @@
     <players>1</players>
     <rbf>jtcps2</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="jyangoku.zip|qsound.zip" md5="None" address="0x30000000" asm_md5="050e5b5ce4528056159b093b134f45af">
         <!-- 
 40[1:0]: joymode    0: 6 buttons, 1: Puzzle Loop 2, 2: Eco Fighter, 3: 4 buttons -->

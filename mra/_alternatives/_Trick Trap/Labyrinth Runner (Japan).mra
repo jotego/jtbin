@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtlabrun</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="labyrunr.zip|tricktrp.zip" md5="None" asm_md5="f20c44739c3319d118d04d2cc6920800">
         <!-- maincpu - starts at 0x0 - length 0x20000 (17 bits) -->
         <part name="771j04.10f" crc="354a41d0"/>

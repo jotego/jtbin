@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jttmnt</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="tmnt2pj.zip|tmnt.zip" md5="None" asm_md5="acc0a1a6cedc5ca6b01ef4a22269ae8f">
         <!--     byte 0: 00 = TMNT
             01 = MIA

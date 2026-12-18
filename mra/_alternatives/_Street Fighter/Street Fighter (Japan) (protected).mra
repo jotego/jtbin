@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtsf</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="sfj.zip|sf.zip" md5="None" asm_md5="db2e2d5203595c3188e5b64e830e4711">
         <!-- byte 1, bit 0: high for Japanese cabinet and equivalents -->
         <part>

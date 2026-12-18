@@ -106,7 +106,7 @@
 				]
 			},
 			{
-				"name": "Bonus Life",
+				"name": "Bonus",
 				"id": 3,
 				"type": "list",
 				"enabled": true,
@@ -121,7 +121,7 @@
 						"value": "0x0"
 					},
 					{
-						"name": "100k and every 200k",
+						"name": "100k \u0026 *200k",
 						"value": "0x2000"
 					},
 					{

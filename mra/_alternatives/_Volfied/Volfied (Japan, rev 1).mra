@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtvlfied</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="volfiedj.zip|volfied.zip|cchip.zip" md5="None" asm_md5="7e58f9870c76ff28e664160246cde7b0">
         <!-- maincpu - starts at 0x0 - length 0x100000 (20 bits) -->
         <interleave output="16">
@@ -73,8 +73,8 @@
             <part name="c04-09.14" crc="c78cf057" map="10"/>
         </interleave>
         <part repeat="0x20000"> FF</part>
-        <!-- JTFRAME_PROM_START -->
         <!-- JTFRAME_BA3_START -->
+        <!-- JTFRAME_PROM_START -->
         <!-- cchip_bios - starts at 0x200000 - length 0x1000 (12 bits) -->
         <part name="cchip_upd78c11.bin" crc="43021521" length="0x1000"/>
         <!-- cchip_eprom - starts at 0x201000 - length 0x2000 (13 bits) -->

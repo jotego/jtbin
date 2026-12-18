@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtcps1</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="dynwarjr.zip|dynwar.zip" md5="None" address="0x30000000" asm_md5="1d45144b53742c93aa571a9c471317d6">
         <!-- 
  39[7]: pang3      Pang! 3 ROM decryption

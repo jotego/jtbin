@@ -54,7 +54,7 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "7 (Hardest)",
+						"name": "7",
 						"value": "0x0"
 					},
 					{
@@ -70,7 +70,7 @@
 						"value": "0x300"
 					},
 					{
-						"name": "3 (Normal)",
+						"name": "3",
 						"value": "0x400"
 					},
 					{
@@ -82,7 +82,7 @@
 						"value": "0x600"
 					},
 					{
-						"name": "0 (Easiest)",
+						"name": "0",
 						"value": "0x700"
 					}
 				]

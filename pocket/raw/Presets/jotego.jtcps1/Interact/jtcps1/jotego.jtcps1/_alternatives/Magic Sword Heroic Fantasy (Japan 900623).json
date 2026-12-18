@@ -32,7 +32,7 @@
 				]
 			},
 			{
-				"name": "Player's vitality consumption",
+				"name": "Stamina",
 				"id": 1,
 				"type": "list",
 				"enabled": true,
@@ -43,7 +43,7 @@
 				"mask": "0xFFFFF8FF",
 				"options": [
 					{
-						"name": "8 (Hardest)",
+						"name": "8",
 						"value": "0x0"
 					},
 					{
@@ -59,7 +59,7 @@
 						"value": "0x300"
 					},
 					{
-						"name": "4 (Normal)",
+						"name": "4",
 						"value": "0x400"
 					},
 					{
@@ -71,13 +71,13 @@
 						"value": "0x600"
 					},
 					{
-						"name": "1 (Easiest)",
+						"name": "1",
 						"value": "0x700"
 					}
 				]
 			},
 			{
-				"name": "Enemy's vitality and attacking power",
+				"name": "Enemy's Strength",
 				"id": 2,
 				"type": "list",
 				"enabled": true,
@@ -88,7 +88,7 @@
 				"mask": "0xFFFFC7FF",
 				"options": [
 					{
-						"name": "8 (Hardest)",
+						"name": "8",
 						"value": "0x0"
 					},
 					{
@@ -104,7 +104,7 @@
 						"value": "0x1800"
 					},
 					{
-						"name": "1 (Easiest)",
+						"name": "1",
 						"value": "0x2000"
 					},
 					{
@@ -116,7 +116,7 @@
 						"value": "0x3000"
 					},
 					{
-						"name": "4 (Normal)",
+						"name": "4",
 						"value": "0x3800"
 					}
 				]
@@ -149,11 +149,11 @@
 						"value": "0x0"
 					},
 					{
-						"name": "4 (3 when continue)",
+						"name": "4",
 						"value": "0x10000"
 					},
 					{
-						"name": "3 (2 when continue)",
+						"name": "3",
 						"value": "0x20000"
 					},
 					{

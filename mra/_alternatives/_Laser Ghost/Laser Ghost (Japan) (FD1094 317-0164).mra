@@ -30,7 +30,7 @@
     <players>3</players>
     <rbf>jts18</rbf>
     <joystick/>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="lghostj.zip|lghost.zip" md5="None" address="0x30000000" asm_md5="6d65c211d4fd20afdf310fd69fb27e84">
         <!--  -->
         <part>

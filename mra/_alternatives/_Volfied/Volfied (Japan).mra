@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtvlfied</rbf>
     <joystick>4</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="volfiedjo.zip|volfied.zip|cchip.zip" md5="None" asm_md5="77a5de93619a952659b26e845dc404ed">
         <!-- maincpu - starts at 0x0 - length 0x100000 (20 bits) -->
         <interleave output="16">

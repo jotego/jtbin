@@ -30,7 +30,7 @@
     <players>2</players>
     <rbf>jtkunio</rbf>
     <joystick>8</joystick>
-    <region>World</region>
+    <region>Japan</region>
     <rom index="0" zip="kuniokun.zip|renegade.zip" md5="None" asm_md5="01ec6ae252b989a7fd9f1f611899141a">
         <!-- maincpu - starts at 0x0 - length 0x10000 (16 bits) -->
         <part name="ta18-11.bin" crc="f240f5cd"/>

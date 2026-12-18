@@ -162,7 +162,7 @@
 				"mask": "0xFFFFDFFF"
 			},
 			{
-				"name": "Invulnerability (Cheat)",
+				"name": "Cheat",
 				"id": 9,
 				"type": "check",
 				"enabled": true,

@@ -81,19 +81,19 @@
 				"mask": "0xFFFFFFCF",
 				"options": [
 					{
-						"name": "2 Coins/3 Credits",
+						"name": "2/3",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x10"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x20"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0x30"
 					}
 				]
@@ -110,19 +110,19 @@
 				"mask": "0xFFFFFF3F",
 				"options": [
 					{
-						"name": "2 Coins/3 Credits",
+						"name": "2/3",
 						"value": "0x0"
 					},
 					{
-						"name": "2 Coins/1 Credit",
+						"name": "2/1",
 						"value": "0x40"
 					},
 					{
-						"name": "1 Coin/2 Credits",
+						"name": "1/2",
 						"value": "0x80"
 					},
 					{
-						"name": "1 Coin/1 Credit",
+						"name": "1/1",
 						"value": "0xC0"
 					}
 				]
@@ -176,11 +176,11 @@
 						"value": "0x400"
 					},
 					{
-						"name": "50k and every 150k",
+						"name": "50k \u0026 *150k",
 						"value": "0x800"
 					},
 					{
-						"name": "70k and every 200k",
+						"name": "70k \u0026 *200k",
 						"value": "0xC00"
 					}
 				]
