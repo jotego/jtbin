@@ -1,0 +1,87 @@
+<!--          FPGA arcade hardware by Jotego
+
+              This core is available for hardware compatible with MiST and MiSTer
+              Other FPGA systems may be supported by the time you read this.
+              This work is not mantained by the MiSTer project. Please contact the
+              core author for issues and updates.
+
+              (c) Jose Tejada, 2026. Please support this research
+              Patreon: https://patreon.com/jotego
+
+              The author does not endorse or participate in illegal distribution
+              of copyrighted material. This work can be used with compatible
+              software. This software can be homebrew projects or legally
+              obtained memory dumps of compatible games.
+
+              This file license is GNU GPLv2.
+              You can read the whole license file in
+              https://opensource.org/licenses/gpl-2.0.php
+
+-->
+
+<misterromdescription>
+    <about author="jotego" webpage="https://patreon.com/jotego" twitter="@topapate" source="https://jotego/jtcores"/>
+    <rotation>horizontal</rotation>
+    <name>Super Buster Bros. (USA 901001)</name>
+    <setname>sbbros</setname>
+    <mameversion>0282</mameversion>
+    <year>1990</year>
+    <manufacturer>Mitchell (Capcom license)</manufacturer>
+    <players>2</players>
+    <rbf>jtpang</rbf>
+    <joystick>4</joystick>
+    <region>World</region>
+    <rom index="0" zip="sbbros.zip|spang.zip" md5="None" asm_md5="c5df99210dd5f2b764165b0e9a899825">
+        <!--  -->
+        <part>
+            45 67 01 23 45 67 01 23
+            21 30 12 00 00 00 00 00
+        </part>
+        <!-- maincpu - starts at 0x0 - length 0x80000 (19 bits) -->
+        <part name="spu_06.11h" crc="292eee6a"/>
+        <part name="spu_07.13h" crc="f46b698d"/>
+        <part name="spu_08.14h" crc="a75e7fbe"/>
+        <part repeat="0x38000"> FF</part>
+        <!-- JTFRAME_BA1_START -->
+        <!-- oki - starts at 0x80000 - length 0x80000 (19 bits) -->
+        <part name="spj_01.1d" crc="b96ea126"/>
+        <part repeat="0x60000"> FF</part>
+        <!-- JTFRAME_BA2_START -->
+        <!-- chars - starts at 0x100000 - length 0x200000 (21 bits) -->
+        <interleave output="16">
+            <part name="spu_02.1e" crc="0c22ffc6" map="01"/>
+            <part name="spu_04.1g" crc="bb3dee5b" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="spj_03.3e" crc="3ae28bc1" map="01"/>
+            <part name="spj_05.2g" crc="4a060884" map="10"/>
+        </interleave>
+        <part repeat="0x180000"> FF</part>
+        <!-- JTFRAME_BA3_START -->
+        <!-- sprites - starts at 0x300000 - length 0x40000 (18 bits) -->
+        <interleave output="16">
+            <part name="spu_10.2k" crc="d6675d8f" map="01"/>
+            <part name="spu_09.1k" crc="8f678bc8" map="10"/>
+        </interleave>
+        <!-- eeprom - starts at 0x340000 - length 0x80 (7 bits) -->
+        <part name="eeprom-sbbros.bin" crc="ed69d3cd"/>
+        <!-- Total 0x340080 bytes - 3328 kBytes -->
+    </rom>
+    <rom index="2">
+        <part>
+02 00 01 00 00 01 01 01 00 00 00 00 00 00 00 02
+81 CD 10 0E 44 FD 81 88 2E 4D C9 53 C9 C9 C9 C9
+4D 20 44 41 20 45 4E 49 4A 20 50 41 4E 41 20 2E
+20 20 55 53 45 50 20 52 41 50 47 4E 55 20 20 31
+20 20 41 43 43 50 4D 4F 31 20 39 39 2E 30 20 20
+50 20 6F 72 72 67 6D 61 64 65 42 20 20 79 20 20
+20 20 4D 20 73 61 74 61 75 73 75 67 20 20 20 20
+20 20 20 20 68 53 6E 69 68 6F 72 61 2E 61 20 20
+</part>
+    </rom>
+    <nvram index="2" size="128"/>
+    <rom index="1">
+        <part>00 65</part>
+    </rom>
+    <buttons names="button 1,button 2,-,-,Start,Coin,Core credits,Test,Service" default="A,B,Start,Select,L2,R2,L3" count="2"/>
+</misterromdescription>
