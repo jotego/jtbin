@@ -1,0 +1,33 @@
+name: Schematic links
+on:
+  push:
+    paths:
+      - README.md
+      - sch/**
+      - .github/schematics.py
+      - .github/test_schematics.py
+      - .github/workflows/schematics.yml
+  pull_request:
+    paths:
+      - README.md
+      - sch/**
+      - .github/schematics.py
+      - .github/test_schematics.py
+      - .github/workflows/schematics.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            sch
+            .github
+          persist-credentials: false
+      - run: python3 -m unittest discover -s .github -p test_schematics.py
+      - run: python3 .github/schematics.py
