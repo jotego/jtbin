@@ -1,64 +1,35 @@
 import argparse
 import difflib
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import quote
 
-TITLES = {
-    **{f"00778{i}": f"Konami 00778{i}" for i in range(8)},
-    "007779": "Konami 007779",
-    "052535": "Konami 052535",
-    "arknoid2": "Arkanoid II – Revenge of Doh",
-    "asterix": "Astérix",
-    "bowl": "CAPCOM Bowling",
-    "cal50": "Caliber 50",
-    "cps3": "CP System III",
-    "darkadv": "Dark Adventure – Twin 16",
-    "dbz": "Dragon Ball Z",
-    "dl-010d-103": "Capcom DL-010D-103",
-    "dl-020f-108": "Capcom DL-020F-108U",
-    "dl-050-115v": "Capcom DL-050-115V",
-    "exed": "Exed Exes",
-    "exterm": "Extermination",
-    "fairyland": "The Fairyland Story",
-    "fround": "The Final Round",
-    "glfgreat": "Golfing Greats",
-    "grad3": "Gradius III",
-    "gun_bird_ii": "Gunbird 2",
-    "insectx": "Insector X",
-    "ktiger": "Kyukyoku Tiger (bootleg)",
-    "kunio": "Renegade",
-    "megazone": "Mega Zone",
-    "mia": "Missing in Action",
-    "moomesa": "Wild West C.O.W.-Boys of Moo Mesa",
-    "msm5232": "Arduino to MSM5232",
-    "paroda": "Parodius Da",
-    "parodius": "Parodius Da!",
-    "pingpong": "Konami's Ping Pong",
-    "prmrsocr": "Premier Soccer",
-    "rbike": "Rally Bike",
-    "risle": "Rainbow Islands Extra",
-    "rollerg": "Rollergames",
-    "rumble": "The Speed Rumbler",
-    "rungun": "Run and Gun",
-    "s18": "SEGA System 18",
-    "sarms": "Side Arms",
-    "sf": "Street Fighter",
-    "simpsons": "The Simpsons",
-    "slyspy": "Sly Spy",
-    "sound_connector": "Sound board power",
-    "ssriders": "Sunset Riders",
-    "surprise_attack": "Surprise Attack",
-    "tehkanwc": "Tehkan World Cup",
-    "tehkanwch": "Tehkan World Cup (bootleg)",
-    "tmnt2": "Teenage Mutant Ninja Turtles – Turtles in Time",
-    "tnzs": "The New Zealand Story",
-    "tsimpsons": "The Simpsons",
-    "twin16b": "Twin 16 – Rev B",
-    "wwfsstar": "WWF Superstars",
-    "xmen": "X-Men (Konami)",
-}
+
+def pdf_title(path):
+    try:
+        info = subprocess.run(
+            ["pdfinfo", "-enc", "UTF-8", str(path.resolve())],
+            capture_output=True, encoding="utf-8", check=True, timeout=30,
+            env={**os.environ, "LC_ALL": "C"},
+        )
+    except FileNotFoundError:
+        sys.exit("Install poppler-utils to read schematic titles with pdfinfo")
+    except subprocess.CalledProcessError as error:
+        raise ValueError(f"Cannot read {path}: {error.stderr.strip()}") from error
+    for line in info.stdout.splitlines():
+        if line.startswith("Title:"):
+            title = " ".join(line.removeprefix("Title:").split())
+            if title and title.casefold() != path.name.casefold():
+                return title
+            break
+    return path.stem.replace("_", " ")
+
+
+def cell(text):
+    return re.sub(r"([\\\[\]|\x60*_<>])", r"\\\1", text)
 
 
 def index(folder):
@@ -72,8 +43,7 @@ def index(folder):
             if pdf.read(5) != b"%PDF-":
                 raise ValueError(f"Missing PDF header in {path}")
         target = path.relative_to(folder).as_posix()
-        title = TITLES.get(path.stem, path.stem.replace("_", " ").capitalize())
-        rows.append((title, target))
+        rows.append((pdf_title(path), target))
     if not rows:
         raise ValueError(f"No schematic PDFs in {folder}")
     text = [
@@ -87,8 +57,7 @@ def index(folder):
         "|:---|:---|",
     ]
     for title, target in sorted(rows, key=lambda row: (row[0].casefold(), row[1])):
-        label = target.replace("|", r"\|").replace("[", r"\[").replace("]", r"\]")
-        text.append(f"| {title} | [{label}]({quote(target)}) |")
+        text.append(f"| {cell(title)} | [{cell(target)}]({quote(target)}) |")
     return "\n".join(text) + "\n"
 
 

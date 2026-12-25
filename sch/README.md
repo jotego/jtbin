@@ -5,23 +5,22 @@ These schematics were drawn from original PCBs for maintenance. The KiCad files 
 | Game or board | Schematic |
 |:---|:---|
 | Arduino to MSM5232 | [msm5232.pdf](msm5232.pdf) |
-| Arkanoid II – Revenge of Doh | [arknoid2.pdf](arknoid2.pdf) |
+| Arkanoid: Revenge of Doh | [arknoid2.pdf](arknoid2.pdf) |
 | Astérix | [asterix.pdf](asterix.pdf) |
-| Caliber 50 | [cal50.pdf](cal50.pdf) |
-| CAPCOM Bowling | [bowl.pdf](bowl.pdf) |
+| Beer Frame Bowling | [bowl.pdf](bowl.pdf) |
+| Caliber 50 - P0-044B | [cal50.pdf](cal50.pdf) |
 | Capcom DL-010D-103 | [dl-010d-103.pdf](dl-010d-103.pdf) |
 | Capcom DL-020F-108U | [dl-020f-108.pdf](dl-020f-108.pdf) |
 | Capcom DL-050-115V | [dl-050-115v.pdf](dl-050-115v.pdf) |
-| CP System III | [cps3.pdf](cps3.pdf) |
-| Dark Adventure – Twin 16 | [darkadv.pdf](darkadv.pdf) |
-| Dragon Ball Z | [dbz.pdf](dbz.pdf) |
-| Exed Exes | [exed.pdf](exed.pdf) |
-| Extermination | [exterm.pdf](exterm.pdf) |
-| Golfing Greats | [glfgreat.pdf](glfgreat.pdf) |
-| Gradius III | [grad3.pdf](grad3.pdf) |
-| Gunbird 2 | [gun_bird_ii.pdf](gun_bird_ii.pdf) |
-| Insector X | [insectx.pdf](insectx.pdf) |
-| Kicker | [kicker.pdf](kicker.pdf) |
+| CP SYSTEM III | [cps3.pdf](cps3.pdf) |
+| dbz | [dbz.pdf](dbz.pdf) |
+| Exed Exes board B | [exed.pdf](exed.pdf) |
+| EXTERMINATION | [exterm.pdf](exterm.pdf) |
+| glfgreat | [glfgreat.pdf](glfgreat.pdf) |
+| Gradius 3 | [grad3.pdf](grad3.pdf) |
+| Gun Bird 2 | [gun\_bird\_ii.pdf](gun_bird_ii.pdf) |
+| Insector X - P0-056A | [insectx.pdf](insectx.pdf) |
+| Kicker schematics | [kicker.pdf](kicker.pdf) |
 | Konami 007779 | [007779.pdf](007779.pdf) |
 | Konami 007780 | [007780.pdf](007780.pdf) |
 | Konami 007781 | [007781.pdf](007781.pdf) |
@@ -32,36 +31,37 @@ These schematics were drawn from original PCBs for maintenance. The KiCad files 
 | Konami 007786 | [007786.pdf](007786.pdf) |
 | Konami 007787 | [007787.pdf](007787.pdf) |
 | Konami 052535 | [052535.pdf](052535.pdf) |
-| Konami's Ping Pong | [pingpong.pdf](pingpong.pdf) |
-| Kyukyoku Tiger (bootleg) | [ktiger.pdf](ktiger.pdf) |
+| Kyukyoku Tiger -Bootleg- | [ktiger.pdf](ktiger.pdf) |
 | Mega Zone | [megazone.pdf](megazone.pdf) |
-| Missing in Action | [mia.pdf](mia.pdf) |
+| Missing In Action M.I.A | [mia.pdf](mia.pdf) |
 | Parodius Da | [paroda.pdf](paroda.pdf) |
 | Parodius Da! | [parodius.pdf](parodius.pdf) |
+| Ping Pong | [pingpong.pdf](pingpong.pdf) |
 | Premier Soccer | [prmrsocr.pdf](prmrsocr.pdf) |
 | Rainbow Islands Extra | [risle.pdf](risle.pdf) |
 | Rally Bike | [rbike.pdf](rbike.pdf) |
-| Renegade | [kunio.pdf](kunio.pdf) |
-| Rollergames | [rollerg.pdf](rollerg.pdf) |
-| Run and Gun | [rungun.pdf](rungun.pdf) |
-| SEGA System 18 | [s18.pdf](s18.pdf) |
-| Side Arms | [sarms.pdf](sarms.pdf) |
-| Sly Spy | [slyspy.pdf](slyspy.pdf) |
-| Sound board power | [sound_connector.pdf](sound_connector.pdf) |
-| Street Fighter | [sf.pdf](sf.pdf) |
+| RENEGADE | [kunio.pdf](kunio.pdf) |
+| rollerg | [rollerg.pdf](rollerg.pdf) |
+| rumble | [rumble.pdf](rumble.pdf) |
+| rungun | [rungun.pdf](rungun.pdf) |
+| SEGA System 18 MODEL 837-7178 | [s18.pdf](s18.pdf) |
+| Sly Spy - DE-0322-3 | [slyspy.pdf](slyspy.pdf) |
+| Sound board power | [sound\_connector.pdf](sound_connector.pdf) |
+| STAR CIRCUIT | [sarms.pdf](sarms.pdf) |
+| Street Fighter I | [sf.pdf](sf.pdf) |
 | Sunset Riders | [ssriders.pdf](ssriders.pdf) |
-| Surprise Attack | [surprise_attack.pdf](surprise_attack.pdf) |
-| Teenage Mutant Ninja Turtles – Turtles in Time | [tmnt2.pdf](tmnt2.pdf) |
-| Tehkan World Cup | [tehkanwc.pdf](tehkanwc.pdf) |
-| Tehkan World Cup (bootleg) | [tehkanwch.pdf](tehkanwch.pdf) |
+| Surprise Attack | [surprise\_attack.pdf](surprise_attack.pdf) |
+| Teenage Mutant Ninja Turtles: Turtles in Time | [tmnt2.pdf](tmnt2.pdf) |
+| TEHKAN WORLD CUP | [tehkanwc.pdf](tehkanwc.pdf) |
+| TEHKAN WORLD CUP (tehkanwch bootleg) | [tehkanwch.pdf](tehkanwch.pdf) |
 | The Fairyland Story | [fairyland.pdf](fairyland.pdf) |
 | The Final Round | [fround.pdf](fround.pdf) |
-| The New Zealand Story | [tnzs.pdf](tnzs.pdf) |
+| The NewZealand Story - P0-043A | [tnzs.pdf](tnzs.pdf) |
 | The Simpsons | [simpsons.pdf](simpsons.pdf) |
 | The Simpsons | [tsimpsons.pdf](tsimpsons.pdf) |
-| The Speed Rumbler | [rumble.pdf](rumble.pdf) |
-| Twin 16 – Rev B | [twin16b.pdf](twin16b.pdf) |
+| Twin 16 | [darkadv.pdf](darkadv.pdf) |
+| Twin 16 - Rev B | [twin16b.pdf](twin16b.pdf) |
 | Vendetta | [vendetta.pdf](vendetta.pdf) |
 | Wild West C.O.W.-Boys of Moo Mesa | [moomesa.pdf](moomesa.pdf) |
-| WWF Superstars | [wwfsstar.pdf](wwfsstar.pdf) |
-| X-Men (Konami) | [xmen.pdf](xmen.pdf) |
+| WWF Super Stars | [wwfsstar.pdf](wwfsstar.pdf) |
+| X-Men | [xmen.pdf](xmen.pdf) |

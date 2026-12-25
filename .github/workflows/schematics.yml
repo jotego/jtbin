@@ -5,12 +5,14 @@ on:
       - README.md
       - sch/**
       - .github/schematics.py
+      - .github/test_schematics.py
       - .github/workflows/schematics.yml
   pull_request:
     paths:
       - README.md
       - sch/**
       - .github/schematics.py
+      - .github/test_schematics.py
       - .github/workflows/schematics.yml
   workflow_dispatch:
 
@@ -27,4 +29,11 @@ jobs:
             sch
             .github
           persist-credentials: false
+      - name: Install PDF metadata reader
+        run: |
+          if ! command -v pdfinfo >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y poppler-utils
+          fi
+      - run: python3 -m unittest discover -s .github -p test_schematics.py
       - run: python3 .github/schematics.py
