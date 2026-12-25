@@ -1,83 +1,50 @@
-import argparse
-import difflib
-import os
 import re
-import subprocess
 import sys
+from collections import Counter
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import unquote, urlsplit
+
+LINK = re.compile(r"(?<!!)\[(?:\\.|[^\]\\\n])+\]\(([^)\s]+)\)")
 
 
-def pdf_title(path):
-    try:
-        info = subprocess.run(
-            ["pdfinfo", "-enc", "UTF-8", str(path.resolve())],
-            capture_output=True, encoding="utf-8", check=True, timeout=30,
-            env={**os.environ, "LC_ALL": "C"},
-        )
-    except FileNotFoundError:
-        sys.exit("Install poppler-utils to read schematic titles with pdfinfo")
-    except subprocess.CalledProcessError as error:
-        raise ValueError(f"Cannot read {path}: {error.stderr.strip()}") from error
-    for line in info.stdout.splitlines():
-        if line.startswith("Title:"):
-            title = " ".join(line.removeprefix("Title:").split())
-            if title and title.casefold() != path.name.casefold():
-                return title
-            break
-    return path.stem.replace("_", " ")
+def links(readme):
+    for line in readme.read_text(encoding="utf-8").splitlines():
+        for target in LINK.findall(line):
+            url = urlsplit(target)
+            if not url.scheme and not url.netloc:
+                path = unquote(url.path, errors="strict")
+                if path and not path.startswith("/") and ".." not in path.split("/"):
+                    yield Path(path).as_posix()
 
 
-def cell(text):
-    return re.sub(r"([\\\[\]|\x60*_<>])", r"\\\1", text)
-
-
-def index(folder):
-    rows = []
+def check(root):
+    folder = root / "sch"
+    if "sch/README.md" not in links(root / "README.md"):
+        yield "README.md must link to sch/README.md"
+    linked = Counter(path for path in links(folder / "README.md") if path.lower().endswith(".pdf"))
+    files = set()
     for path in folder.rglob("*"):
         if path.suffix.lower() != ".pdf":
             continue
         if not path.is_file() or path.is_symlink():
-            raise ValueError(f"Expected a regular PDF file at {path}")
+            yield f"Expected a regular PDF file at {path}"
+            continue
         with path.open("rb") as pdf:
             if pdf.read(5) != b"%PDF-":
-                raise ValueError(f"Missing PDF header in {path}")
-        target = path.relative_to(folder).as_posix()
-        rows.append((pdf_title(path), target))
-    if not rows:
-        raise ValueError(f"No schematic PDFs in {folder}")
-    text = [
-        "# KiCad Schematics",
-        "",
-        "These schematics were drawn from original PCBs for maintenance. "
-        "The KiCad files are in [JTCORES](https://github.com/jotego/jtcores). "
-        "Some of these schematics have been authored by the JT team and others by Skutis.",
-        "",
-        "| Game or board | Schematic |",
-        "|:---|:---|",
-    ]
-    for title, target in sorted(rows, key=lambda row: (row[0].casefold(), row[1])):
-        text.append(f"| {cell(title)} | [{cell(target)}]({quote(target)}) |")
-    return "\n".join(text) + "\n"
-
-
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--write", action="store_true", help="Update sch/README.md")
-    args = parser.parse_args()
-    root = Path(__file__).resolve().parents[1]
-    if not re.search(r"(?<!!)\[[^]\n]+\]\((?:\./)?sch/README\.md\)", (root / "README.md").read_text()):
-        sys.exit("README.md must link to sch/README.md")
-    readme = root / "sch" / "README.md"
-    expected = index(readme.parent)
-    if args.write:
-        readme.write_text(expected)
-    actual = readme.read_text()
-    if actual != expected:
-        sys.stderr.writelines(difflib.unified_diff(actual.splitlines(True), expected.splitlines(True),
-                                                   "sch/README.md", "expected index"))
-        sys.exit("Run python3 .github/schematics.py --write and commit sch/README.md")
+                yield f"Missing PDF header in {path}"
+        files.add(path.relative_to(folder).as_posix())
+    if not files:
+        yield "No schematic PDFs in sch/"
+    for path in sorted(linked.keys() - files):
+        yield f"Broken PDF link: {path}"
+    for path in sorted(files - linked.keys()):
+        yield f"Unlinked PDF: {path}"
+    for path, count in sorted(linked.items()):
+        if count > 1:
+            yield f"Duplicate PDF link: {path} ({count} entries)"
 
 
 if __name__ == "__main__":
-    main()
+    errors = list(check(Path(__file__).resolve().parents[1]))
+    if errors:
+        sys.exit("\n".join(errors))

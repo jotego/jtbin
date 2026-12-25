@@ -1,40 +1,51 @@
-import subprocess
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
 
-from schematics import index
+from schematics import check
 
 
-class SchematicIndexTest(unittest.TestCase):
+class SchematicLinksTest(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.root = Path(folder.name)
-        self.pdf = self.root / "new_board.pdf"
+        (self.root / "README.md").write_text("[Schematics](sch/README.md)")
+        self.folder = self.root / "sch"
+        self.folder.mkdir()
+        self.pdf = self.folder / "game.pdf"
         self.pdf.write_bytes(b"%PDF-1.6")
+        self.index = self.folder / "README.md"
+        self.index.write_text("[Game](game.pdf)")
 
-    @patch("schematics.subprocess.run")
-    def test_title_and_filename_changes(self, info):
-        info.return_value.stdout = "Title:  Añejo    /    Board | A\nPages: 12\n"
-        self.assertIn(r"Añejo / Board \| A", index(self.root))
-        self.pdf.rename(self.root / "revised board (2).pdf")
-        info.return_value.stdout = "Title:  New [revision]\n"
-        updated = index(self.root)
-        self.assertIn(r"New \[revision\]", updated)
-        self.assertIn("(revised%20board%20%282%29.pdf)", updated)
-        self.assertNotIn("new_board", updated)
+    def test_links_do_not_depend_on_titles_or_order(self):
+        (self.folder / "old").mkdir()
+        (self.folder / "old" / "other (2).PDF").write_bytes(b"%PDF-1.6")
+        self.index.write_text(
+            "| Anything | [file](old/other%20%282%29.PDF) |\n"
+            "| New title | [game](./game.pdf) |\n"
+        )
+        self.assertEqual(list(check(self.root)), [])
 
-    @patch("schematics.subprocess.run")
-    def test_missing_and_default_titles(self, info):
-        for metadata in ("Pages: 2", "Title:    ", "Title: new_board.pdf"):
-            with self.subTest(metadata=metadata):
-                info.return_value.stdout = metadata
-                self.assertIn("| new board |", index(self.root))
+    def test_broken_and_unlinked(self):
+        self.index.write_text("[Renamed](new.pdf)")
+        self.assertEqual(list(check(self.root)), [
+            "Broken PDF link: new.pdf", "Unlinked PDF: game.pdf",
+        ])
 
-    @patch("schematics.subprocess.run")
-    def test_invalid_pdf(self, info):
-        info.side_effect = subprocess.CalledProcessError(1, "pdfinfo", stderr="invalid")
-        with self.assertRaisesRegex(ValueError, "new_board.pdf"):
-            index(self.root)
+    def test_duplicate(self):
+        self.index.write_text("[A](game.pdf) [B](./game.pdf#page=1)")
+        self.assertEqual(list(check(self.root)), ["Duplicate PDF link: game.pdf (2 entries)"])
+
+    def test_external_links_do_not_count(self):
+        for target in ("../game.pdf", "https://example.org/game.pdf", "/game.pdf"):
+            with self.subTest(target=target):
+                self.index.write_text(f"[Game]({target})")
+                self.assertEqual(list(check(self.root)), ["Unlinked PDF: game.pdf"])
+
+    def test_root_link_and_empty_pdf(self):
+        (self.root / "README.md").write_text("No link")
+        self.pdf.write_bytes(b"")
+        self.assertEqual(list(check(self.root)), [
+            "README.md must link to sch/README.md", f"Missing PDF header in {self.pdf}",
+        ])

@@ -13,10 +13,10 @@ These schematics were drawn from original PCBs for maintenance. The KiCad files 
 | Capcom DL-020F-108U | [dl-020f-108.pdf](dl-020f-108.pdf) |
 | Capcom DL-050-115V | [dl-050-115v.pdf](dl-050-115v.pdf) |
 | CP SYSTEM III | [cps3.pdf](cps3.pdf) |
-| dbz | [dbz.pdf](dbz.pdf) |
+| Dragon Ball Z | [dbz.pdf](dbz.pdf) |
 | Exed Exes board B | [exed.pdf](exed.pdf) |
 | EXTERMINATION | [exterm.pdf](exterm.pdf) |
-| glfgreat | [glfgreat.pdf](glfgreat.pdf) |
+| Golfing Greats | [glfgreat.pdf](glfgreat.pdf) |
 | Gradius 3 | [grad3.pdf](grad3.pdf) |
 | Gun Bird 2 | [gun\_bird\_ii.pdf](gun_bird_ii.pdf) |
 | Insector X - P0-056A | [insectx.pdf](insectx.pdf) |
@@ -34,16 +34,15 @@ These schematics were drawn from original PCBs for maintenance. The KiCad files 
 | Kyukyoku Tiger -Bootleg- | [ktiger.pdf](ktiger.pdf) |
 | Mega Zone | [megazone.pdf](megazone.pdf) |
 | Missing In Action M.I.A | [mia.pdf](mia.pdf) |
-| Parodius Da | [paroda.pdf](paroda.pdf) |
+| paroda | [paroda.pdf](paroda.pdf) |
 | Parodius Da! | [parodius.pdf](parodius.pdf) |
 | Ping Pong | [pingpong.pdf](pingpong.pdf) |
 | Premier Soccer | [prmrsocr.pdf](prmrsocr.pdf) |
 | Rainbow Islands Extra | [risle.pdf](risle.pdf) |
 | Rally Bike | [rbike.pdf](rbike.pdf) |
 | RENEGADE | [kunio.pdf](kunio.pdf) |
-| rollerg | [rollerg.pdf](rollerg.pdf) |
-| rumble | [rumble.pdf](rumble.pdf) |
-| rungun | [rungun.pdf](rungun.pdf) |
+| Rollergames | [rollerg.pdf](rollerg.pdf) |
+| Run and Gun | [rungun.pdf](rungun.pdf) |
 | SEGA System 18 MODEL 837-7178 | [s18.pdf](s18.pdf) |
 | Sly Spy - DE-0322-3 | [slyspy.pdf](slyspy.pdf) |
 | Sound board power | [sound\_connector.pdf](sound_connector.pdf) |
@@ -52,13 +51,14 @@ These schematics were drawn from original PCBs for maintenance. The KiCad files 
 | Sunset Riders | [ssriders.pdf](ssriders.pdf) |
 | Surprise Attack | [surprise\_attack.pdf](surprise_attack.pdf) |
 | Teenage Mutant Ninja Turtles: Turtles in Time | [tmnt2.pdf](tmnt2.pdf) |
-| TEHKAN WORLD CUP | [tehkanwc.pdf](tehkanwc.pdf) |
 | TEHKAN WORLD CUP (tehkanwch bootleg) | [tehkanwch.pdf](tehkanwch.pdf) |
+| tehkanwc | [tehkanwc.pdf](tehkanwc.pdf) |
 | The Fairyland Story | [fairyland.pdf](fairyland.pdf) |
 | The Final Round | [fround.pdf](fround.pdf) |
 | The NewZealand Story - P0-043A | [tnzs.pdf](tnzs.pdf) |
 | The Simpsons | [simpsons.pdf](simpsons.pdf) |
-| The Simpsons | [tsimpsons.pdf](tsimpsons.pdf) |
+| The Speed Rumbler | [rumble.pdf](rumble.pdf) |
+| tsimpsons | [tsimpsons.pdf](tsimpsons.pdf) |
 | Twin 16 | [darkadv.pdf](darkadv.pdf) |
 | Twin 16 - Rev B | [twin16b.pdf](twin16b.pdf) |
 | Vendetta | [vendetta.pdf](vendetta.pdf) |
